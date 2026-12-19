@@ -30,3 +30,5 @@ taiiyang archive
 - 文件夾: trump-taiwan-20261220/ 內 txt pdf README manifest pdf-statement
 - 正文txt尾只放一檢,PDF結尾一檢三檢,二檢四檢不入PDF
 - Release: v20261220-trump-taiwan
+- Threads更正重發: https://www.threads.com/share/FKi6UmKyc
+- 規則: Gist一律公開,gh gist create 必須加 --public,不得secret
