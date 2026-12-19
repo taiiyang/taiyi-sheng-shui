@@ -7,3 +7,4 @@
 Gist https://gist.github.com/taiiyang/39ff1d0a6aee24aa58558ac2c12ca375
 Release https://github.com/taiiyang/taiyi-sheng-shui/releases/tag/v20261220-guangdong
 PDF 26077 bytes
+Threads https://www.threads.com/share/EVLdkZ_Zh
