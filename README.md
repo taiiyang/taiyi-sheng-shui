@@ -23,3 +23,4 @@ taiiyang archive
 - 文件夾: xinxi-20261220/ 內 txt pdf README manifest pdf-statement
 - 正文txt尾只放一檢,PDF結尾一檢三檢,二檢四檢不入PDF
 - Release: v20261220-xinxi
+- Threads: https://www.threads.com/share/GJ4VjXxUV
