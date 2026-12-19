@@ -12,3 +12,4 @@ Threads @taiiyanghere https://www.threads.com/@taiiyanghere
 Gist https://gist.github.com/taiiyang/98a20163d5699aa50c566a860fb687bd
 Release https://github.com/taiiyang/taiyi-sheng-shui/releases/tag/v20261220-ttfor
 一檢=64頁sha256 三檢=17頁sha256
+Threads https://www.threads.com/share/Gzo9wSUwU
