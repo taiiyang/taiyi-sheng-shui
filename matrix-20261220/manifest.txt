@@ -1,0 +1,10 @@
+Matrix signals manifest
+日期: 2026-12-20 冬月十三
+本文: matrix-signals-20261220.txt 1059 bytes
+sha-512 第一遍 942f6616f17e73918f5044950cf94571ca7c0b0ec4ff9f219a19e650dd541b47ed2d4fc0a07c603f018dc854f9038a95d86b9dda66762633435a7f2e55093082
+sha-512 第三遍 a97109819d7ac83eb6b778f7be7db82c9ba539274fe8a365c2310c19d4ce49bda67ea975134c753186e9de521dc203636c2d108fb189894a14625c7782f21bd5
+PDF: matrix-signals-20261220.pdf 75610 bytes
+pdf sha-512 9ecf5bb11e7cc7e6a7f7520e7d633b48721e6de4fd237a20c77a2882ea957128237f97c6010a1145e3df007dc175b1fa218bd0a3094c275c7221599611ed47cb
+Gist同頁三件: matrix-signals-20261220.txt manifest.txt pdf-statement.txt
+PDF結尾只留一檢三檢及評論,二檢四檢不入PDF。
+GIST https://gist.github.com/taiiyang/3e9066eb71105baf99cea68b6f2e811c
