@@ -51,3 +51,7 @@ taiiyang archive
 - Threads更正重發: https://www.threads.com/share/FKi6UmKyc
 - 規則: Gist一律公開,gh gist create 必須加 --public,不得secret
 - 冬月十三 Circle百日審計: https://gist.github.com/taiiyang/cbdea3089a878eebb4aba7523f8778e4
+- Gist同頁三件: kmt26.txt manifest.txt pdf-statement.txt https://gist.github.com/taiiyang/832bf4e693f1454d96542e70ce311064
+- 文件夾: kmt26-20261220/ 內 txt pdf README manifest pdf-statement
+- 正文txt尾只放一檢,PDF結尾一檢三檢,二檢四檢不入PDF
+- Release: v20261220-kmt26
