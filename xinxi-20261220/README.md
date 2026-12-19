@@ -1,0 +1,10 @@
+Xinxi manifest
+日期: 2026-12-20 冬月十三
+本文: xinxi.txt 2731 bytes
+sha-512 第一遍 2ff4db360db79634856742a3978636f44d6eb4a776c99749311e86cb2a06a9d8268a9834091733e295279dda6ec1f2fdc766f47cf6de1a87c29d2976d3c7ecad
+sha-512 第三遍 28d44c3fac1a6fe9548f5290d94d562224d39aa6e497c05cdead01cda135757f042a485cdc49b37363ff4f157a2e492b3ee60539317223c08966f3a2f799183e
+PDF: xinxi_for_pdf.pdf  bytes
+pdf sha-512 
+Gist同頁三件: xinxi.txt manifest.txt pdf-statement.txt
+PDF結尾聲明含一檢三檢,二檢四檢不入Gist正文。
+GIST https://gist.github.com/taiiyang/d4a37c16a1f0292450c12758730463a2

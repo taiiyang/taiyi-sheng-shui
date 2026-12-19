@@ -17,3 +17,4 @@ taiiyang archive
 - Gist同頁三件: sh_inbound.txt manifest.txt pdf-statement.txt https://gist.github.com/taiiyang/1474c9e77aacc61334f90beba4b00e6c
 - 文件夾: sh-inbound/ 內 txt pdf README manifest pdf-statement
 - Release: v20261219-sh-inbound
+| 2026-12-20 冬月十三 | 資訊九條 | 2731 | 2ff4db36...3c7ecad | 28d44c3f...799183e | https://gist.github.com/taiiyang/d4a37c16a1f0292450c12758730463a2 | v20261220-xinxi |
