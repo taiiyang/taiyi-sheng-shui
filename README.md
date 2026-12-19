@@ -7,6 +7,7 @@ taiiyang archive
 | 2026-12-19 冬月十二 | Taiyi Sheng Shui | 108318 | ff96d0c3...35640ca | 804ab978...894da3 | https://gist.github.com/taiiyang/bf221d08352621fa51a40e29188a6a48 | v20261219-taiyi |
 | 2026-12-19 冬月十二 | Shanghai inbound consumption | - | ec2d80ba...e40bb | b6df66ba...62fe | https://gist.github.com/taiiyang/1474c9e77aacc61334f90beba4b00e6c | v20261219-sh-inbound |
 | 2026-12-20 冬月十三 | WAICO | 44354 | 16e0ec18...c9e4f | f0e33451...7bf | https://gist.github.com/taiiyang/66ac471cc560df111bff51f8de3b65eb | v20261220-waico |
+| 2026-12-20 冬月十三 | 資訊九條 | 2731 | 2ff4db36...3c7ecad | 28d44c3f...799183e | https://gist.github.com/taiiyang/d4a37c16a1f0292450c12758730463a2 | v20261220-xinxi |
 
 記錄
 - Gist同頁三件: taiyi.txt manifest.txt pdf-statement.txt https://gist.github.com/taiiyang/bf221d08352621fa51a40e29188a6a48
@@ -17,4 +18,8 @@ taiiyang archive
 - Gist同頁三件: sh_inbound.txt manifest.txt pdf-statement.txt https://gist.github.com/taiiyang/1474c9e77aacc61334f90beba4b00e6c
 - 文件夾: sh-inbound/ 內 txt pdf README manifest pdf-statement
 - Release: v20261219-sh-inbound
-| 2026-12-20 冬月十三 | 資訊九條 | 2731 | 2ff4db36...3c7ecad | 28d44c3f...799183e | https://gist.github.com/taiiyang/d4a37c16a1f0292450c12758730463a2 | v20261220-xinxi |
+
+- Gist同頁三件: xinxi.txt manifest.txt pdf-statement.txt https://gist.github.com/taiiyang/d4a37c16a1f0292450c12758730463a2
+- 文件夾: xinxi-20261220/ 內 txt pdf README manifest pdf-statement
+- 正文txt尾只放一檢,PDF結尾一檢三檢,二檢四檢不入PDF
+- Release: v20261220-xinxi
