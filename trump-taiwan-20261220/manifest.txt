@@ -7,4 +7,4 @@ PDF: trump_taiwan_for_pdf.pdf 131386 bytes
 pdf sha-512 1f40609e07e6d7119228ff8629d3a94972715ce3cfa2fda3f785c53bf52e5e03b4f2a0e63128232aef55f28b5b71266b9ecdff9ca2c54b63d6842ad90829880a
 Gist同頁三件: trump_taiwan.txt manifest.txt pdf-statement.txt
 PDF結尾只留一檢三檢及評論,二檢四檢不入PDF。
-GIST https://gist.github.com/taiiyang/596840778e8b08a7c0ed632311369575
+GIST https://gist.github.com/taiiyang/deba7efb8992e8d0264420db69133063

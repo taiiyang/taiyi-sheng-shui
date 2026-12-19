@@ -8,7 +8,7 @@ taiiyang archive
 | 2026-12-19 冬月十二 | Shanghai inbound consumption | - | ec2d80ba...e40bb | b6df66ba...62fe | https://gist.github.com/taiiyang/1474c9e77aacc61334f90beba4b00e6c | v20261219-sh-inbound |
 | 2026-12-20 冬月十三 | WAICO | 44354 | 16e0ec18...c9e4f | f0e33451...7bf | https://gist.github.com/taiiyang/66ac471cc560df111bff51f8de3b65eb | v20261220-waico |
 | 2026-12-20 冬月十三 | 資訊九條 | 2731 | 2ff4db36...3c7ecad | 28d44c3f...799183e | https://gist.github.com/taiiyang/d4a37c16a1f0292450c12758730463a2 | v20261220-xinxi |
-| 2026-12-20 冬月十三 | 川普美台互動 | 3556 | aa817b68...8b7b8 | 9e84d0c6...8cf79 | https://gist.github.com/taiiyang/596840778e8b08a7c0ed632311369575 | v20261220-trump-taiwan |
+| 2026-12-20 冬月十三 | 川普美台互動 | 3556 | aa817b68...8b7b8 | 9e84d0c6...8cf79 | https://gist.github.com/taiiyang/deba7efb8992e8d0264420db69133063 | v20261220-trump-taiwan |
 
 記錄
 - Gist同頁三件: taiyi.txt manifest.txt pdf-statement.txt https://gist.github.com/taiiyang/bf221d08352621fa51a40e29188a6a48
@@ -26,7 +26,7 @@ taiiyang archive
 - Release: v20261220-xinxi
 - Threads: https://www.threads.com/share/GJ4VjXxUV
 
-- Gist同頁三件: trump_taiwan.txt manifest.txt pdf-statement.txt https://gist.github.com/taiiyang/596840778e8b08a7c0ed632311369575
+- Gist同頁三件: trump_taiwan.txt manifest.txt pdf-statement.txt https://gist.github.com/taiiyang/deba7efb8992e8d0264420db69133063
 - 文件夾: trump-taiwan-20261220/ 內 txt pdf README manifest pdf-statement
 - 正文txt尾只放一檢,PDF結尾一檢三檢,二檢四檢不入PDF
 - Release: v20261220-trump-taiwan
