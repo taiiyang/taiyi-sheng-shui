@@ -9,3 +9,4 @@ Gist公開三件: circle100.txt manifest.txt pdf-statement.txt
 GIST https://gist.github.com/taiiyang/cbdea3089a878eebb4aba7523f8778e4
 PDF: circle100.pdf 347357 bytes 原文本直排12號,結尾一檢三檢加評論
 pdf sha-512 1458121e85bb54b71d324e477de1cb615dea863e18a922232cbf2e50c4c76923517852d066ec7e398fb120a791c2329027e6cb9c80674ec3cffa0be19cb5b72f
+Threads https://www.threads.com/share/Fd1yMGyhi
