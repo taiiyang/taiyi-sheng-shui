@@ -1,0 +1,10 @@
+Trump-Taiwan manifest
+日期: 2026-12-20 冬月十三
+本文: trump_taiwan.txt 3556 bytes,尾只放一檢
+sha-512 第一遍 aa817b68e75d02b52b9d63e78a05b851a794ff63ea61192a43affcf4d092cebea6dc299bd4927cd18130273794f83a42c542689fadfc809f7e7d28e14c58b7b8
+sha-512 第三遍 9e84d0c69fe296f32ee2204b876963838cd60624c7b30692a71e307c550ff9a824d65eb9c869519b0d37da5d1667c6e169a000206cecb3f7a10ccf911338cf79
+PDF: trump_taiwan_for_pdf.pdf 131386 bytes
+pdf sha-512 1f40609e07e6d7119228ff8629d3a94972715ce3cfa2fda3f785c53bf52e5e03b4f2a0e63128232aef55f28b5b71266b9ecdff9ca2c54b63d6842ad90829880a
+Gist同頁三件: trump_taiwan.txt manifest.txt pdf-statement.txt
+PDF結尾只留一檢三檢及評論,二檢四檢不入PDF。
+GIST https://gist.github.com/taiiyang/596840778e8b08a7c0ed632311369575
