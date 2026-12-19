@@ -10,7 +10,7 @@ taiiyang archive
 | 2026-12-20 冬月十三 | 資訊九條 | 2731 | 2ff4db36...3c7ecad | 28d44c3f...799183e | https://gist.github.com/taiiyang/d4a37c16a1f0292450c12758730463a2 | v20261220-xinxi |
 | 2026-12-20 冬月十三 | 川普美台互動 | 3556 | aa817b68...8b7b8 | 9e84d0c6...8cf79 | https://gist.github.com/taiiyang/deba7efb8992e8d0264420db69133063 | v20261220-trump-taiwan |
 | 2026-12-20 冬月十三 | Circle百日審計 | 30849 | a23e735d...ff279a | ad45161c...9646fb5 | https://gist.github.com/taiiyang/cbdea3089a878eebb4aba7523f8778e4 | v20261220-circle |
-| 2026-12-19 冬月十二 | 三人公開文本擷取彙編 | 91599 | 1898034c...501062 | 5064c724...cc4afe | https://gist.github.com/taiiyang/a0d34bc2edab82c06c2e13052d827cba | sanren-20261219 |
+| 2026-12-19 冬月十二 | 三人公開文本擷取彙編 | 91600 | 3613ebbc...5cb23d | 48eed4d9...9b47a5 | https://gist.github.com/taiiyang/a0d34bc2edab82c06c2e13052d827cba | sanren-20261219 |
 
 記錄
 - Gist同頁三件: taiyi.txt manifest.txt pdf-statement.txt https://gist.github.com/taiiyang/bf221d08352621fa51a40e29188a6a48
