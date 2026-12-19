@@ -6,6 +6,7 @@ taiiyang archive
 |---|---|---|---|---|---|---|
 | 2026-12-19 冬月十二 | Taiyi Sheng Shui | 108318 | ff96d0c3...35640ca | 804ab978...894da3 | https://gist.github.com/taiiyang/bf221d08352621fa51a40e29188a6a48 | v20261219-taiyi |
 | 2026-12-19 冬月十二 | Shanghai inbound consumption | - | ec2d80ba...e40bb | b6df66ba...62fe | https://gist.github.com/taiiyang/1474c9e77aacc61334f90beba4b00e6c | v20261219-sh-inbound |
+| 2026-12-20 冬月十三 | WAICO | 12486 | 16e0ec18...c9e4f | f0e33451...7bf | https://gist.github.com/taiiyang/66ac471cc560df111bff51f8de3b65eb | v20261220-waico |
 
 記錄
 - Gist同頁三件: taiyi.txt manifest.txt pdf-statement.txt https://gist.github.com/taiiyang/bf221d08352621fa51a40e29188a6a48
