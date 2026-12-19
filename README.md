@@ -32,3 +32,4 @@ taiiyang archive
 - Release: v20261220-trump-taiwan
 - Threads更正重發: https://www.threads.com/share/FKi6UmKyc
 - 規則: Gist一律公開,gh gist create 必須加 --public,不得secret
+- 冬月十三 Circle百日審計: https://gist.github.com/taiiyang/cbdea3089a878eebb4aba7523f8778e4
