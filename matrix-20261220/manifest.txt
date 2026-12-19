@@ -10,3 +10,4 @@ pdf sha-512 9ecf5bb11e7cc7e6a7f7520e7d633b48721e6de4fd237a20c77a2882ea957128237f
 Gist同頁三件: matrix-signals-20261220.txt manifest.txt pdf-statement.txt
 PDF結尾只留一檢三檢及評論,二檢四檢不入PDF,全四檢在本manifest。
 GIST https://gist.github.com/taiiyang/3e9066eb71105baf99cea68b6f2e811c
+Threads https://www.threads.com/share/H4ztHRO-k
