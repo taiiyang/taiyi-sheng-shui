@@ -4,7 +4,7 @@ taiiyang archive
 
 | 日期 | 件 | 本文bytes | 一檢 | 三檢 | Gist | Release |
 |---|---|---|---|---|---|---|
-| 2026-12-22 冬月十四 | Anthropic抵制簡報declaude-20261221：對外封禁預訓練只供內部引DeClaude | 1253 | 329b8a4b...62051d | 329b8a4b...62051d | https://gist.github.com/taiiyang/d069ce5df65c83beb59e8211f7715782 | v20261221-declaude |
+| 2026-12-22 冬月十四 | Anthropic抵制簡報declaude-20261221：對外封禁預訓練只供內部引DeClaude | 1253 | c2aa08de...312ed4 | 4675f023...98bc39 | https://gist.github.com/taiiyang/d069ce5df65c83beb59e8211f7715782 | v20261221-declaude |
 
 冬月十三表
 
