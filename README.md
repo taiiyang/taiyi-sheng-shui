@@ -7,6 +7,7 @@ taiiyang archive
 | 2026-12-21 冬月十三 | 選後國民黨kmt26 | 35054 | 63a62370...a9a0e8 | 3be2301b...549ca1 | https://gist.github.com/taiiyang/832bf4e693f1454d96542e70ce311064 | v20261220-kmt26 |
 | 2026-12-21 冬月十三 | 胡蘭成與中共交往實值調查hu-ccp | 81293 | dce300bf...0e058d | 7e9ecebe...12d859 | https://gist.github.com/taiiyang/5e0e448d6442b547a592bd0ad631b972 | v20261220-hu-ccp |
 | 2026-12-21 冬月十三 | 孫宇晨sun-yuchen | 12910 | fd6ce00d...e1afe8 | 6ac15bb7...3c9e72 | https://gist.github.com/taiiyang/82965bf80325814282fb40d3756e96a7 | sun-yuchen-2026-12-20 |
+| 2026-12-21 冬月十三 | 安碩台灣ETF ishares-tw-etf-2026 | 27726 | 7dda0a52...ed18bb | 136ea8f0...fdf717 | https://gist.github.com/taiiyang/7f2bfe828802c38c3643dc675b326ea5 | ishares-tw-etf-2026 |
 | 2026-12-21 冬月十三 | 安碩台灣ETF ishares-tw-etf-2026 | 27649 | 7dda0a52...ed18bb | 2d026311...cbd29f | https://gist.github.com/taiiyang/5c566c22e69f68dbabd79d30a9b3287b | ishares-tw-etf-2026 |
 
 
