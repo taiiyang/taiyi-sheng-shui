@@ -13,3 +13,4 @@ stmt='\n\n'.join(esc(br(l)) for l in s.strip().split('\n') if l.strip())
 typ='#set page(paper:"a4",margin:2.5cm)\n#set text(font:"Noto Sans CJK TC",size:12pt)\n#set par(leading:0.9em,spacing:1.2em)\n'
 open(slug+'/'+slug+'.typ','w',encoding='utf-8').write(typ+paras+'\n\n'+stmt+'\n')
 print(slug,'typ ok')
+# compile: typst compile --font-path ~/.local/share/fonts <slug>/<slug>.typ <slug>/<slug>.pdf
