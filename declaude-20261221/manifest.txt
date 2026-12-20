@@ -8,3 +8,5 @@ sha-512 第四遍 4021b8dea8bad1730b4e3ec5fcb182d342669a5403aca62f25132d36781b48
 Gist: https://gist.github.com/taiiyang/d069ce5df65c83beb59e8211f7715782
 倉庫: https://github.com/taiiyang/taiyi-sheng-shui
 Release: v20261221-declaude
+PDF: declaude-20261221.pdf 76416 bytes
+pdf sha-512 86468c9132907c806b973ebec4d48bfa49921d0620e4e48ec11ccfff399af9efc748b59b9090c6b6b28d356d4c03334df1bc6415ef49d474ee79687c160335e4
