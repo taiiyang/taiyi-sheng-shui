@@ -9,3 +9,4 @@ Gist：https://gist.github.com/taiiyang/d815be274922a875e6ad6d62b46a6ab5
 倉庫：https://github.com/taiiyang/taiyi-sheng-shui/tree/main/shouxin-20261221
 Release：v20261221-shouxin
 標準：SEAL-1
+Threads: https://www.threads.com/share/DwvjlpIY7
