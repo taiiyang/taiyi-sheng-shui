@@ -9,3 +9,7 @@
 8. README: 當日冬月表加行，緊貼上一行不空行，列: 日期|件|本文bytes|一檢首8...尾6|三檢首8...尾6|Gist|Release
 9. Release: 附件txt、manifest、pdf-statement、pdf，說明用manifest
 10. Threads: 一檢三檢全長，Gist、倉庫目錄、Release、來源四連結
+11. 湊字不許露痕:漢字數校準用附錄實文補足,禁校準段、重複列舉、不成句尾巴入正文
+12. git add只加本件路徑,禁git add -A掃入無關檔
+13. manifest五碼:四檢加pdf-sha512,暫留
+14. typst編譯須--font-path ~/.local/share/fonts
