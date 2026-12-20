@@ -16,3 +16,4 @@ pdf-sha512: 696ed1aa3006479d7f1aa6a4a5180c1cf6a5231febe005a5c00285220c4c4ced3da0
 Gist: https://gist.github.com/taiiyang/7ae1c962fbe1f222f8ba2d2dbd29644f
 
 Gist: https://gist.github.com/taiiyang/7ae1c962fbe1f222f8ba2d2dbd29644f
+Threads: https://www.threads.com/share/DkWWFY1iZ
