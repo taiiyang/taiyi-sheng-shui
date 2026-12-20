@@ -1,0 +1,9 @@
+SEAL-1 封存標準
+正文txt尾只一檢;一檢=sha512(正文)
+manifest四檢:二檢=sha512(正文+一檢行);三檢=sha512(正文+一檢行+二檢行);四檢=sha512(正文+一檢行+二檢行+三檢行);非哈希迭代
+PDF原文直排,結尾一檢三檢加公示,二四不入
+Gist公開四件:正文txt,manifest.txt,sha512檢檔,statement.txt;raw_url回抓diff+sha512雙檢
+倉庫與Release五件:txt,pdf,manifest,sha512,statement;Release notes=manifest
+Threads:題+一檢前16字+Gist+Release
+Termux:令牌不入指令不截圖;臨時檔用$TMPDIR
+內用式不入公開件,釋出只哈希或加密
