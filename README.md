@@ -76,3 +76,4 @@ taiiyang archive
 - Release: v20261220-hu-ccp 內 hu-ccp-set.tar.gz hu-ccp.txt hu-ccp.pdf
 - PDF: A4 Noto Sans CJK TC 12號原文本直排,結尾一檢三檢加評論免責立場聲明,519K sha256 ef985dab...88285
 - Threads: https://www.threads.com/share/GBhh9WX9U
+- 規則: manifest五檢俱全,正文尾一檢,PDF一三檢,manifest帶pdf與README sha-512
