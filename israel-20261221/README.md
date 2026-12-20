@@ -1,0 +1,10 @@
+# israel-20261221
+
+以色列反政府示威簡報，1287漢字，按SEAL-1封存。
+
+- Gist：https://gist.github.com/taiiyang/15a308fb1e2a5309fb6627767275ddd0
+- 正文4252位元組，尾只一檢
+- sha-512 第一遍 09fc771f0ed9b9e00d309f343cbb8ca4840477b7696582a9cbae9dcdf049b0bbdda9460003e4c4c592fa4c1055993a64a43935ab61cd801d5d84e879118cee47
+- sha-512 第三遍 c7737036b1645909930e5ac94092915ad0cc0a32feb540f9b684668d3944b02273e7a5562f5ccddb16985d3b63a96e7f5108aa08d64e7191fa515a91cbb0b355
+- 四檢：manifest.txt
+- 公示：statement.txt

@@ -11,6 +11,7 @@ taiiyang archive
 | 2026-12-21 冬月十三 | 河圖與哈希備忘錄hetu-hash-memo | 173559 | bcef6d97...c3227e | 7e7c6ae4...dcc4f0 | https://gist.github.com/taiiyang/7ae1c962fbe1f222f8ba2d2dbd29644f | v20261220-hetu-hash-memo |
 | 2026-12-21 冬月十三 | info正文info-20261221 | 2517 | f64e49a2...272bd8 | ae0bb9eb...e5916 | https://gist.github.com/taiiyang/6f329353e46448eb525134c96cee0a9b | v20261221-info |
 | 2026-12-21 冬月十三 | 收訊結算shouxin-20261221 | 1003 | af43849f...85d70e | b053025c...7b49af | https://gist.github.com/taiiyang/d815be274922a875e6ad6d62b46a6ab5 | v20261221-shouxin |
+| 2026-12-21 冬月十三 | 以色列示威簡報israel-20261221 | 4252 | 09fc771f...8cee47 | c7737036...b0b355 | https://gist.github.com/taiiyang/15a308fb1e2a5309fb6627767275ddd0 | v20261221-israel |
 
 
 
