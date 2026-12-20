@@ -8,6 +8,8 @@ taiiyang archive
 | 2026-12-21 冬月十三 | 胡蘭成與中共交往實值調查hu-ccp | 81293 | dce300bf...0e058d | 7e9ecebe...12d859 | https://gist.github.com/taiiyang/5e0e448d6442b547a592bd0ad631b972 | v20261220-hu-ccp |
 | 2026-12-21 冬月十三 | 孫宇晨sun-yuchen | 12910 | fd6ce00d...e1afe8 | 6ac15bb7...3c9e72 | https://gist.github.com/taiiyang/82965bf80325814282fb40d3756e96a7 | sun-yuchen-2026-12-20 |
 | 2026-12-21 冬月十三 | 安碩台灣ETF ishares-tw-etf-2026 | 27726 | 7dda0a52...ed18bb | 136ea8f0...fdf717 | https://gist.github.com/taiiyang/7f2bfe828802c38c3643dc675b326ea5 | ishares-tw-etf-2026 |
+| 2026-12-21 冬月十三 | 河圖與哈希備忘錄hetu-hash-memo | 173559 | bcef6d97...c3227e | 7e7c6ae4...dcc4f0 | https://gist.github.com/taiiyang/7ae1c962fbe1f222f8ba2d2dbd29644f | v20261220-hetu-hash-memo |
+
 
 
 冬月十二表
