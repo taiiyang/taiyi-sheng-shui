@@ -9,6 +9,7 @@ taiiyang archive
 | 2026-12-21 冬月十三 | 孫宇晨sun-yuchen | 12910 | fd6ce00d...e1afe8 | 6ac15bb7...3c9e72 | https://gist.github.com/taiiyang/82965bf80325814282fb40d3756e96a7 | sun-yuchen-2026-12-20 |
 | 2026-12-21 冬月十三 | 安碩台灣ETF ishares-tw-etf-2026 | 27726 | 7dda0a52...ed18bb | 136ea8f0...fdf717 | https://gist.github.com/taiiyang/7f2bfe828802c38c3643dc675b326ea5 | ishares-tw-etf-2026 |
 | 2026-12-21 冬月十三 | 河圖與哈希備忘錄hetu-hash-memo | 173559 | bcef6d97...c3227e | 7e7c6ae4...dcc4f0 | https://gist.github.com/taiiyang/7ae1c962fbe1f222f8ba2d2dbd29644f | v20261220-hetu-hash-memo |
+| 2026-12-21 冬月十三 | info正文info-20261221 | 2517 | f64e49a2...272bd8 | ae0bb9eb...e5916 | https://gist.github.com/taiiyang/6f329353e46448eb525134c96cee0a9b | v20261221-info |
 
 
 
