@@ -1,0 +1,4 @@
+file: trump-gop-20261222.txt
+bytes: 9479
+hanzi: 2830
+sha256: 3b57a8d70a0aaec069425381ff715735a8eaed3e0bc8963049ac222da4107f1a
