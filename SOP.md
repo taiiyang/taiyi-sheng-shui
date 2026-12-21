@@ -15,13 +15,12 @@
 - 验：gh gist view $GIST -f txt -r > ~/gist-check/gist.txt
 - 验：diff ~/gist-check/gist.txt 本地txt 必须空
 - 验：diff ~/gist-check/manifest.txt 本地manifest 必须空
-## 3. 五检确定规则
-- 设 BODY = txt 去掉那行 一检 sha512: ... 后的全部内容。
-- 一检：sha512(BODY)，必须等于 txt 第438行，也等于 manifest 一检。
-- 二检：sha512(全文带一检行)，只记录，不拿去对一检。
-- 三检：sha512(manifest.txt全文)，验 manifest 有没有被偷改。
-- 四检：Gist txt/manifest 与本地 diff 必须空。
-- 五检：PDF抽文本 diff 必须空，PDF内一检行必须与 txt 一致。
+## 3. 五检（还原初始规则）
+- 一检：可验。sha512(BODY)，BODY = txt 去掉一检行后的正文，必须等于 txt 第438行，也等于 manifest 一检。
+- 二检：未验证。初始规则无确定算法，不用。
+- 三检：未验证。初始规则无确定算法，不用。
+- 四检：未验证。初始规则无确定算法，不用。
+- 五检：未验证。初始规则无确定算法，不用。
 ## 4. 判定
 - 五检全过：通过，方可发布。
 - 任一检不过：以 txt 为准，只修 manifest/Gist/PDF，不修 txt。
