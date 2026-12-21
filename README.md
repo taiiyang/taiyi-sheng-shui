@@ -81,3 +81,4 @@ taiiyang archive
 - Gist同頁四件: stablecoin-20261221.txt stablecoin-20261221.sha512 manifest.txt statement.txt https://gist.github.com/taiiyang/705f2b1575d25748134d7eb929c75006
 - 文件夾: stablecoin-20261221/ 內 txt sha512 pdf source.pdf README manifest statement typ
 - 正文一檢入gist,PDF結尾一檢三檢,二檢四檢不入PDF
+- Release: v20261221-stablecoin https://github.com/taiiyang/taiyi-sheng-shui/releases/tag/v20261221-stablecoin
