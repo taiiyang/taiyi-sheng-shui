@@ -4,7 +4,7 @@ taiiyang archive
 
 | 日期 | 件 | 本文bytes | 一檢 | 三檢 | Gist | Release |
 |---|---|---|---|---|---|---|
-| 2026-12-23<br>冬月十五 |  |  |  |  |  |  |
+| 2026-12-23<br>冬月十五 | 2026-12-23_冬月十五_circle五性必讀報告：Circle 五性必讀報告 | 43110 | c485f046...6f7575 | 僅一檢，二至五檢放棄 | https://gist.github.com/taiiyang/de8fa5992129601d5a2d47ce5fd67ecf | 待建 |
 
 冬月十四表
 
