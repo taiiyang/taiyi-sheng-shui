@@ -21,7 +21,7 @@ pdftotext -layout 主題.pdf 主題.txt
 
 ## 3. 五檢（按順序）
 一檢 = txt 正文 hash
-二檢 = 全文含一檢行 hash
+二檢 = 一檢 的 sha512
 三檢 = 正文 + 一檢 + 二檢 的 sha512
 四檢 = 三檢 的 sha512
 五檢 = 最終 PDF 重新封裝後 hash，以五檢為準
