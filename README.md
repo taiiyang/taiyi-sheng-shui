@@ -1,5 +1,11 @@
 taiiyang archive
 
+冬月十五表
+
+| 日期 | 件 | 本文bytes | 一檢 | 三檢 | Gist | Release |
+|---|---|---|---|---|---|---|
+| 2026-12-23<br>冬月十五 |  |  |  |  |  |  |
+
 冬月十四表
 
 | 日期 | 件 | 本文bytes | 一檢 | 三檢 | Gist | Release |
@@ -12,6 +18,7 @@ taiiyang archive
 | 2026-12-22<br>冬月十四 | 今日九條 daily-9x9：正體，內亞 / 機械智能 / 加密貨幣 / 當代藝術 / 全球崩毀 / 中華民國 / 以色列 / 中國焦點·邊緣 / 貴州·興義·金融·矽谷 | 2333 | b9deca6f...cf6b6b | — 已放棄，不入 | https://gist.github.com/taiiyang/618b31cd5fa4e19ea599adc06ebaea54 | [v2026.12.22-daily-9x9](https://github.com/taiiyang/taiyi-sheng-shui/releases/tag/v2026.12.22-daily-9x9)<br>Threads: https://www.threads.com/share/ENMyieay3 |
 | 2026-12-22<br>冬月十四 | 川普與其行政系統在本次共和黨落敗以來公開有記錄的雙方互動表現備忘錄 trump-gop-20261222：2800漢字 | 9608 | de262d...27d | — 已放棄，不入 | https://gist.github.com/taiiyang/0255eacc468147cef4b8346492136e7e | [v2026.12.22-trump-gop](https://github.com/taiiyang/taiyi-sheng-shui/releases/tag/v2026.12.22-trump-gop)<br>[v2026.12.22-trump-gop-r1](https://github.com/taiiyang/taiyi-sheng-shui/releases/tag/v2026.12.22-trump-gop-r1)<br>Threads r1: https://www.threads.com/share/Gc5eGOiyI<br>Threads: https://www.threads.com/share/NJU7BO3qk |
 | 2026-12-22<br>冬月十四 | Logos 在人之前，還是在人之後 logos-20261222 | 1507 | e6754b4c...837dd9 | — 已放棄，不入 | https://gist.github.com/taiiyang/d019f9f5be480e37db5b282af9b48e2c | [v20261222-logos](https://github.com/taiiyang/taiyi-sheng-shui/releases/tag/v20261222-logos)<br>Threads: https://www.threads.com/share/FJ-9dutJY |
+| 2026-12-22<br>冬月十四 | 三五一室丙午冬月十四實值廣州海珠 TTFOR-20261222 冬月十四全日精選合集 64頁+17頁列印 | 224377 | 8a4cec10...35c452 | — 已放棄，不入 | https://gist.github.com/taiiyang/1a147bda7a677d1d3444452d2d7a73c4 | [v20261222-ttfor](https://github.com/taiiyang/taiyi-sheng-shui/releases/tag/v20261222-ttfor) |
 
 冬月十三表
 
