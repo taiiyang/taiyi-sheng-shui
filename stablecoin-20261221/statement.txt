@@ -1,0 +1,6 @@
+聲明：本PDF為stablecoin-20261221.txt的閱讀呈現版，驗證以TXT母本為準，PDF不參與鏈計算。TXT與PDF不一致時，以TXT為準。
+本文 stablecoin-20261221.txt 41929 bytes 14585字元 12002漢字
+sha-512 一檢 41a4aa86a53e4f387f5335ec499f273ab377022fcc4989ac22b5a4e92fbd2f18c4c224d658871876981825ecc914652c03432b6123363053b92ab0e8978331e0
+sha-512 三檢 f700e16e9c7b1d29132fcb85f6b1413b329a9da602aa7e0934f9a6d4a68353deb06d98d2ead02b4de70bfc5201a3833086272a4ffa643ec04d0d98e9447a5de3
+源報告PDF為參考源，與本呈現版PDF分開，不混名。
+本檔不構成投資、法律或政策建議，數字分級見正文，讀者自行核對原始來源。
