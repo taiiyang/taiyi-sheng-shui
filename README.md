@@ -5,7 +5,7 @@ taiiyang archive
 | 日期 | 件 | 本文bytes | 一檢 | 三檢 | Gist | Release |
 |---|---|---|---|---|---|---|
 | 2026-12-22 冬月十四 | Anthropic抵制簡報declaude-20261221：對外封禁預訓練只供內部引DeClaude | 1253 | c2aa08de...312ed4 | 4675f023...98bc39 | https://gist.github.com/taiiyang/d069ce5df65c83beb59e8211f7715782 | v20261221-declaude |
-| 2026-12-22 冬月十四 | 穩定幣長文stablecoin-20261221 | 41929 | 41a4aa86...8331e0 | f700e16e...7a5de3 | https://gist.github.com/taiiyang/705f2b1575d25748134d7eb929c75006 | v20261221-stablecoin |
+| 2026-12-22 冬月十四 | 穩定幣長文stablecoin-20261221 | 41929 | 41a4aa86...8331e0 | f700e16e...7a5de3 | https://gist.github.com/taiiyang/705f2b1575d25748134d7eb929c75006 | v20261221-stablecoin <br>Threads: https://www.threads.com/share/F6y6iXVs_ |
 
 冬月十三表
 
