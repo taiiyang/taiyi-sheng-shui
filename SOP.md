@@ -105,3 +105,37 @@
 - 無可創製，執行規則就行
 - 哈希是熔斷：算不出、驗不了、說不清，就斷掉，不再接回去
 - 傻瓜結論顯而易見，能算、能驗、能閉合，才活得下來
+
+## 2026-12-22 daily-9x9 閉合總結 — 2026-12-22 冬月十四
+- 條目：2026-12-22_daily-9x9，txt 2333 bytes，一檢 b9deca6f...cf6b6b
+- 生成到發行閉合用時：__貼 git delta 結果__（6888104 → 5d42c98）
+- Release：v2026.12.22-daily-9x9，Assets PDF + txt
+- Threads：https://www.threads.com/share/ENMyieay3
+
+### 問題項 1：表插錯行，行跑到表外變散文本
+- 現象：daily-9x9 行插在「冬月十三表」標題前，中間隔空行，表格斷開，GitHub 不認表內行。
+- 解決：先刪錯位行，再緊貼冬月十四表最後一行「今日只收不發 4條」後插入，不留空行。驗證：grep + sed 前 30 行看行連續。
+- SOP：插表行一律錨定上一行末尾插入，禁止插到下一表標題前；插完必須 sed 看連續性。
+
+### 問題項 2：Release 只有 PDF，沒 txt
+- 現象：gh release create 只傳了 PDF，Assets 缺 txt，截圖可見。
+- 解決：gh release upload v2026.12.22-daily-9x9 <txt> --clobber，gh release view 核對 Assets 兩件。
+- SOP：建 Release 必須一次傳 PDF + txt；建完立即 gh release view 核 Assets 數，不靠記憶。
+
+### 問題項 3：README Release 欄是 —
+- 現象：Release 建完，README 沒回填連結。
+- 解決：python 替換該行 Release 欄 — → [tag](link)，commit + push。
+- SOP：Release 建完 1 分鐘內回填 README，禁止先發 Threads 再回填。
+
+### 問題項 4：Threads 沒回填 README
+- 現象：Threads 發完，README 只有 Release，無 Threads 連結。
+- 解決：Release 欄後加 <br>Threads: <連結>，格式照前幾條，commit + push。
+- SOP：Threads 發完立即回填，格式固定：Release<br>Threads: ...
+
+### 閉合檢查清單（以後每條照打勾）
+- [ ] txt + 一檢 + PDF + manifest
+- [ ] Gist = 本地
+- [ ] README 表內行連續，無空行斷表
+- [ ] Release Assets = PDF + txt
+- [ ] README Release 連結
+- [ ] README Threads 連結
