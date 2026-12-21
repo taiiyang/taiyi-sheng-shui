@@ -5,6 +5,7 @@ taiiyang archive
 | 日期 | 件 | 本文bytes | 一檢 | 三檢 | Gist | Release |
 |---|---|---|---|---|---|---|
 | 2026-12-22 冬月十四 | Anthropic抵制簡報declaude-20261221：對外封禁預訓練只供內部引DeClaude | 1253 | c2aa08de...312ed4 | 4675f023...98bc39 | https://gist.github.com/taiiyang/d069ce5df65c83beb59e8211f7715782 | v20261221-declaude |
+| 2026-12-22 冬月十四 | 穩定幣長文stablecoin-20261221 | 41929 | 41a4aa86...8331e0 | f700e16e...7a5de3 | https://gist.github.com/taiiyang/705f2b1575d25748134d7eb929c75006 | v20261221-stablecoin |
 
 冬月十三表
 
@@ -77,8 +78,3 @@ taiiyang archive
 - PDF: A4 Noto Sans CJK TC 12號原文本直排,結尾一檢三檢加評論免責立場聲明,519K sha256 ef985dab...88285
 - Threads: https://www.threads.com/share/GBhh9WX9U
 - 規則: manifest五檢俱全,正文尾一檢,PDF一三檢,manifest帶pdf與README sha-512
-- 冬月十三 stablecoin-20261221: 穩定幣長文,正文12002漢字
-- Gist同頁四件: stablecoin-20261221.txt stablecoin-20261221.sha512 manifest.txt statement.txt https://gist.github.com/taiiyang/705f2b1575d25748134d7eb929c75006
-- 文件夾: stablecoin-20261221/ 內 txt sha512 pdf source.pdf README manifest statement typ
-- 正文一檢入gist,PDF結尾一檢三檢,二檢四檢不入PDF
-- Release: v20261221-stablecoin https://github.com/taiiyang/taiyi-sheng-shui/releases/tag/v20261221-stablecoin
