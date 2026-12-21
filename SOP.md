@@ -53,3 +53,10 @@
 - 哈希：附於正文後，長串每 32 字斷行
 - 編譯：加 --font-path ~/.local/share/fonts
 - 此後 PDF 一律套此模板，不用 fpdf2，不另創模板。
+
+## 5.5 發布閉合（2026-12-21，不向前追改）
+- 入庫：2026-12-21_今日只收不發_4條入庫.txt，27 行，一檢 9d7f33c1...
+- Gist：https://gist.github.com/taiiyang/7c61aa002bbd4c47699b3d9bd0a7934b
+- Release：https://github.com/taiiyang/taiyi-sheng-shui/releases/tag/v2026.12.21-4tiao
+- Threads：https://www.threads.com/share/Gy7V_w8I8
+- 判定：Gist = Threads = Release = 本地，閉合。
