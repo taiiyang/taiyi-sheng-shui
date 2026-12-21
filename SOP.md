@@ -31,3 +31,9 @@
 - 放弃原因：不可维护、不可识别过程、执行有歧义、无法验证。
 - 不向前追改：此前已留痕的二至五检历史记录不改、不删、不重算，只作历史留存；此后不再写入、不再验证、不再使用。
 - 此后判定只看一检：sha512(去一检行后正文) 必须等于 txt 第438行，也等于 manifest 一检。
+
+## 5.2 入庫閉合（2026-12-21 19:xx Asia/Shanghai，不向前追改）
+- 入庫：2026-12-21_今日只收不發_4條入庫.txt
+- 一檢：c7f77a21014ce2ebd008dce15c2f549ef5cff2baaa7b78f43078e7fb62a6c8ca83b84d16bcf4d9badf45eb1a6078b9b8a61d6af8ae6900e94d8bd9330667af1f
+- Gist：https://gist.github.com/taiiyang/7c61aa002bbd4c47699b3d9bd0a7934b
+- 判定：txt 第438行 = 重算一檢 = Gist 內容，Gist = 本地，閉合。
