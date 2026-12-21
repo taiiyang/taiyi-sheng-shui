@@ -60,3 +60,48 @@
 - Release：https://github.com/taiiyang/taiyi-sheng-shui/releases/tag/v2026.12.21-4tiao
 - Threads：https://www.threads.com/share/Gy7V_w8I8
 - 判定：Gist = Threads = Release = 本地，閉合。
+
+## 6. 工作流程總則（2026-12-21，不向前追改）
+### 6.1 判定：只留一檢
+- 一檢 = 最後一行，sha512(除最後一行外全部正文) = 最後一行
+- 二至五檢放棄：不可維護、不可識別過程、執行有歧義、無法驗證
+- 孤兒值「舊一檢作廢」類：直接刪，不認
+
+### 6.2 時間點：不向前追改
+- 從 2026-12-21 18:30 起只留一檢
+- 此前歷史不改、不刪、不重算，只作歷史留存
+- 此後每條加時間點，追加寫入，不覆蓋歷史
+
+### 6.3 txt：不湊行數
+- 正文多長就多長，短就是短，不補空行湊 438 行
+- 438 行是上一篇正文本身長度，不是規則
+- 驗證：head -n -1 txt | sha512sum 必須等於最後一行
+
+### 6.4 PDF：只用一個模板
+- 模板文件：make_pdf12.py，已入庫
+- 引擎 Typst，A4，邊距 2.5cm
+- 字體 Noto Sans CJK TC，12pt
+- 段距 leading 0.9em，spacing 1.2em
+- 哈希附於正文後，長串每 32 字斷行
+- 編譯加 --font-path ~/.local/share/fonts
+- 不用 fpdf2，不另創模板
+
+### 6.5 文件夾：三件套，一份 PDF
+- txt + pdf + README.txt
+- PDF 只留一份，名字和 txt 同名
+- README.txt 只寫判定：文件、行數、一檢、Gist、驗證命令、狀態
+
+### 6.6 發佈順序：固定
+- txt 入庫 → 算一檢 → Gist → 文件夾入庫 → Release → Threads → README 表 → SOP 追加
+- Gist = Threads = Release = 本地，才算閉合
+
+### 6.7 README 表：7 列格式
+- 日期 | 件 | 本文bytes | 一檢 | 三檢 | Gist | Release
+- 一檢只寫短碼：前 8 + ... + 後 6
+- 三檢寫 — 已放棄，不入，不留空，不塞長串
+- Gist / Release 寫裸鏈接，Threads 放 Release 列第二行
+
+### 6.8 執行原則
+- 無可創製，執行規則就行
+- 哈希是熔斷：算不出、驗不了、說不清，就斷掉，不再接回去
+- 傻瓜結論顯而易見，能算、能驗、能閉合，才活得下來
