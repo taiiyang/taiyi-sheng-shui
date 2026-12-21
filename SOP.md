@@ -108,7 +108,7 @@
 
 ## 2026-12-22 daily-9x9 閉合總結 — 2026-12-22 冬月十四
 - 條目：2026-12-22_daily-9x9，txt 2333 bytes，一檢 b9deca6f...cf6b6b
-- 生成到發行閉合用時：__貼 git delta 結果__（6888104 → 5d42c98）
+- 生成到發行閉合用時：0:08:19（8.3 min），6888104 2026-12-22 03:29:43+08:00 → 5d42c98 2026-12-22 03:38:02+08:00；Release createdAt 2026-12-21T19:31:57Z / 北京 2026-12-22 03:31:57
 - Release：v2026.12.22-daily-9x9，Assets PDF + txt
 - Threads：https://www.threads.com/share/ENMyieay3
 
