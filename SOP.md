@@ -37,3 +37,10 @@
 - 一檢：c7f77a21014ce2ebd008dce15c2f549ef5cff2baaa7b78f43078e7fb62a6c8ca83b84d16bcf4d9badf45eb1a6078b9b8a61d6af8ae6900e94d8bd9330667af1f
 - Gist：https://gist.github.com/taiiyang/7c61aa002bbd4c47699b3d9bd0a7934b
 - 判定：txt 第438行 = 重算一檢 = Gist 內容，Gist = 本地，閉合。
+
+## 5.3 修正（2026-12-21，不向前追改）
+- 修正：不再固定 438 行。一檢 = 最後一行，sha512(除最後一行外全部正文) = 最後一行。
+- 原因：上一篇 438 行是正文本身長度，不是規則。本篇短，不補空行凑行數。
+- 本篇：2026-12-21_今日只收不發_4條入庫.txt，27 行，一檢 9d7f33c1c4e671d901e8b6891306ae6f68e2e8058b199a1dce471319206f98d8e81c6622ebbaf5c40fa282f8ad370ee070fcf2fb7d245759cd785da801862553
+- Gist：https://gist.github.com/taiiyang/7c61aa002bbd4c47699b3d9bd0a7934b
+- 舊哈希 c7f77a21 作廢，不認。
