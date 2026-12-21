@@ -85,6 +85,10 @@
 - 雜湊附於正文後，長串每 32 字斷行
 - 編譯加 --font-path ~/.local/share/fonts
 - 不用 fpdf2，不另創模板
+- 對齊：左對齊，`justify: false`，禁止 `justify: true` 兩端對齊
+- 兩步編譯：`make_pdf12.py <目錄名>` 只生成 `.typ`，不編 PDF；必須再跑 `typst compile --font-path ~/.local/share/fonts <目錄>/<檔案>.typ <目錄>/<檔案>.pdf`
+- 調用：只傳目錄名，例如 `python3 make_pdf12.py trump-gop-20261222`，禁止傳 `xxx.txt` 路徑
+- 驗證：PDF 時間戳必須是現在，`git commit` 必須包含 `.typ + .pdf`，否則就是沒編出來
 
 ### 6.5 資料夾：三件套，一份 PDF
 - txt + pdf + README.txt
