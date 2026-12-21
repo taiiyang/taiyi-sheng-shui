@@ -1,6 +1,6 @@
 #set page(paper:"a4",margin:2.5cm)
 #set text(font:"Noto Sans CJK TC",size:12pt)
-#set par(leading:0.9em,spacing:1.2em,justify:true)
+#set par(leading:0.9em,spacing:1.2em,justify:false)
 #show heading: set text(size:12pt,weight:"bold")
 #show strong: set text(size:12pt)
 #show emph: set text(size:12pt)
