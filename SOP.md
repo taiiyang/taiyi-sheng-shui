@@ -44,3 +44,12 @@
 - 本篇：2026-12-21_今日只收不發_4條入庫.txt，27 行，一檢 9d7f33c1c4e671d901e8b6891306ae6f68e2e8058b199a1dce471319206f98d8e81c6622ebbaf5c40fa282f8ad370ee070fcf2fb7d245759cd785da801862553
 - Gist：https://gist.github.com/taiiyang/7c61aa002bbd4c47699b3d9bd0a7934b
 - 舊哈希 c7f77a21 作廢，不認。
+
+## 5.4 PDF 模板（2026-12-21，不向前追改）
+- 模板：make_pdf12.py，已入庫 e21fa46
+- 引擎：Typst，版式 A4，邊距 2.5cm
+- 字體：Noto Sans CJK TC，12pt
+- 段距：leading 0.9em，spacing 1.2em
+- 哈希：附於正文後，長串每 32 字斷行
+- 編譯：加 --font-path ~/.local/share/fonts
+- 此後 PDF 一律套此模板，不用 fpdf2，不另創模板。
