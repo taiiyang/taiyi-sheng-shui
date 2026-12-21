@@ -14,3 +14,5 @@ Gist: https://gist.github.com/taiiyang/705f2b1575d25748134d7eb929c75006
 呈現pdf sha-512 6c9410798705be204e87b923f3dc9ad8e495b82f8d5893ded3e4d50a918f091b955c3f6da44148997f87a8dcbf005778f9af4e90322f78fc296edee6910d882c
 PDF模板: Typst A4 邊距2.5cm Noto Sans CJK TC 12pt leading0.9em spacing1.2em statement附正文後
 PDF結尾只留一檢三檢及聲明,二檢四檢不入PDF。
+README: README.md 637 bytes
+README sha-512 6f123c3c9b0650a952997fd63c9ce6299798cda76155586947aefc7f4b6e559aee6fd0ef2055b6c48f3cb3fae2f7020ffb22a6658fc24af89703ef2b74504ec7

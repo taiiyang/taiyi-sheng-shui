@@ -77,3 +77,7 @@ taiiyang archive
 - PDF: A4 Noto Sans CJK TC 12號原文本直排,結尾一檢三檢加評論免責立場聲明,519K sha256 ef985dab...88285
 - Threads: https://www.threads.com/share/GBhh9WX9U
 - 規則: manifest五檢俱全,正文尾一檢,PDF一三檢,manifest帶pdf與README sha-512
+- 冬月十三 stablecoin-20261221: 穩定幣長文,正文12002漢字
+- Gist同頁四件: stablecoin-20261221.txt stablecoin-20261221.sha512 manifest.txt statement.txt https://gist.github.com/taiiyang/705f2b1575d25748134d7eb929c75006
+- 文件夾: stablecoin-20261221/ 內 txt sha512 pdf source.pdf README manifest statement typ
+- 正文一檢入gist,PDF結尾一檢三檢,二檢四檢不入PDF
