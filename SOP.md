@@ -1,3 +1,29 @@
+# SOP 置頂 · 2026-12-23 08:20 更新
+
+## 冬月十五實測：12000漢字一件 47分鐘閉合
+- 07:33 下令 → 08:20 Download + Threads 全閉合
+- 正文 12000 / 本文 43110 bytes / 一檢 c485f046...6f7575
+- Git 528a395 + 表 cb69096 + 補Release 98098b5
+- Gist de8fa5992129601d5a2d47ce5fd67ecf
+- Release dongyue15-20261223
+- Threads FdxeVnm9o
+
+## 一套執行順序，絕不亂序
+1. 寫正文 → 壓到定額 → head -n -1 | sha512sum → 尾行一檢 → manifest / statement
+2. make_pdf → typst compile → pdftotext 抽文字 diff → ./publish.sh --check
+3. git add <當件>/ → commit → git push origin main（全寫 git，不要 t）
+4. gh gist create <txt> <manifest> <statement> <README> → 記完整ID → gh gist view 下載 → diff 必須空
+5. README.md 表入行（bytes / 一檢 / Gist / Release 待建）
+6. gh release create <tag> + pdf + txt → 把表裡「待建」換成真 Release 連結 → 再推一次
+7. Threads 發 manifest 版（一檢全文，不截斷）→ cp pdf + txt 到 /sdcard/Download/
+
+## 禁止
+- 禁止 /tmp，禁止 fitz，PDF 抽文字只用 pdftotext + 當前目錄
+- 禁止 git add -A，禁止動舊件 M / ??
+- 禁止短 ID，Gist / Release 一律完整 ID
+- 禁止改 txt，正文以原版 txt 為準，只修 manifest / Gist / PDF
+- 二至五檢放棄，此後判定只看一檢
+
 # 太一生水 SOP
 ## 0. 總規則
 - 以原版 txt 為準，不動正文。
