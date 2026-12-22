@@ -233,3 +233,49 @@
 - 第一版 `trump-gop` 用 `sha256`（64 位），一檢 `38455107...` 已作廢；重發 `r1` 改 `sha512`（128 位），一檢 `de262d24...27d`。
 - 舊 Threads 貼的是廢版，已停用；新 Threads `r1`：`https://www.threads.com/share/Gc5eGOiyI`，`ce506af` 已推。
 - `2026-12-22_daily-9x9` Gist 一檢 `b9deca6f...6b6b` 經 `head -n -1 | sha512sum` 重算通過，`lines: 20` 與 `wc -l` 一致。
+
+## 2026-12-22 10:55  small-crypto-20261222 執行錯誤總結 / 優化流程
+
+### 錯 1：PDF 無聲明
+- 現象：PDF 最後無 Statement，txt 有 statement.txt 但 typ 沒拼進去
+- 修正：typ 末尾 `#pagebreak()` + `Statement / 聲明` + statement.txt 全文，再 compile
+- SOP：以後 PDF 必須含聲明頁，`pdftotext | grep Statement` 必驗
+
+### 錯 2：一檢 128 位出邊
+- 現象：聲明頁 128 位 hex 一行出邊
+- 修正：typ 裡 128 位拆 4 行，每行 32 字；typ 長行 >90 字自動斷行；txt 原版不動
+- SOP：`grep -n 930437ec typ` 必須是 4 行，`pdftotext | grep -A4 一檢` 驗 4 行
+
+### 錯 3：Gist 傳 PDF 失敗
+- 現象：`gh gist create ... pdf` 報 `binary file not supported`
+- 修正：Gist 只放 txt：txt + manifest + statement + README.md；PDF 走 Release
+- SOP：Gist 永不放 PDF
+
+### 錯 4：TLS unexpected eof
+- 現象：`git push` 報 TLS connect error
+- 修正：重推一次 `git push || git push`，不改配置
+- SOP：TLS 抖動先重試，不動遠端 / 不動證書
+
+### 錯 5：README 放錯表
+- 現象：小幣種誤入冬月十四表，十四已完稿封表，此件是入十五內容
+- 修正：從十四表刪出，移至十五表 CATFI 行後；留歷史思考註解，不刪原令
+- SOP：表按批次不按日曆日期；十四封表不動；放錯表要留 `<!-- 歷史思考 -->`，不改歷史
+
+### 錯 6：git add 誤傷別件
+- 現象：`git status` 一堆 SOP.bak / release-assets / usdc-china 等未入庫文件
+- 修正：永不 `git add .`，只 `git add README.md <件名>/`
+- SOP：`git add` 必須帶件名，推前 `git diff --stat` 只看本件
+
+### 錯 7：Download 看到舊版
+- 現象：`~/Download` 是新版 290K，`/sdcard/Download` 是舊版 288K，手機檔案 App 看的是後者
+- 修正：兩個位置都 `cp -f` 蓋，`ls -lh` 兩邊都要是新版
+- SOP：PDF 改後，`~/Download` + `/sdcard/Download` 雙蓋，驗 `pdftotext | grep Statement`
+
+### 本件閉合清單
+- txt 12000 漢字，CHECK PASS，一檢 930437ec...11d8
+- Gist：https://gist.github.com/taiiyang/260034bdce6affff02d28e5888cdc9bb
+- Release：https://github.com/taiiyang/taiyi-sheng-shui/releases/tag/small-crypto-20261222
+- README：冬月十五表，小幣種行
+- Threads：https://www.threads.com/share/ITy5kgpa_
+- Download：雙位置 290K 新版
+
