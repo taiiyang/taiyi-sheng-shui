@@ -1,3 +1,41 @@
+# SOP 置頂 · 2026-12-22 09:35 Asia/Shanghai · CATFI 復盤
+
+## 錯 1：豆腐塊
+- 錯：Typst 報 `unknown font family`，還硬編，PDF 全豆腐塊。
+- 改：字體在 `~/.local/share/fonts/`，編譯必須加 `--font-path ~/.local/share/fonts`，字體名用 `Noto Sans CJK TC`，不猜 SC / Noto Sans TC。
+- 驗：`pdffonts` 出 `NotoSansCJK`，不是 `LibertinusSerif`；`pdftotext` 前 5 行是中文。
+
+## 錯 2：PDF 結尾無聲明
+- 錯：短英文 PDF 只留正文，漏一檢 / 來源 / 以 txt 為準。
+- 改：結尾必有 Statement / 聲明：短英文版 + 以原版 txt 為準 + Body bytes + 一檢 + 僅一檢 + 來源 + Gist + Release。
+- 驗：`pdftotext | tail -15` 能看到聲明全文。
+
+## 錯 3：字號混用
+- 錯：typ 第一行 `11pt` / 聲明 `10pt`，和全篇 12pt 混了。
+- 改：全篇 12pt，聲明也是 12pt，不存在 10pt / 11pt。`grep "size:" *.typ` 只剩 12pt。
+- 驗：`grep -n "set text"` 是 `Noto Sans CJK TC, 12pt`。
+
+## 錯 4：長串出邊，改了 3 次沒生效
+- 錯：零寬空格 `\u200b` Typst 不認；`\` 硬斷 Typst 不認；拆獨立段落 Typst 又連回；還留孤 `/` 導致 `expected colon` 編譯失敗，PDF 還是舊版。
+- 改：不要在 typ 裡猜斷行。原版 txt 不動，另做 `for_pdf.txt`，一檢拆成 4 行，每行 32 字，段間空一行；typ 改 `#include "for_pdf.txt"`。
+- 驗：`pdftotext -layout | grep -E "9b183d46|7c0c3415|9cc91beb|860714a7"` 出 8 行，每行 32 字；`awk '{ if (length($0)>90) }'` 空輸出。
+
+## 錯 5：正文一檢不在 typ 裡
+- 錯：前 3 次只改 typ，正文一檢在 `#include "*.txt"` 的 txt 裡，改不到。
+- 改：先 `grep -n "一檢|Check-1" *.typ` 定位。如果 typ 裡只有聲明 1 處，正文在 txt 裡，就去改 `for_pdf.txt`，不要再改 typ。
+- 驗：`grep -n "for s in"` / `grep -n "include"` 對上，正文 + 聲明各 1 處。
+
+## CATFI 定版判準（以後每件都按這個驗）
+- `typst compile --font-path ~/.local/share/fonts` 出 `COMPILE_OK`，無警告
+- `pdffonts` 有 `NotoSansCJK`
+- `pdftotext -layout | awk length>90` 空輸出
+- `pdftotext | tail -15` 有聲明
+- `grep "size:"` 只剩 12pt
+- 原版 txt 不動，`for_pdf.txt` 只做 PDF 拆行
+- 再 `gh release upload --clobber` + `git push` + `cp ... /sdcard/Download/`
+
+---
+
 # SOP 置頂 · 2026-12-23 08:20 更新
 
 ## 冬月十五實測：12000漢字一件 47分鐘閉合
