@@ -286,3 +286,10 @@
 - Gist / Release 仍可單本發，但 Git 倉只用主倉。
 - 開新倉須先經主人明確同意，否則一律不開。
 - 錯倉處理：搬回主倉，驗證 sha512 一致後，再刪錯倉。
+
+## 禁隨便開倉 (2026-12-22 補，Bloomberg 2026 Old Money 教訓)
+- 禁止為單本書 / 單篇文章隨便開新倉 (如 bloomberg-2026-old-money 屬錯倉)。
+- 所有書一律入主倉 taiyi-sheng-shui 當文件夾：taiyi-sheng-shui/<書名>/，內含 txt + typ + pdf + manifest + statement + README。
+- Gist / Release 仍可單本發，但 Git 倉只用主倉。
+- 開新倉須先經主人明確同意，否則一律不開。
+- 錯倉處理：搬回主倉，驗證 sha512 一致後，再刪錯倉。
