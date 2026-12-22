@@ -96,3 +96,4 @@ taiiyang archive
 - PDF: A4 Noto Sans CJK TC 12號原文本直排,結尾一檢三檢加評論免責立場聲明,519K sha256 ef985dab...88285
 - Threads: https://www.threads.com/share/GBhh9WX9U
 - 規則: manifest五檢俱全,正文尾一檢,PDF一三檢,manifest帶pdf與README sha-512
+| 2026-12-23<br>冬月十五 | 2026-12-23_資訊_news-20261223：news-20261223 | 2813 | 1ec855d8...f9 | 正體,僅一檢 | https://gist.github.com/taiiyang/87b95aea9009e1e86a6c70614ef21210 | https://github.com/taiiyang/taiyi-sheng-shui/releases/tag/news-20261223 <br>Threads: https://www.threads.com/share/D5janhl6T |
