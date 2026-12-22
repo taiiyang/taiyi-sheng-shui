@@ -6,6 +6,8 @@ taiiyang archive
 |---|---|---|---|---|---|---|
 | 2026-12-23<br>冬月十五 | 2026-12-23_冬月十五_circle五性必讀報告：Circle 五性必讀報告 | 43110 | c485f046...6f7575 | 僅一檢，二至五檢放棄 | https://gist.github.com/taiiyang/de8fa5992129601d5a2d47ce5fd67ecf | https://github.com/taiiyang/taiyi-sheng-shui/releases/tag/dongyue15-20261223 |
 | 2026-12-22 | 2026-12-22_CATFI_韓國DEX拉地毯案卷宗：CATFI 韓國DEX拉地毯案卷宗 | 10164 | 9b183d46...093c39 | 僅一檢，二至五檢放棄 | https://gist.github.com/taiiyang/aa2fa97cea8c9aa6adf65a70aff57ad0 | https://github.com/taiiyang/taiyi-sheng-shui/releases/tag/catfi-20261222 |
+| 2026-12-22 | 2026-12-22_小幣種_不可忽視的小加密貨種備忘錄 small-crypto-20261222：CHECK PASS | 43534 | 930437ec...11d8 | 僅一檢，二至五檢放棄 | https://gist.github.com/taiiyang/260034bdce6affff02d28e5888cdc9bb | https://github.com/taiiyang/taiyi-sheng-shui/releases/tag/small-crypto-20261222 |
+<!-- 歷史思考 2026-12-22：小幣種原誤入冬月十四表，冬月十四已完稿封表，此件為入十五內容，移至冬月十五表。原令保留，不改歷史。 -->
 
 冬月十四表
 
@@ -15,8 +17,6 @@ taiiyang archive
 | 2026-12-22 冬月十四 | 太一生水全書 taiyi-sheng-shui-full-20261221：SEAL-1 一檢 7312b4a1c5520225 | 132364 | 93afbc6c...400656 | 7312b4a1...fa0bd4 | https://gist.github.com/taiiyang/eae7001d0c93ea67f5c9c9dd52c4cacb | v20261221-taiyi-full <br>Threads: https://www.threads.com/share/HGJf7Cum8 |
 | 2026-12-22 冬月十四 | Anthropic抵制簡報declaude-20261221：對外封禁預訓練只供內部引DeClaude | 1253 | c2aa08de...312ed4 | 4675f023...98bc39 | https://gist.github.com/taiiyang/d069ce5df65c83beb59e8211f7715782 | v20261221-declaude |
 | 2026-12-22 冬月十四 | 穩定幣長文stablecoin-20261221 | 41929 | 41a4aa86...8331e0 | f700e16e...7a5de3 | https://gist.github.com/taiiyang/705f2b1575d25748134d7eb929c75006 | v20261221-stablecoin <br>Threads: https://www.threads.com/share/F6y6iXVs_ |
-| 2026-12-22 冬月十四 | 2026-12-22_小幣種_不可忽視的小加密貨種備忘錄 small-crypto-20261222：CHECK PASS | 43534 | 930437ec...11d8 | 僅一檢，二至五檢放棄 | https://gist.github.com/taiiyang/260034bdce6affff02d28e5888cdc9bb | https://github.com/taiiyang/taiyi-sheng-shui/releases/tag/small-crypto-20261222 |
-<!-- 歷史思考 2026-12-22：小幣種 small-crypto-20261222 原令入冬月十五表，查表 2026-12-23=冬月十五、2026-12-22=冬月十四，按日期入冬月十四表。原令保留，不改歷史。 -->
 | 2026-12-21<br>冬月十四 | 今日只收不發 4條入庫：中東油路 / 美聯儲1月加息 / 芯片出口管制 / Gemini Helium | 1930 | 9d7f33c1...862553 | — 已放棄，不入 | https://gist.github.com/taiiyang/7c61aa002bbd4c47699b3d9bd0a7934b | [v2026.12.21-4tiao](https://github.com/taiiyang/taiyi-sheng-shui/releases/tag/v2026.12.21-4tiao)<br>Threads: https://www.threads.com/share/Gy7V_w8I8 |
 | 2026-12-22<br>冬月十四 | 今日九條 daily-9x9：正體，內亞 / 機械智能 / 加密貨幣 / 當代藝術 / 全球崩毀 / 中華民國 / 以色列 / 中國焦點·邊緣 / 貴州·興義·金融·矽谷 | 2333 | b9deca6f...cf6b6b | — 已放棄，不入 | https://gist.github.com/taiiyang/618b31cd5fa4e19ea599adc06ebaea54 | [v2026.12.22-daily-9x9](https://github.com/taiiyang/taiyi-sheng-shui/releases/tag/v2026.12.22-daily-9x9)<br>Threads: https://www.threads.com/share/ENMyieay3 |
 | 2026-12-22<br>冬月十四 | 川普與其行政系統在本次共和黨落敗以來公開有記錄的雙方互動表現備忘錄 trump-gop-20261222：2800漢字 | 9608 | de262d...27d | — 已放棄，不入 | https://gist.github.com/taiiyang/0255eacc468147cef4b8346492136e7e | [v2026.12.22-trump-gop](https://github.com/taiiyang/taiyi-sheng-shui/releases/tag/v2026.12.22-trump-gop)<br>[v2026.12.22-trump-gop-r1](https://github.com/taiiyang/taiyi-sheng-shui/releases/tag/v2026.12.22-trump-gop-r1)<br>Threads r1: https://www.threads.com/share/Gc5eGOiyI<br>Threads: https://www.threads.com/share/NJU7BO3qk |
