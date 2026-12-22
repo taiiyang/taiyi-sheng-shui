@@ -1,3 +1,58 @@
+# SOP 置頂 · 2026-12-23 03:40 Asia/Shanghai · 冬月十五 mech-exam-20261223 執行錯誤與修正
+
+## 錯 1：pip 裝 pymupdf
+- 錯：`pip install pymupdf` 取消 / 慢，還硬裝，`fitz` 不是必須。
+- 改：用已有的 `pypdf`。`python3 -c "import pypdf"` 先驗。
+- 驗：`total: 30 / out pages: 8 / Page size: A4`。
+
+## 錯 2：腳本放 /tmp，分段貼丟第一段
+- 錯：`cat > /tmp/...` + `python3 /tmp/...` 分兩段貼，只跑了第二段，`No such file`；`/tmp/*.json` 寫不進去 `Permission denied`。
+- 改：整塊一起貼，腳本 / JSON 放 `~/` 不放 `/tmp`，如 `~/make2up.py` / `~/gist-fix.json`。
+- 驗：`python3 ~/make2up.py` 能跑。
+
+## 錯 3：用 gh gist view 對 Gist
+- 錯：`gh gist view` 會換行 / 截尾，字數 / 尾巴都不准。
+- 改：對 Gist 正文一律用 Raw：`curl -sL https://gist.githubusercontent.com/.../raw/<file> -o ~/gist-raw.txt` 再 `wc -m / sha512sum / diff`。
+- 驗：Raw 字數 = 本地字數。
+
+## 錯 4：SHA-256 / SHA-512 混了
+- 錯：一檢是 SHA-512（128 位十六進），卻用 `sha256sum` 對，永遠對不上。
+- 改：一律 `sha512sum`，不要重算成 SHA-256。
+- 驗：去哈希行正文 `sha512` = manifest 里的 `sha512`。
+
+## 錯 5：哈希自指，拿全文哈希否 manifest
+- 錯：正文末尾追加了哈希行，`sha512(全文)` 永遠 ≠ 哈希，就說 manifest 錯。
+- 改：manifest 里的 `sha512` 是去哈希行正文的哈希，`chars` 是含哈希行的全文。本件：正文 32002 + 哈希行 129 = 32131。
+- 驗：`body = 去最後一行哈希`，`sha512(body) = 7fb1...`。
+
+## 錯 6：Gist 上傳截尾，少了 5 + 哈希行
+- 錯：Gist 第一次只有 32000 字，少了 `5\n` + 哈希行，就只補 manifest。
+- 改：`5` 在 `.typ` 里有（`封存5`），是正文不是贅字。修法是重傳全文 32131 字 + 補第二文件。
+- 驗：Raw 尾巴 = `...封存5` + `7fb1...`，`wc -m = 32131`。
+
+## 錯 7：Gist 缺文件，以為只有正文
+- 錯：Gist 必須三件齊，正文 `.txt` + `manifest.txt` + `statement.txt`，缺一就是未封。
+- 改：`gh api -X PATCH gists/<id> --input ~/gist-fix.json` 加 / 改文件，不重建 Gist，不改 Gist 链接，README 不用動。
+- 驗：`gh gist view <id> --filename manifest.txt` 能看到全文，Raw 字數 32131。
+
+## 錯 8：README bytes 手填，bytes / chars 混了
+- 錯：`本文bytes` 手填 / 用字數代替。
+- 改：`本文bytes` 用 `wc -c` 實測。本件 `.txt` = 88727 bytes，`chars` = 32131 字，兩數不同。
+- 驗：`wc -c` = README 里的 bytes。
+
+## 錯 9：manifest / 哈希當命令貼進終端
+- 錯：把 manifest 內容當命令貼，報 `No command chars: / sha512: / gist:`。
+- 改：manifest / 哈希只貼進文件 / `gh api --input` 的 JSON，不直接當命令貼。
+- 驗：終端無 `No command`。
+
+## 錯 10：Threads 沒發就補 README
+- 錯：README 先補 Threads，链接是空的。
+- 改：Threads 發完，拿 `https://www.threads.com/share/<id>` 再補，格式：`Release <br>Threads: ...`。本件：`GCcuHz9t4`。
+- 驗：`grep mech-exam README.md` 有 `Threads:`。
+
+## 下一輪開工前三數必對
+- 本地 `.txt` 字數 / Raw Gist 字數 / manifest `chars` 三數一致 + 去哈希行哈希一致，才算封。有一數不對就停，不要推。
+
 # SOP 置頂 · 2026-12-22 08:42 Asia/Shanghai · CATFI 復盤
 
 ## 錯 1：豆腐塊
