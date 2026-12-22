@@ -1,5 +1,6 @@
 # SOP 置頂 · 2026-12-23 07:33 更新 · 廣州海珠地方時 UTC+8 北京時間 · shelun-20261223 一套執行總結
 publish.sh 與 SOP.md 均為 Meta AI 起草，錯歸起草方，不歸執行方。下次讀檔先按置頂最新改進走。
+本輪確認：以已執行並親手製定之可閉合標準，超度當時判斷，判斷可重啟，本輪確認正確。
 ## 本次正誤
 - 正：一檢封死 8129/16221/30d06f71...9672d5，原版 txt 不動；PDF CHECK PASS；只發 GitHub Git，不發中國本土化仿造的 git；Gist 4 件 DIFF_EMPTY；Threads 已補錄。
 - 誤 1：publish.sh 選 txt 抓到 for_pdf.txt，尾行空誤判 FAIL。改：選 txt 必須排除 for_pdf.txt。
