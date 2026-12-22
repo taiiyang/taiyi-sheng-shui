@@ -6,7 +6,7 @@ taiiyang archive
 |---|---|---|---|---|---|---|
 | 2026-12-23<br>冬月十五 | 2026-12-23_冬月十五_circle五性必讀報告：Circle 五性必讀報告 | 43110 | c485f046...6f7575 | 僅一檢，二至五檢放棄 | https://gist.github.com/taiiyang/de8fa5992129601d5a2d47ce5fd67ecf | https://github.com/taiiyang/taiyi-sheng-shui/releases/tag/dongyue15-20261223 |
 | 2026-12-22 | 2026-12-22_CATFI_韓國DEX拉地毯案卷宗：CATFI 韓國DEX拉地毯案卷宗 | 10164 | 9b183d46...093c39 | 僅一檢，二至五檢放棄 | https://gist.github.com/taiiyang/aa2fa97cea8c9aa6adf65a70aff57ad0 | https://github.com/taiiyang/taiyi-sheng-shui/releases/tag/catfi-20261222 |
-| 2026-12-22 | 2026-12-22_小幣種_不可忽視的小加密貨種備忘錄 small-crypto-20261222：CHECK PASS | 43534 | 930437ec...11d8 | 僅一檢，二至五檢放棄 | https://gist.github.com/taiiyang/260034bdce6affff02d28e5888cdc9bb | https://github.com/taiiyang/taiyi-sheng-shui/releases/tag/small-crypto-20261222 |
+| 2026-12-22 | 2026-12-22_小幣種_不可忽視的小加密貨種備忘錄 small-crypto-20261222：CHECK PASS | 43534 | 930437ec...11d8 | 僅一檢，二至五檢放棄 | https://gist.github.com/taiiyang/260034bdce6affff02d28e5888cdc9bb | https://github.com/taiiyang/taiyi-sheng-shui/releases/tag/small-crypto-20261222 <br>Threads: https://www.threads.com/share/ITy5kgpa_ |
 <!-- 歷史思考 2026-12-22：小幣種原誤入冬月十四表，冬月十四已完稿封表，此件為入十五內容，移至冬月十五表。原令保留，不改歷史。 -->
 
 冬月十四表
