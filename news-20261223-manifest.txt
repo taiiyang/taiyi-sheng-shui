@@ -1,5 +1,5 @@
 file: news-20261223.txt
-chars: 1361
-bytes: 2813
+chars: 1490
+bytes: 2942
 sha512: 1ec855d877fbbd130ca073911175032f1aae363eb873d53626231ffabda12e8ec538c92c3198995c9c0e75f309dfbfed5f7447dfb62a807d83bd4ec28539a8f9
-note: 正體中文,1287漢字內主體,貴州/興義/金融五分鐘為熱榜快照非精確閱讀量
+note: 正體中文,去雜湊行正文1361字2813bytes,一檢=去雜湊行正文sha512,雜湊行=純雜湊+換行,同mech-exam格式

@@ -6,6 +6,7 @@ taiiyang archive
 |---|---|---|---|---|---|---|
 | 2026-12-23<br>冬月十五 | 2026-12-23_冬月十五_circle五性必讀報告：Circle 五性必讀報告 | 43110 | c485f046...6f7575 | 僅一檢，二至五檢放棄 | https://gist.github.com/taiiyang/de8fa5992129601d5a2d47ce5fd67ecf | https://github.com/taiiyang/taiyi-sheng-shui/releases/tag/dongyue15-20261223 |
 | 2026-12-23<br>冬月十五 | 2026-12-23_冬月十五_mech-exam-20261223：mech-exam-20261223 | 88727 | 7fb1f4a8...abe9feb | 僅一檢，二至五檢放棄 | https://gist.github.com/taiiyang/1c1b732d15d14d124abbd9596b1b50af | https://github.com/taiiyang/taiyi-sheng-shui/releases/tag/mech-exam-20261223 <br>Threads: https://www.threads.com/share/GCcuHz9t4 |
+| 2026-12-23<br>冬月十五 | 2026-12-23_冬月十五_資訊_news-20261223：news-20261223 | 2942 | 1ec855d8...f9 | 僅一檢，二至五檢放棄 | https://gist.github.com/taiiyang/87b95aea9009e1e86a6c70614ef21210 | https://github.com/taiiyang/taiyi-sheng-shui/releases/tag/news-20261223 <br>資料夾：news-20261223/ |
 | 2026-12-22 | 2026-12-22_CATFI_韓國DEX拉地毯案卷宗：CATFI 韓國DEX拉地毯案卷宗 | 10164 | 9b183d46...093c39 | 僅一檢，二至五檢放棄 | https://gist.github.com/taiiyang/aa2fa97cea8c9aa6adf65a70aff57ad0 | https://github.com/taiiyang/taiyi-sheng-shui/releases/tag/catfi-20261222 |
 | 2026-12-22 | 2026-12-22_小幣種_不可忽視的小加密貨種備忘錄 small-crypto-20261222：CHECK PASS | 43534 | 930437ec...11d8 | 僅一檢，二至五檢放棄 | https://gist.github.com/taiiyang/260034bdce6affff02d28e5888cdc9bb | https://github.com/taiiyang/taiyi-sheng-shui/releases/tag/small-crypto-20261222 <br>Threads: https://www.threads.com/share/ITy5kgpa_ |
 | 2026-12-22 | bloomberg-2026-old-money：Bloomberg Richest Families 2026 - Old Money Vol1-Vol4 全書封存 | 27169 | caa6c8cd...89f4 | 僅一檢，二至五檢放棄 | https://gist.github.com/taiiyang/b84c2ddac385d00636d0e52d34aeb01a | https://github.com/taiiyang/taiyi-sheng-shui/releases/tag/bloomberg-2026-old-money <br>Threads: https://www.threads.com/share/ENsE90vi6 |
@@ -96,4 +97,4 @@ taiiyang archive
 - PDF: A4 Noto Sans CJK TC 12號原文本直排,結尾一檢三檢加評論免責立場聲明,519K sha256 ef985dab...88285
 - Threads: https://www.threads.com/share/GBhh9WX9U
 - 規則: manifest五檢俱全,正文尾一檢,PDF一三檢,manifest帶pdf與README sha-512
-| 2026-12-23<br>冬月十五 | 2026-12-23_資訊_news-20261223：news-20261223 | 2813 | 1ec855d8...f9 | 正體,僅一檢 | https://gist.github.com/taiiyang/87b95aea9009e1e86a6c70614ef21210 | https://github.com/taiiyang/taiyi-sheng-shui/releases/tag/news-20261223 <br>Threads: https://www.threads.com/share/D5janhl6T |
+| 2026-12-23<br>冬月十五 | 2026-12-23_資訊_news-20261223：news-20261223 | 2942 | 1ec855d8...f9 | 正體,僅一檢 | https://gist.github.com/taiiyang/87b95aea9009e1e86a6c70614ef21210 | https://github.com/taiiyang/taiyi-sheng-shui/releases/tag/news-20261223 <br>Threads: https://www.threads.com/share/D5janhl6T |
