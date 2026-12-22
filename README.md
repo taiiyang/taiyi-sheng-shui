@@ -1,9 +1,5 @@
-# 太乙生水 taiyi-sheng-shui · 丙午冬月 · 廣州海珠三五一室
+taiiyang archive
 
-Gist：https://gist.github.com/taiiyang
-Threads：@taiiyanghere https://www.threads.com/@taiiyanghere?invite=0
-
-> 標題要有可讀的內容詞組，不要只剩編號。編號是索引，詞組是內容。
 
 ## 置頂 · 冬月十六日表格（明日）
 
@@ -11,15 +7,103 @@ Threads：@taiiyanghere https://www.threads.com/@taiiyanghere?invite=0
 | --- | --- | --- | --- | --- |
 | 2026-12-24 | 丙午冬月十六 | 廣州海珠三五一室 | 待填：今日內容精選詞組 | 待上傳 |
 
-## 冬月十五全表 · 2026-12-23 · 不要丟
+冬月十五表
 
-| 日期 | 農曆 | 地點 | 內容 | 檔案 / Release |
-| --- | --- | --- | --- | --- |
-| 2026-12-23 | 丙午冬月十五 | 廣州海珠三五一室 | 今日內容精選 · 64頁 | TTFOR-20261223.pdf / Release TTFOR-20261223 |
-| 2026-12-23 | 丙午冬月十五 | 廣州海珠三五一室 | 列印檔案 · 17頁 | TTFOR-20261223-5p-4print.pdf |
-| 2026-12-23 | 丙午冬月十五 | 廣州海珠三五一室 | 今日資訊 9條：內亞 / 中亞 / 晶片追蹤法 / Meta開源驗證 / Rocket收入 | news-20261223.pdf / Release news-20261223 |
+| 日期 | 件 | 本文bytes | 一檢 | 三檢 | Gist | Release |
+|---|---|---|---|---|---|---|
+| 2026-12-23<br>冬月十五 | 2026-12-23_冬月十五_circle五性必讀報告：Circle 五性必讀報告 | 43110 | c485f046...6f7575 | 僅一檢，二至五檢放棄 | https://gist.github.com/taiiyang/de8fa5992129601d5a2d47ce5fd67ecf | https://github.com/taiiyang/taiyi-sheng-shui/releases/tag/dongyue15-20261223 |
+| 2026-12-23<br>冬月十五 | 2026-12-23_冬月十五_mech-exam-20261223：mech-exam-20261223 | 88727 | 7fb1f4a8...abe9feb | 僅一檢，二至五檢放棄 | https://gist.github.com/taiiyang/1c1b732d15d14d124abbd9596b1b50af | https://github.com/taiiyang/taiyi-sheng-shui/releases/tag/mech-exam-20261223 <br>Threads: https://www.threads.com/share/GCcuHz9t4 |
+| 2026-12-23<br>冬月十五 | 2026-12-23_冬月十五_資訊_news-20261223：news-20261223 | 2942 | 1ec855d8...f9 | 僅一檢，二至五檢放棄 | https://gist.github.com/taiiyang/87b95aea9009e1e86a6c70614ef21210 | https://github.com/taiiyang/taiyi-sheng-shui/releases/tag/news-20261223 <br>資料夾：news-20261223/ |
+| 2026-12-23<br>冬月十五 | TTFOR-20261223：今日內容精選 · 內亞中亞 · 晶片追蹤法 · Meta開源驗證 · Rocket收入神話 | 64頁 PDF | — | 僅一檢，二至五檢放棄 | https://gist.github.com/taiiyang | https://github.com/taiiyang/taiyi-sheng-shui/releases/tag/TTFOR-20261223 |
+| 2026-12-23<br>冬月十五 | TTFOR-20261223-5p-4print：列印檔案 | 17頁 PDF | — | 僅一檢，二至五檢放棄 | https://gist.github.com/taiiyang | https://github.com/taiiyang/taiyi-sheng-shui/releases/tag/TTFOR-20261223 |
+| 2026-12-22 | 2026-12-22_CATFI_韓國DEX拉地毯案卷宗：CATFI 韓國DEX拉地毯案卷宗 | 10164 | 9b183d46...093c39 | 僅一檢，二至五檢放棄 | https://gist.github.com/taiiyang/aa2fa97cea8c9aa6adf65a70aff57ad0 | https://github.com/taiiyang/taiyi-sheng-shui/releases/tag/catfi-20261222 |
+| 2026-12-22 | 2026-12-22_小幣種_不可忽視的小加密貨種備忘錄 small-crypto-20261222：CHECK PASS | 43534 | 930437ec...11d8 | 僅一檢，二至五檢放棄 | https://gist.github.com/taiiyang/260034bdce6affff02d28e5888cdc9bb | https://github.com/taiiyang/taiyi-sheng-shui/releases/tag/small-crypto-20261222 <br>Threads: https://www.threads.com/share/ITy5kgpa_ |
+| 2026-12-22 | bloomberg-2026-old-money：Bloomberg Richest Families 2026 - Old Money Vol1-Vol4 全書封存 | 27169 | caa6c8cd...89f4 | 僅一檢，二至五檢放棄 | https://gist.github.com/taiiyang/b84c2ddac385d00636d0e52d34aeb01a | https://github.com/taiiyang/taiyi-sheng-shui/releases/tag/bloomberg-2026-old-money <br>Threads: https://www.threads.com/share/ENsE90vi6 |
+<!-- 歷史思考 2026-12-22：小幣種原誤入冬月十四表，冬月十四已完稿封表，此件為入十五內容，移至冬月十五表。原令保留，不改歷史。 -->
 
-## 往期索引
+冬月十四表
 
-- news-20261223：今日資訊 9條，見 Release news-20261223
-- TTFOR-20261223：今日內容精選，見 Release TTFOR-20261223
+| 日期 | 件 | 本文bytes | 一檢 | 三檢 | Gist | Release |
+|---|---|---|---|---|---|---|
+| 2026-12-22 冬月十四 | 今冬厄爾尼諾在中國附近的表現研究備忘錄 elnino-china-20261221：SEAL-1 五檢齊 | 28152 | 12e74e83...306057 | 42e1d43f...65bcb | https://gist.github.com/taiiyang/00092ec293fdfd0077f63fb120d4ff79 | https://github.com/taiiyang/taiyi-sheng-shui/releases/tag/elnino-china-20261221 |
+| 2026-12-22 冬月十四 | 太一生水全書 taiyi-sheng-shui-full-20261221：SEAL-1 一檢 7312b4a1c5520225 | 132364 | 93afbc6c...400656 | 7312b4a1...fa0bd4 | https://gist.github.com/taiiyang/eae7001d0c93ea67f5c9c9dd52c4cacb | v20261221-taiyi-full <br>Threads: https://www.threads.com/share/HGJf7Cum8 |
+| 2026-12-22 冬月十四 | Anthropic抵制簡報declaude-20261221：對外封禁預訓練只供內部引DeClaude | 1253 | c2aa08de...312ed4 | 4675f023...98bc39 | https://gist.github.com/taiiyang/d069ce5df65c83beb59e8211f7715782 | v20261221-declaude |
+| 2026-12-22 冬月十四 | 穩定幣長文stablecoin-20261221 | 41929 | 41a4aa86...8331e0 | f700e16e...7a5de3 | https://gist.github.com/taiiyang/705f2b1575d25748134d7eb929c75006 | v20261221-stablecoin <br>Threads: https://www.threads.com/share/F6y6iXVs_ |
+| 2026-12-21<br>冬月十四 | 今日只收不發 4條入庫：中東油路 / 美聯儲1月加息 / 芯片出口管制 / Gemini Helium | 1930 | 9d7f33c1...862553 | — 已放棄，不入 | https://gist.github.com/taiiyang/7c61aa002bbd4c47699b3d9bd0a7934b | [v2026.12.21-4tiao](https://github.com/taiiyang/taiyi-sheng-shui/releases/tag/v2026.12.21-4tiao)<br>Threads: https://www.threads.com/share/Gy7V_w8I8 |
+| 2026-12-22<br>冬月十四 | 今日九條 daily-9x9：正體，內亞 / 機械智能 / 加密貨幣 / 當代藝術 / 全球崩毀 / 中華民國 / 以色列 / 中國焦點·邊緣 / 貴州·興義·金融·矽谷 | 2333 | b9deca6f...cf6b6b | — 已放棄，不入 | https://gist.github.com/taiiyang/618b31cd5fa4e19ea599adc06ebaea54 | [v2026.12.22-daily-9x9](https://github.com/taiiyang/taiyi-sheng-shui/releases/tag/v2026.12.22-daily-9x9)<br>Threads: https://www.threads.com/share/ENMyieay3 |
+| 2026-12-22<br>冬月十四 | 川普與其行政系統在本次共和黨落敗以來公開有記錄的雙方互動表現備忘錄 trump-gop-20261222：2800漢字 | 9608 | de262d...27d | — 已放棄，不入 | https://gist.github.com/taiiyang/0255eacc468147cef4b8346492136e7e | [v2026.12.22-trump-gop](https://github.com/taiiyang/taiyi-sheng-shui/releases/tag/v2026.12.22-trump-gop)<br>[v2026.12.22-trump-gop-r1](https://github.com/taiiyang/taiyi-sheng-shui/releases/tag/v2026.12.22-trump-gop-r1)<br>Threads r1: https://www.threads.com/share/Gc5eGOiyI<br>Threads: https://www.threads.com/share/NJU7BO3qk |
+| 2026-12-22<br>冬月十四 | Logos 在人之前，還是在人之後 logos-20261222 | 1507 | e6754b4c...837dd9 | — 已放棄，不入 | https://gist.github.com/taiiyang/d019f9f5be480e37db5b282af9b48e2c | [v20261222-logos](https://github.com/taiiyang/taiyi-sheng-shui/releases/tag/v20261222-logos)<br>Threads: https://www.threads.com/share/FJ-9dutJY |
+| 2026-12-22<br>冬月十四 | 三五一室丙午冬月十四實值廣州海珠 TTFOR-20261222 冬月十四全日精選合集 64頁+17頁列印：川普共和黨落敗備忘錄｜厄爾尼諾｜太乙全文｜Anthropic抵制DeClaude｜穩定幣｜每日9x9｜今日只收不發 | 224377 | 8a4cec10...35c452 | — 已放棄，不入 | https://gist.github.com/taiiyang/1a147bda7a677d1d3444452d2d7a73c4 | [v20261222-ttfor](https://github.com/taiiyang/taiyi-sheng-shui/releases/tag/v20261222-ttfor) / [Threads](https://www.threads.com/share/GXmpKOlA8) |
+
+冬月十三表
+
+| 日期 | 件 | 本文bytes | 一檢 | 三檢 | Gist | Release |
+|---|---|---|---|---|---|---|
+| 2026-12-21 冬月十三 | 選後國民黨kmt26 | 35054 | 63a62370...a9a0e8 | 3be2301b...549ca1 | https://gist.github.com/taiiyang/832bf4e693f1454d96542e70ce311064 | v20261220-kmt26 |
+| 2026-12-21 冬月十三 | 胡蘭成與中共交往實值調查hu-ccp | 81293 | dce300bf...0e058d | 7e9ecebe...12d859 | https://gist.github.com/taiiyang/5e0e448d6442b547a592bd0ad631b972 | v20261220-hu-ccp |
+| 2026-12-21 冬月十三 | 孫宇晨sun-yuchen | 12910 | fd6ce00d...e1afe8 | 6ac15bb7...3c9e72 | https://gist.github.com/taiiyang/82965bf80325814282fb40d3756e96a7 | sun-yuchen-2026-12-20 |
+| 2026-12-21 冬月十三 | 安碩台灣ETF ishares-tw-etf-2026 | 27726 | 7dda0a52...ed18bb | 136ea8f0...fdf717 | https://gist.github.com/taiiyang/7f2bfe828802c38c3643dc675b326ea5 | ishares-tw-etf-2026 |
+| 2026-12-21 冬月十三 | 河圖與哈希備忘錄hetu-hash-memo | 173559 | bcef6d97...c3227e | 7e7c6ae4...dcc4f0 | https://gist.github.com/taiiyang/7ae1c962fbe1f222f8ba2d2dbd29644f | v20261220-hetu-hash-memo |
+| 2026-12-21 冬月十三 | info正文info-20261221 | 2517 | f64e49a2...272bd8 | ae0bb9eb...e5916 | https://gist.github.com/taiiyang/6f329353e46448eb525134c96cee0a9b | v20261221-info |
+| 2026-12-21 冬月十三 | 收訊結算shouxin-20261221 | 1003 | af43849f...85d70e | b053025c...7b49af | https://gist.github.com/taiiyang/d815be274922a875e6ad6d62b46a6ab5 | v20261221-shouxin |
+| 2026-12-21 冬月十三 | 以色列示威簡報israel-20261221 | 4252 | 09fc771f...8cee47 | c7737036...b0b355 | https://gist.github.com/taiiyang/15a308fb1e2a5309fb6627767275ddd0 | v20261221-israel |
+
+
+
+冬月十二表
+
+| 日期 | 件 | 本文bytes | 一檢 | 三檢 | Gist | Release |
+|---|---|---|---|---|---|---|
+| 2026-12-20 冬月十二 | 三五一室實值廣州海珠TTFOR | 1790631 | 0351365c...ca8f96d0 | 8286714d...55800bf | https://gist.github.com/taiiyang/98a20163d5699aa50c566a860fb687bd | v20261220-ttfor |
+| 2026-12-20 冬月十二 | WAICO | 44354 | 16e0ec18...c9e4f | f0e33451...7bf | https://gist.github.com/taiiyang/66ac471cc560df111bff51f8de3b65eb | v20261220-waico |
+| 2026-12-20 冬月十二 | 資訊九條 | 2731 | 2ff4db36...3c7ecad | 28d44c3f...799183e | https://gist.github.com/taiiyang/d4a37c16a1f0292450c12758730463a2 | v20261220-xinxi |
+| 2026-12-20 冬月十二 | 川普美台互動 | 3556 | aa817b68...8b7b8 | 9e84d0c6...8cf79 | https://gist.github.com/taiiyang/deba7efb8992e8d0264420db69133063 | v20261220-trump-taiwan |
+| 2026-12-20 冬月十二 | Circle百日審計 | 30849 | a23e735d...ff279a | ad45161c...9646fb5 | https://gist.github.com/taiiyang/cbdea3089a878eebb4aba7523f8778e4 | v20261220-circle |
+| 2026-12-20 冬月十二 | 矩陣收訊結算 | 1059 | 942f6616...93082 | a9710981...21bd5 | https://gist.github.com/taiiyang/3e9066eb71105baf99cea68b6f2e811c | — |
+| 2026-12-20 冬月十二 | 離宮占廣東 | 2942 | 8d82c227...2605ed82d | 21f25ea8...344f77cfc5 | https://gist.github.com/taiiyang/39ff1d0a6aee24aa58558ac2c12ca375 | v20261220-guangdong |
+| 2026-12-19 冬月十二 | Taiyi Sheng Shui | 108318 | ff96d0c3...35640ca | 804ab978...894da3 | https://gist.github.com/taiiyang/bf221d08352621fa51a40e29188a6a48 | v20261219-taiyi |
+| 2026-12-19 冬月十二 | Shanghai inbound consumption | - | ec2d80ba...e40bb | b6df66ba...62fe | https://gist.github.com/taiiyang/1474c9e77aacc61334f90beba4b00e6c | v20261219-sh-inbound |
+| 2026-12-19 冬月十二 | 三人公開文本擷取彙編 | 91600 | 3613ebbc...5cb23d | 48eed4d9...9b47a5 | https://gist.github.com/taiiyang/a0d34bc2edab82c06c2e13052d827cba | sanren-20261219 |
+
+
+
+
+
+
+
+
+
+記錄
+- Gist同頁三件: taiyi.txt manifest.txt pdf-statement.txt https://gist.github.com/taiiyang/bf221d08352621fa51a40e29188a6a48
+- 文件夾: taiyi-sheng-shui/ 內 txt pdf README manifest pdf-statement
+- PDF結尾聲明含一檢三檢,字形損耗7字已註記,以TXT為準
+- Release: v20261219-taiyi
+
+- Gist同頁三件: sh_inbound.txt manifest.txt pdf-statement.txt https://gist.github.com/taiiyang/1474c9e77aacc61334f90beba4b00e6c
+- 文件夾: sh-inbound/ 內 txt pdf README manifest pdf-statement
+- Release: v20261219-sh-inbound
+
+- Gist同頁三件: xinxi.txt manifest.txt pdf-statement.txt https://gist.github.com/taiiyang/d4a37c16a1f0292450c12758730463a2
+- 文件夾: xinxi-20261220/ 內 txt pdf README manifest pdf-statement
+- 正文txt尾只放一檢,PDF結尾一檢三檢,二檢四檢不入PDF
+- Release: v20261220-xinxi
+- Threads: https://www.threads.com/share/GJ4VjXxUV
+
+- Gist同頁三件: trump_taiwan.txt manifest.txt pdf-statement.txt https://gist.github.com/taiiyang/deba7efb8992e8d0264420db69133063
+- 文件夾: trump-taiwan-20261220/ 內 txt pdf README manifest pdf-statement
+- 正文txt尾只放一檢,PDF結尾一檢三檢,二檢四檢不入PDF
+- Release: v20261220-trump-taiwan
+- Threads更正重發: https://www.threads.com/share/FKi6UmKyc
+- 規則: Gist一律公開,gh gist create 必須加 --public,不得secret
+- 冬月十三 Circle百日審計: https://gist.github.com/taiiyang/cbdea3089a878eebb4aba7523f8778e4
+- Gist同頁三件: kmt26.txt manifest.txt pdf-statement.txt https://gist.github.com/taiiyang/832bf4e693f1454d96542e70ce311064
+- 文件夾: kmt26-20261220/ 內 txt pdf README manifest pdf-statement
+- 正文txt尾只放一檢,PDF結尾一檢三檢,二檢四檢不入PDF
+- Release: v20261220-kmt26
+
+- Gist同頁三件: hu-ccp.txt manifest.txt pdf-statement.txt https://gist.github.com/taiiyang/5e0e448d6442b547a592bd0ad631b972
+- Release: v20261220-hu-ccp 內 hu-ccp-set.tar.gz hu-ccp.txt hu-ccp.pdf
+- PDF: A4 Noto Sans CJK TC 12號原文本直排,結尾一檢三檢加評論免責立場聲明,519K sha256 ef985dab...88285
+- Threads: https://www.threads.com/share/GBhh9WX9U
+- 規則: manifest五檢俱全,正文尾一檢,PDF一三檢,manifest帶pdf與README sha-512
+| 2026-12-23<br>冬月十五 | 2026-12-23_資訊_news-20261223：news-20261223 | 2942 | 1ec855d8...f9 | 正體,僅一檢 | https://gist.github.com/taiiyang/87b95aea9009e1e86a6c70614ef21210 | https://github.com/taiiyang/taiyi-sheng-shui/releases/tag/news-20261223 <br>Threads: https://www.threads.com/share/D5janhl6T |
