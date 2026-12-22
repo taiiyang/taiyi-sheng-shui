@@ -1,0 +1,3 @@
+Statement / 聲明
+本件以 TXT 為準。憑證，不是票據。不簽，不結，不兌付。
+一檢 sha512: caa6c8cdbfed25c09b7fdba7bb67a160f3e13ab7d566ea2a2145a7aca88667b51229b98fe0f26c072163164fba308cb8d035136e6cdf7e21c358a3526a9f89f4
