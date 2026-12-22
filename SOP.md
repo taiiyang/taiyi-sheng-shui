@@ -1,4 +1,4 @@
-# SOP 置頂 · 2026-12-22 09:35 Asia/Shanghai · CATFI 復盤
+# SOP 置頂 · 2026-12-22 08:42 Asia/Shanghai · CATFI 復盤
 
 ## 錯 1：豆腐塊
 - 錯：Typst 報 `unknown font family`，還硬編，PDF 全豆腐塊。
