@@ -1,3 +1,20 @@
+# SOP 置頂 · 2026-12-23 08:30 更新 · shelun-20261223 一套執行總結
+## 本次正誤
+- 正：一檢封死 8129/16221/30d06f71...9672d5，原版 txt 不動；PDF CHECK PASS；只發 GitHub Git，不發中國本土化仿造的 git；Gist 4 件 DIFF_EMPTY；Threads 已補錄。
+- 誤 1：publish.sh 選 txt 抓到 for_pdf.txt，尾行空誤判 FAIL。改：選 txt 必須排除 for_pdf.txt。
+- 誤 2：typ 寫 justify: false 帶空格，grep 抓不到。改：一律 justify:false，不帶空格。
+- 誤 3：for_pdf.txt 裡 @taiiyanghere 沒轉義，Typst 報 label 不存在。改：for_pdf.txt 裡 @ 轉義為 \@，原版不動。
+- 誤 4：Gist 復用舊 Gist，混進 mech-exam 別件，statement 還是舊版。改：發完必 gh gist view --files 查 4 件，diff 4 件全空，statement 必須含一檢。
+- 誤 5：/tmp 沒權限。改：驗證下載用 .gist-check，不用 /tmp。
+- 誤 6：冬月十五/十六表來回改。改：冬月十五表不追補，執行只入冬月十六置頂表。
+- 誤 7：Threads 發完沒立刻入表。改：Threads 發完立刻把連結寫進根 README 同行，再推。
+## 本件閉合
+- Git 5a57ccb + 977050e + 43483e9 + ffed7db
+- Gist c8b45d823242264db6d796f0a4deb1e6
+- Release shelun-20261223
+- Threads Fa7zLUyUM
+- Download shelun-20261223.pdf 303K + shelun-de-shelun-20261223.txt 16K
+---
 # SOP 置頂 · 2026-12-23 03:40 Asia/Shanghai · 冬月十五 mech-exam-20261223 執行錯誤與修正
 
 ## 錯 1：pip 裝 pymupdf
