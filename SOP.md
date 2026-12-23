@@ -9,7 +9,7 @@
 - Git trump-eisenkot-20261223/
 - Gist 66562e89cfa0819335cfd6b6f1c4ab7f
 - Release trump-eisenkot-20261223
-- Threads 待補
+- Threads https://www.threads.com/share/Ds9kGF3fa
 - Download trump-eisenkot-20261223.pdf 100K
 ---
 # SOP 置頂 · 2026-12-23 10:40 Asia/Shanghai · hx-20261223-r1 執行總結 · 桓玄
