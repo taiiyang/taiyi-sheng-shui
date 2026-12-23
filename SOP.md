@@ -482,3 +482,32 @@ publish.sh 與 SOP.md 均為 Meta AI 起草，錯歸起草方，不歸執行方�
 Gist: https://gist.github.com/taiiyang/9ea2808787c8db892608f350a27533d6
 Release: https://github.com/taiiyang/taiyi-sheng-shui/releases/tag/zcash-pq-20261223
 Threads: https://www.threads.com/share/F_mM_0-NM
+
+## 2026-12-24 實踩：拼版 + README 去重
+
+### 1. A5 逆時針 90° 兩兩拼 A4
+- 不裝 `pymupdf`，`pip` 取消了就不裝
+- 先驗：`pdfinfo xxx.pdf | grep Pages` + `python3 -c "import pypdf; print('pypdf ok')"`
+- `pypdf ok` 就用 `pypdf`，`PyPDF2` 沒有、`pdfjam` 沒有都不用管
+- 做法：`Transformation(ctm=(0, s, -s, 0, e, f))`，`s=min(595/sh, 420/sw)`，上槽 `slot_y=421`，下槽 `slot_y=0`
+- 驗：`src pages: 4` → `dst pages: 2`，兩邊 `sha512sum` 一樣才算成
+- 只放手機 Download，不進 Git、不進 Release
+
+### 2. 文件找不到
+- 錯：`ls: cannot access '/sdcard/Download/xxx.pdf': No such file`
+- 查：拼版輸出在 `~/Downloads/`，不是 `/sdcard/Download/`，要 `cp` 過去才有
+- 驗：`ls -lh ~/Downloads/xxx.pdf /sdcard/Download/xxx.pdf` + `sha512sum` 兩邊對
+
+### 3. README 去重，留正確的
+- 原則：留 `r1 CHECK PASS`，刪舊的 `3180漢字` 那條
+- 先備份：`cp README.md README.md.bak`
+- 刪：`python3 -c` 過濾 `('shelun-20261224：' in l and '3180' in l)`，不要用 `sed` 全刪，會誤傷 `r1`
+- 驗：`grep -n "shelun-20261224" README.md` 只剩 `r1`，`git diff` 只少 1 行
+- 推：`git add README.md` + `commit "README：刪重複舊條，留 shelun-20261224-r1 CHECK PASS"` + `push`
+- 驗：`1 file changed, 1 deletion(-)`，`log` 對上才結案
+
+### 4. 通用排錯口訣
+- 報錯先貼 `Pages + ok + which`，不要先裝包
+- 刪之前先 `grep -n` + `cp .bak` + `git diff`，刪錯還能回
+- 推之前先 `git diff` 只看自己改的那幾行，多一行都不推
+
