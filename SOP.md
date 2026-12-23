@@ -1,3 +1,20 @@
+# SOP 置頂 · 2026-12-24 03:05 更新 · 廣州海珠地方時 UTC+8 北京時間 · news-20261224 一套執行總結
+## 本件閉合
+- 正文 漢字1048 / 98行 / 3717 bytes，一檢 be10b14c...3220，head -n -1 重算一致
+- PDF 191K，NotoSansCJK，□ 0，Statement + 一檢 4 行，CHECK PASS
+- Git e2f469f + 40dec6e + 表 4767afe + 補Release 962df31 + 補Threads b3159c2
+- Gist dd67cc1d1b8943b3afc1e1dcd491005d，4 件 DIFF_EMPTY
+- Release news-20261224，Assets PDF + txt
+- Threads FRrm9-y8A，發完立刻回填 README
+- Download 雙蓋，PDF sha512 3a8d4742...485b，三處一致
+## 本次正誤
+- 正：按 SOP 順序絕不亂序；英文短檔名 news-20261224；git add 只帶當件，未動舊件 M / ??；Release 先寫待建，建完回填真連結；Threads 發完立刻回填。
+- 誤：起草方先給 11pt + justify:true + 無 font-path + fitz 驗 PDF，全違 SOP。改：只用 make_pdf12.py，12pt + justify:false + --font-path，驗只用 pdftotext / pdffonts。
+- 誤：statement.txt 未建就跑模板，FileNotFound。改：先建 statement + manifest + README.txt，再跑模板。
+- 誤：txt 未補尾行一檢就想編 PDF。改：先補尾行一檢，publish.sh 驗尾行 128 位 + 重算一致，才編 PDF。
+- 誤：pdftotext / pdffonts 未裝。改：先 pkg install -y poppler 再驗。
+- 誤：gist create 漏 gh 前綴。改：全寫 gh gist create，不寫 gist create。
+---
 # SOP 置頂 · 2026-12-24 02:50 更新 · 廣州海珠地方時 UTC+8 北京時間 · hold-20261224 一套執行總結
 ## 本件閉合
 - 正文 1246 字 / 2486 bytes / 33 行，一檢 29c909ac...08feb8，head -n -1 重算一致
