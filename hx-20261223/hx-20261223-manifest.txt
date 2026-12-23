@@ -12,4 +12,4 @@
 四檢 sha512：
 080f1bc1ce5cff61d878ad4073d97abfd47a44e7b43b17cdf23f82b3c12e33996c10ddc02c54cc1ac16efdd74a67981abc2f69289e038d92335580b7f097fe33
 倉庫：https://github.com/taiiyang/taiyi-sheng-shui
-Gist：[你貼 Gist 鏈接後填]
+Gist：https://gist.github.com/taiiyang/ef3ec6fc34066f0e8ef2303451d0cc0c
