@@ -17,7 +17,7 @@ for f in "$D"/*.txt "$D"/*.pdf "$D"/README.txt "$D"/manifest.txt "$D"/statement.
 done
 
 # 2. 一檢：尾行必須是 128 位，且 head -n -1 重算一致
-TXT=$(ls "$D"/*.txt | grep -v README | grep -v manifest | grep -v statement | head -n 1)
+TXT=$(ls "$D"/*.txt | grep -v README | grep -v manifest | grep -v statement | grep -v for_pdf | head -n 1)
 LAST=$(tail -n 1 "$TXT" | tr -d ' \n')
 CALC=$(head -n -1 "$TXT" | sha512sum | cut -d' ' -f1)
 [ "${#LAST}" = "128" ] && ok "尾行一檢 128 位" || bad "尾行一檢不是 128 位，長度 ${#LAST}"
