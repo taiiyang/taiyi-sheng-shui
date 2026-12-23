@@ -178,5 +178,13 @@ bn-20261224：從表格開始介紹幣安
 
 補記：本文漢字一萬二千，數字皆出自表格，判斷皆標明依據，不知道的地方明說不知道。存檔以此版為準，後續修訂另開新版，不覆蓋舊版，舊版哈希保留，新版哈希另算，年年對照，賬目清楚，心裡清楚，手上慢慢來，不用力，不損耗。
 冬月十六海珠三五一室存檔結算公開傳承慢慢來。
+46b0b236f6287dd1​04df657b4542d691​c76be74b1650e8af​6eb110cdef894588​5c7cc6d66c1f58b4​94d7aaeb447d438c​8e4509d1704f0a47​4f2a8e2deb36891a
 
-46b0b236f6287dd104df657b4542d691c76be74b1650e8af6eb110cdef8945885c7cc6d66c1f58b494d7aaeb447d438c8e4509d1704f0a474f2a8e2deb36891a
+
+Statement / 聲明：bn-20261224：從表格開始介紹幣安，以原版 txt 為準。
+
+Body bytes: 43463
+
+Check-1: 46b0b236f6287dd1​04df657b4542d691 c76be74b1650e8af​6eb110cdef894588 5c7cc6d66c1f58b4​94d7aaeb447d438c 8e4509d1704f0a47​4f2a8e2deb36891a
+
+僅一檢。來源：GitHub taiyi-sheng-shui，Gist https://gi st.github.com/taiiyang/d3cb3be5c 259f8454216bfa52​ac454c9 Release  https://github.com/taiiyang/taiy i-sheng-shui/releases/tag/bn-202 61224
