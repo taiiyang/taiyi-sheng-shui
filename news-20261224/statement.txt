@@ -1,0 +1,4 @@
+Statement / 聲明：短英文版 news-20261224，以原版 txt 為準。
+Body bytes: 3717
+Check-1: be10b14c79820a48f4a9bbdb1d6cf0d13c79b5d671a816efe876bd67ec34042351cb54946b7df9fd91cfc074c130bc77b244baf31c62179b8198784ec6753220
+僅一檢。來源：GitHub taiyi-sheng-shui，Gist / Release 待補。
