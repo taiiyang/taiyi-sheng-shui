@@ -1,3 +1,42 @@
+# SOP 置頂 · 2026-12-23 10:40 Asia/Shanghai · hx-20261223-r1 執行總結 · 桓玄
+
+## 本件閉合
+- txt 正文 12000字（不含一檢），全文 12129字，289行，35293 bytes
+- 一檢 sha512：080f1bc1...097fe33，尾行一檢，僅一檢，二至五檢放棄
+- Gist：https://gist.github.com/taiiyang/041c6c166c394e29d63d9e3557b6e488
+- Release：https://github.com/taiiyang/taiyi-sheng-shui/releases/tag/hx-20261223-r1（PDF + txt）
+- README：冬月十六表第 9 行，Gist + Release r1 + Threads 全齊
+- Threads：https://www.threads.com/share/GSwTWUd31
+- Download：12頁 A4，327986 bytes，sha512 a843fe37...d9c48be3fd4fd，本地 = Downloads
+
+## 錯 1：Release tag 已存在就硬蓋
+- 現象：`gh release create hx-20261223` 報 `a release with the same tag name already exists`
+- 原因：舊 tag 是舊 SEAL-1 版（2026-12-23T02:10:58Z，只有 manifest / statement / txt，無 PDF，無尾行一檢）
+- 修正：廢版斷鏈不蓋，新版用新版本號 `hx-20261223-r1`，notes 寫明舊 tag 作廢
+- SOP：tag 已存在，先 `gh release view <tag>` 看資產，確認是廢版就建 `r1`，不復用舊 tag 當新版
+
+## 錯 2：/tmp 落不了盤，誤判成內容不同
+- 現象：`curl -o /tmp/hx-final.txt` 後 `ls` 報 No such file，`diff_exit=2`
+- 原因：`/tmp` 落盤失敗，curl 靜默失敗，不是 Gist 內容不同
+- 修正：改用 `.gist-check/` 落盤再 `diff`，`curl_exit=0` + `diff_exit=0` 才算 Gist 閉合
+- SOP：`diff_exit=2` 先看文件在不在，不准直接判內容不同
+
+## 錯 3：gh release download 卡回顯就連跑三次
+- 現象：卡在 `Finding assets to download`，以為沒下完
+- 原因：其實第一條已下完，只是回顯卡住
+- 修正：先 `ls -lh ~/Downloads/xxx.pdf` 看文件，有了就 `Ctrl+C` 斷掉，不連跑
+- SOP：download 卡住先 `ls`，不重複下
+
+## 錯 4：Termux ~/Downloads ≠ 手機 Download
+- 現象：`~/Downloads/hx-20261223.pdf` 已有 321K，手機文件管理器 Download 文件夾沒 pdf
+- 原因：前者是 Termux 私有 `/data/data/com.termux/files/home/Downloads/`，手機看不到；手機看的是共享 `/sdcard/Download/`
+- 修正：`cp ~/Downloads/xxx.pdf /sdcard/Download/xxx.pdf`，`Permission denied` 先跑 `termux-setup-storage`
+- SOP：PDF 入 Download 必須雙驗：`~/Downloads` + `/sdcard/Download` 兩邊 `ls -lh` 都有，`sha512sum` 本地 = Downloads 一致 + `pdfinfo Pages` 能讀
+
+## 本次正誤
+- 對：冬月十六表 5 列格式，錨定 shelun 行後插入，沒插到冬月十五表；Gist 三件 DIFF_EMPTY；Release 一次傳 PDF + txt；README 先寫 Release 待建，建完再回填真連結，不留假連結
+- 錯：上面錯 1-4，下次開工前先看本節
+
 # SOP 置頂 · 2026-12-23 07:33 更新 · 廣州海珠地方時 UTC+8 北京時間 · shelun-20261223 一套執行總結
 publish.sh 與 SOP.md 均為 Meta AI 起草，錯歸起草方，不歸執行方。下次讀檔先按置頂最新改進走。
 本輪確認：以已執行並親手製定之可閉合標準，超度當時判斷，判斷可重啟，本輪確認正確。
