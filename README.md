@@ -10,10 +10,7 @@ taiiyang archive
 | 2026-12-24 | 丙午冬月十六 | 廣州海珠三五一室 | silicon-valley-sha512-full：矽谷 SHA-512 全文 | silicon-valley-sha512-full/ + Gist https://gist.github.com/taiiyang/84c81fabae4f0f42c52c7309ec18f0ff + Release https://github.com/taiiyang/taiyi-sheng-shui/releases/tag/silicon-valley-sha512-full <br>Threads: https://www.threads.com/share/HIqX8neK0 |
 | 2026-12-24 | 丙午冬月十六 | 廣州海珠三五一室 | trump-eisenkot-20261223：川普與艾森科特會面 | trump-eisenkot-20261223/ + Gist https://gist.github.com/taiiyang/66562e89cfa0819335cfd6b6f1c4ab7f + Release https://github.com/taiiyang/taiyi-sheng-shui/releases/tag/trump-eisenkot-20261223 <br>Threads: https://www.threads.com/share/Ds9kGF3fa |
 | 2026-12-24 | 丙午冬月十六 | 廣州海珠三五一室 | zcash-pq-20261223：Zcash PQ 機制閱讀 | zcash-pq-20261223/ + Gist https://gist.github.com/taiiyang/9ea2808787c8db892608f350a27533d6 + Release https://github.com/taiiyang/taiyi-sheng-shui/releases/tag/zcash-pq-20261223 <br>Threads: https://www.threads.com/share/GDYa4cHnz |
-
-
 | 2026-12-24 | 丙午冬月十六 | 廣州海珠三五一室 | pazhou-ai-20261223：琶洲機械智慧 AI 近百日備忘錄 | pazhou-ai-20261223/ + Gist https://gist.github.com/taiiyang/5a55845be385279f7db921b9800ff051 + Release https://github.com/taiiyang/taiyi-sheng-shui/releases/tag/pazhou-ai-20261223 <br>Threads: https://www.threads.com/share/JH55PwA8j |
-
 > 批註 · `zcash-pq-20261223`：量子劫收的是授信稅，包括收比特字元。收的不是幣本身，是每一次簽名、每一個比特字元的可信度。信一被懷疑，驗證成本就是稅，一直收。
 冬月十五表
 
