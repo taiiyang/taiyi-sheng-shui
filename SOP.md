@@ -420,3 +420,8 @@ publish.sh 與 SOP.md 均為 Meta AI 起草，錯歸起草方，不歸執行方�
 - Gist / Release 仍可單本發，但 Git 倉只用主倉。
 - 開新倉須先經主人明確同意，否則一律不開。
 - 錯倉處理：搬回主倉，驗證 sha512 一致後，再刪錯倉。
+
+## zcash-pq-20261223
+Gist: https://gist.github.com/taiiyang/9ea2808787c8db892608f350a27533d6
+Release: https://github.com/taiiyang/taiyi-sheng-shui/releases/tag/zcash-pq-20261223
+Threads: 待補
