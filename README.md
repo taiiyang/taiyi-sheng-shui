@@ -13,6 +13,7 @@ taiiyang archive
 
 > 批註 · `zcash-pq-20261223`：量子劫收的是授信稅，包括收比特字元。收的不是幣本身，是每一次簽名、每一個比特字元的可信度。信一被懷疑，驗證成本就是稅，一直收。
 
+| 2026-12-24 | 丙午冬月十六 | 廣州海珠三五一室 | pazhou-ai-20261223：琶洲機械智慧 AI 近百日備忘錄 | pazhou-ai-20261223/ + Gist https://gist.github.com/taiiyang/5a55845be385279f7db921b9800ff051 + Release https://github.com/taiiyang/taiyi-sheng-shui/releases/tag/pazhou-ai-20261223 <br>Threads: https://www.threads.com/share/JH55PwA8j |
 冬月十五表
 
 | 日期 | 件 | 本文bytes | 一檢 | 三檢 | Gist | Release |

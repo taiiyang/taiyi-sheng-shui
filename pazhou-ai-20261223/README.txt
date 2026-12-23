@@ -4,7 +4,7 @@
 
 - Gist: https://gist.github.com/taiiyang/5a55845be385279f7db921b9800ff051
 - Release: https://github.com/taiiyang/taiyi-sheng-shui/releases/tag/pazhou-ai-20261223
-- Threads: TBD
+- Threads: https://www.threads.com/share/JH55PwA8j
 
 ## 內容
 - pazhou-ai-20261223.txt：正文約 11939 字
