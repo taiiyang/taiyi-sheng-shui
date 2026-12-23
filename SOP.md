@@ -1,3 +1,15 @@
+# SOP 置頂 · 2026-12-24 04:30 更新 · shelun-20261224-r1 一套執行總結
+## 本次正誤
+- 正：r1 全按 publish.sh CHECK PASS；一檢 57da45d5...90，128 位，head -n -1 重算一致；Git + Gist 3 件 + Release 4 件全齊。
+- 誤 1：舊 shelun-20261224 缺 manifest / 尾行一檢 / typ，驗收不了。改：舊版作廢不刪，開 r1 重做。
+- 誤 2：尾一檢用 head -n -1 算，少一行正文，重算不一致。改：body = 追加前整份 txt，LAST = sha512(body)。
+- 誤 3：typ 寫 justify: false 帶空格，publish.sh 只認 justify:false。改：typ 寫 justify:false 不帶空格，重編 PDF。
+## 本件閉合
+- Git shelun-20261224-r1 CHECK PASS
+- Gist 30efe5f2c2bca8123131ea3ca5efcb11
+- Release shelun-20261224-r1
+- 一檢 57da45d5b5bf8f50e6077370d6770d2180c6f3575ad1c24763aab731d102ee9e7c2a3766237a079f41617200496cb9f2d11b773d68ad9a3f50f312e01bd3ef90
+---
 # SOP 置頂 · 2026-12-24 04:00 更新 · shelun-20261224 一套執行總結
 ## 本次正誤
 - 正：一檢封死 3180/11236/e5b9302b...56f521，原版 txt 不動；PDF CHECK PASS；只發 GitHub Git；Gist 2 件 DIFF_EMPTY；Threads 已回填。
