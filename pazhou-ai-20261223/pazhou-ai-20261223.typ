@@ -1,6 +1,6 @@
 #set page(paper: "a4", margin: 2.5cm)
 #set text(font: "Noto Sans CJK TC", size: 12pt)
-#set par(leading: 0.9em, spacing: 1.2em, justify: false)
+#set par(leading: 0.9em, spacing: 1.2em, justify:false)
 #par(leading: 0.9em, spacing: 1.2em)[琶洲機械智慧 AI 近百日備忘錄]
 #par(leading: 0.9em, spacing: 1.2em)[pazhou-ai-20261223]
 #par(leading: 0.9em, spacing: 1.2em)[時間：2026-09-15 至 2026-12-23]
