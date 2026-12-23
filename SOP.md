@@ -1,3 +1,17 @@
+# SOP 置頂 · 2026-12-23 更新 · trump-eisenkot-20261223 一套執行總結
+## 本次正誤
+- 正：一檢重封 bdd79c36...674c57，Gist = 本地 DIFF_EMPTY；PDF 100K CHECK PASS；只發 GitHub Git。
+- 誤 1：我給的 gh gist view --raw <檔名> 用法錯，gh 報 accepts at most 1 arg。改：驗 Gist 用 curl gist.githubusercontent.com/.../raw/<檔名>。
+- 誤 2：我給的重封指令重複 head -n -1，把正文最後一行也扣掉，尾行一直變不回 cd26。改：刪廢尾行後，直接 sha512sum 檔案，不再 head -n -1。
+- 誤 3：cat > README.md 在根目錄跑，蓋掉根 README 14K。改：件內 README 必須先 cd 進資料夾再寫；根 README 蓋掉用 git checkout -- README.md 救。
+- 誤 4：gh gist delete 後新 Gist 沒建起來，Gist 斷鏈。改：delete 後必 gh gist view --files 查 4 件，沒 4 件不算補上。
+## 本件閉合
+- Git trump-eisenkot-20261223/
+- Gist 66562e89cfa0819335cfd6b6f1c4ab7f
+- Release trump-eisenkot-20261223
+- Threads 待補
+- Download trump-eisenkot-20261223.pdf 100K
+---
 # SOP 置頂 · 2026-12-23 10:40 Asia/Shanghai · hx-20261223-r1 執行總結 · 桓玄
 
 ## 本件閉合
