@@ -59,3 +59,13 @@ Shor 演算法會打斷曲線，雜湊與格能頂上，但不是一對一替換
 原文自己也說：不是提案，不改變任何 Zcash 程式碼。
 
 讀這篇的正確姿勢是把它當工作台驗證報告，不是升級路線圖。
+
+3ba20fae468b0421bd5e5b73c854abeef9422ff4ed5753ef91df397a128aaf66f6c7a53227bd77f9f5f3484a5865145ef369f80770ec479e32d084ced639441e
+
+本件僅作機制解讀。來源為 anthropics/crypto-notes notes/000012-pq-zcash。
+原文自述不是 Zcash 提案，不改變任何 Zcash 程式碼，不構成投資建議。
+3ba20fae468b0421bd5e5b73c854abeef9422ff4ed5753ef91df397a128aaf66f6c7a53227bd77f9f5f3484a5865145ef369f80770ec479e32d084ced639441e
+
+Gist: https://gist.github.com/taiiyang/9ea2808787c8db892608f350a27533d6
+Release: https://github.com/taiiyang/taiyi-sheng-shui/releases/tag/zcash-pq-20261223
+Threads: https://www.threads.com/share/F_mM_0-NM
