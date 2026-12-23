@@ -6,7 +6,7 @@ taiiyang archive
 | 日期 | 農曆 | 地點 | 內容 | 檔案 |
 | --- | --- | --- | --- | --- |
 | 2026-12-24 | 丙午冬月十六 | 廣州海珠三五一室 | shelun-20261223：社論的社論 | shelun-20261223/ + Gist c8b45d82 + Release https://github.com/taiiyang/taiyi-sheng-shui/releases/tag/shelun-20261223 <br>Threads: https://www.threads.com/share/Fa7zLUyUM |
-| 2026-12-24 | 丙午冬月十六 | 廣州海珠三五一室 | hx-20261223：桓玄 | hx-20261223/ + Gist https://gist.github.com/taiiyang/041c6c166c394e29d63d9e3557b6e488 + Release 待建 |
+| 2026-12-24 | 丙午冬月十六 | 廣州海珠三五一室 | hx-20261223：桓玄 | hx-20261223/ + Gist https://gist.github.com/taiiyang/041c6c166c394e29d63d9e3557b6e488 + Release https://github.com/taiiyang/taiyi-sheng-shui/releases/tag/hx-20261223-r1 |
 
 冬月十五表
 
