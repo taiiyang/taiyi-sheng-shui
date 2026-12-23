@@ -513,3 +513,4 @@ Threads: https://www.threads.com/share/F_mM_0-NM
 
 - 2026-12-24 04:51 CST 補原則：買下是抵消的過程，不要太用力。用力買，買來的還是損耗。
 Threads: https://www.threads.com/share/QJdzKYKUY
+Threads release v20261224 回覆1: https://www.threads.com/share/BqldGe_4DW
