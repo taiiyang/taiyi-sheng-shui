@@ -1,0 +1,4 @@
+file: tang-wuzong-20261224-r1.txt
+sha512: 57da45d5b5bf8f50e6077370d6770d2180c6f3575ad1c24763aab731d102ee9e7c2a3766237a079f41617200496cb9f2d11b773d68ad9a3f50f312e01bd3ef90
+check: sha512(body) = last line, body = head -n -1
+check-2-5: abandoned, only check-1
