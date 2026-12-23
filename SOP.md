@@ -1,3 +1,16 @@
+# SOP 置頂 · 2026-12-24 07:10 更新 · bn-20261224 一套執行總結
+## 本次正誤
+- 正：publish.sh CHECK PASS；一檢 46b0b236...6891a，128位，body=追加前整份txt；make_pdf12.py 重編 PDF，NotoSansCJKTC emb yes，□0，14頁，372K；Git+Gist+Release+Threads+Download雙驗全齊。
+- 誤 1：起草方手寫 typ 裸編 typst，無 --font-path，PDF 全豆腐塊。改：只用 make_pdf12.py 生成 typ，編譯帶 --font-path ~/.local/share/fonts，驗只用 pdffonts/pdftotext。
+- 誤 2：起草方讀舊附件 SOP，沒讀線上版，漏 Download雙驗、Threads。改：每件先 curl raw SOP.md head -n 50 讀線上置頂。
+- 誤 3：statement 寫 justify: false 帶空格，publish.sh 只認 justify:false。改：不帶空格。
+## 本件閉合
+- Git c4f596a，表冬月十七第1行全齊
+- Gist d3cb3be5c259f8454216bfa52ac454c9
+- Release bn-20261224，PDF 已 --clobber 換新版
+- Threads https://www.threads.com/share/FUnARoJS3
+- Download bn-20261224.pdf 372K，sha512 88d316f0...44b，三處一致
+---
 # SOP 置頂 · 2026-12-24 04:30 更新 · shelun-20261224-r1 一套執行總結
 ## 本次正誤
 - 正：r1 全按 publish.sh CHECK PASS；一檢 57da45d5...90，128 位，head -n -1 重算一致；Git + Gist 3 件 + Release 4 件全齊。
