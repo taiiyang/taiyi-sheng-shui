@@ -1,0 +1,4 @@
+Statement / 聲明：bn-20261224：從表格開始介紹幣安，以原版 txt 為準。
+Body bytes: 43463
+Check-1: 46b0b236f6287dd104df657b4542d691c76be74b1650e8af6eb110cdef8945885c7cc6d66c1f58b494d7aaeb447d438c8e4509d1704f0a474f2a8e2deb36891a
+僅一檢。來源：GitHub taiyi-sheng-shui，Gist https://gist.github.com/taiiyang/d3cb3be5c259f8454216bfa52ac454c9 Release https://github.com/taiiyang/taiyi-sheng-shui/releases/tag/bn-20261224
