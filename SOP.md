@@ -511,3 +511,4 @@ Threads: https://www.threads.com/share/F_mM_0-NM
 - 刪之前先 `grep -n` + `cp .bak` + `git diff`，刪錯還能回
 - 推之前先 `git diff` 只看自己改的那幾行，多一行都不推
 
+- 2026-12-24 04:51 CST 補原則：買下是抵消的過程，不要太用力。用力買，買來的還是損耗。
