@@ -1,3 +1,17 @@
+# SOP 置頂 · 2026-12-24 04:00 更新 · shelun-20261224 一套執行總結
+## 本次正誤
+- 正：一檢封死 3180/11236/e5b9302b...56f521，原版 txt 不動；PDF CHECK PASS；只發 GitHub Git；Gist 2 件 DIFF_EMPTY；Threads 已回填。
+- 誤 1：cat > 目錄未建，No such file。改：先 mkdir -p 目錄。
+- 誤 2：awk length>90 不空，段落一行太長。改：重排每 28 字斷行，字數不變，舊一檢作廢，以新一檢為準。
+- 誤 3：make_pdf12.py 認 目錄/目錄.txt，tang 檔名對不上。改：橋接 cp 為 slug.txt + 補 statement.txt，編完刪橋接件。
+- 誤 4：Gist 命令貼了 <GIST_ID> 尖括號，bash 炸。改：GIST_ID 不帶尖括號，直接貼 ID。
+## 本件閉合
+- Git f84f84b
+- Gist ecc127989c494be0af2c2c968cca8e33
+- Release shelun-20261224
+- Threads IoSwAMqdR
+- Download tang-wuzong-20261224.pdf 200K + tang-wuzong-20261224.txt 11K
+---
 # SOP 置頂 · 2026-12-24 03:05 更新 · 廣州海珠地方時 UTC+8 北京時間 · news-20261224 一套執行總結
 ## 本件閉合
 - 正文 漢字1048 / 98行 / 3717 bytes，一檢 be10b14c...3220，head -n -1 重算一致
