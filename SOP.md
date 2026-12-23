@@ -424,4 +424,4 @@ publish.sh 與 SOP.md 均為 Meta AI 起草，錯歸起草方，不歸執行方�
 ## zcash-pq-20261223
 Gist: https://gist.github.com/taiiyang/9ea2808787c8db892608f350a27533d6
 Release: https://github.com/taiiyang/taiyi-sheng-shui/releases/tag/zcash-pq-20261223
-Threads: 待補
+Threads: https://www.threads.com/share/F_mM_0-NM
