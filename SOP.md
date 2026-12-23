@@ -1,3 +1,17 @@
+# SOP 置頂 · 2026-12-24 02:50 更新 · 廣州海珠地方時 UTC+8 北京時間 · hold-20261224 一套執行總結
+## 本件閉合
+- 正文 1246 字 / 2486 bytes / 33 行，一檢 29c909ac...08feb8，head -n -1 重算一致
+- PDF 116358 bytes，NotoSansCJKTC emb yes，□ 0，Statement + 一檢 4 行
+- Git 8f9ea99 + 表 01299f5 + 補Release db3ed22 + 補Threads c516e18
+- Gist 6a0b512a2313edea857325a50e34f146，4 件 DIFF_EMPTY
+- Release hold-20261224，Assets PDF 116358 + txt 2486
+- Threads NRZ1IJpWG，發完立刻回填 README
+- Download 雙蓋，PDF sha512 a34544ec...1bfd37，三處一致
+## 本次正誤
+- 正：按 08:20 順序絕不亂序；選 txt 已排除 for_pdf.txt，publish.sh 未誤判；全寫 git，不用 t；git add 只帶件名，未動舊件 M / ??；Release 先寫待建，建完回填真連結；Threads 發完立刻回填。
+- 誤：git push 前漏 add + commit，推了空的 Everything up-to-date。改：push 前必 git status + git log 核 commit 已生成。
+- 誤：git status 全倉一堆舊 M / ??，差點一起清。改：只驗當件 status，當件空即乾淨，舊件凍結不動。
+---
 # SOP 置頂 · 2026-12-23 更新 · trump-eisenkot-20261223 一套執行總結
 ## 本次正誤
 - 正：一檢重封 bdd79c36...674c57，Gist = 本地 DIFF_EMPTY；PDF 100K CHECK PASS；只發 GitHub Git。
