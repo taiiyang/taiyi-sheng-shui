@@ -121,3 +121,7 @@ Zcash 機制實值鏈式：從屏蔽支付到抗量子成本
 來源：anthropics/crypto-notes notes/000012-pq-zcash，非提案、非投資建議
 Gist: https://gist.github.com/taiiyang/9ea2808787c8db892608f350a27533d6
 Release: https://github.com/taiiyang/taiyi-sheng-shui/releases/tag/zcash-pq-20261223 <br>Threads: https://www.threads.com/share/GDYa4cHnz
+
+## 冬月十六 sha-512 | 20261224
+- TTFOR-20261224.pdf: 2f8365afb74c6337352850bcb421c61cb4465669e5a7d78d67ebd6791bfc54fbbc20b6426735fc4fac00a42b2e32a32f86d2b269c2deae58fc00291ccd941296
+- TTFOR-20261224-5p-4print.pdf: fce572d49c9a04a10074881c3c70a205db27c55c62464a7e65133b0a85004275b822bebc9d3aa2d8d404fd6bea75d5044442215dd50cb5a08a43c00380e16466
