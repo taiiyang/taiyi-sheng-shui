@@ -1,0 +1,8 @@
+聲明: 以原版 txt 為準，PDF 只做呈現。
+件: hk-va-exam-20261224
+檔案: hk-va-exam-20261224.txt
+bytes: 99044
+一檢 sha512: b2b67aaae21ff3511b2296971ba3d37c5ae2cd2f4b57dbade101891d682e831f4a32b2fced20d4f89b9a3fc16671e6384a97dcdc1af7715e297df0ed79ae5f0e
+僅一檢，二至五檢放棄
+版式: justify:false
+來源: hk-va-exam.txt 定版 28151 漢字

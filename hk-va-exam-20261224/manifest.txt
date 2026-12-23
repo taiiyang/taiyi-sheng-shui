@@ -1,0 +1,10 @@
+件: hk-va-exam-20261224
+題: 香港虛擬資產考試教材
+日期: 2026-12-24
+檔案: hk-va-exam-20261224.txt
+漢字: 28151
+行數: 1268
+bytes: 99044
+一檢 sha512: b2b67aaae21ff3511b2296971ba3d37c5ae2cd2f4b57dbade101891d682e831f4a32b2fced20d4f89b9a3fc16671e6384a97dcdc1af7715e297df0ed79ae5f0e
+僅一檢，二至五檢放棄
+驗證: head -n -1 hk-va-exam-20261224.txt | sha512sum
