@@ -5,7 +5,7 @@ taiiyang archive
 
 | 日期 | 農曆 | 地點 | 內容 | 檔案 |
 | --- | --- | --- | --- | --- |
-| 2026-12-25 | 丙午冬月十七 | 廣州海珠三五一室 | bn-20261224：從表格開始介紹幣安 12009漢字 | bn-20261224/ + Gist https://gist.github.com/taiiyang/d3cb3be5c259f8454216bfa52ac454c9 + Release https://github.com/taiiyang/taiyi-sheng-shui/releases/tag/bn-20261224 |
+| 2026-12-25 | 丙午冬月十七 | 廣州海珠三五一室 | bn-20261224：從表格開始介紹幣安 12009漢字 | bn-20261224/ + Gist https://gist.github.com/taiiyang/d3cb3be5c259f8454216bfa52ac454c9 + Release https://github.com/taiiyang/taiyi-sheng-shui/releases/tag/bn-20261224 + Threads https://www.threads.com/share/FUnARoJS3 |
 
 ## 置頂 · 冬月十六日表格（明日）
 
