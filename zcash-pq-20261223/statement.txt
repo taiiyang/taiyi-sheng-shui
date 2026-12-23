@@ -1,0 +1,2 @@
+本件僅作機制解讀。來源為 anthropics/crypto-notes notes/000012-pq-zcash。
+原文自述不是 Zcash 提案，不改變任何 Zcash 程式碼，不構成投資建議。
