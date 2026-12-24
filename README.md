@@ -5,12 +5,12 @@ taiiyang archive
 | 代號 | 題名 | 漢字 | 段 | 一檢 | 農曆 | 公曆 | 地點 | 目錄 | Gist | Release |
 |---|---|---|---|---|---|---|---|---|---|---|
 | rite-reason-20261225 | 儀式理性 獻給塗爾幹 | 32009 | 32 | f3785381 | 丙午冬月十八日 | 2026-12-25 | 廣州海珠三五一室 | [目錄](rite-reason-20261225/) | [Gist](https://gist.github.com/taiiyang/98b492d8db1e94d29fb239194ffbe7eb) | [Release](https://github.com/taiiyang/taiyi-sheng-shui/releases/tag/rite-reason-20261225) |
-| TTFOR-20261225 | 今日內容精選：混淆證明、幣安、香港虛資考試、銷債、厭勝錢、選題審計、九條矩陣 | 64頁+5頁 | - | 413e0914 | 丙午冬月十七 | 2026-12-25 | 廣州海珠三五一室 | [目錄](TTFOR-20261225/) | [Gist](https://gist.github.com/taiiyang/ae9f91fad82d89bf6fd931ec5eed5541) | [Release](https://github.com/taiiyang/taiyi-sheng-shui/releases/tag/TTFOR-20261225) / [Threads](https://www.threads.com/share/OZOHUPTYt) |
 
 ## 置頂 · 冬月十七日表格：混淆證明與科學門禁、幣安表格、香港虛擬資產考試、銷債報告、厭勝錢、選題審計、九條矩陣、矩陣收訊結算
 
 | 日期 | 農曆 | 地點 | 內容 | 檔案 |
 | --- | --- | --- | --- | --- |
+| 2026-12-25 | 丙午冬月十七 | 廣州海珠三五一室 | TTFOR-20261225：今日內容精選，混淆證明、幣安、香港虛資考試、銷債、厭勝錢、選題審計、九條矩陣、矩陣收訊結算 64頁+5頁列印 一檢 413e0914 | TTFOR-20261225/ + Gist https://gist.github.com/taiiyang/ae9f91fad82d89bf6fd931ec5eed5541 + Release https://github.com/taiiyang/taiyi-sheng-shui/releases/tag/TTFOR-20261225 + Threads https://www.threads.com/share/OZOHUPTYt |
 | 2026-12-25 | 丙午冬月十七 | 廣州海珠三五一室 | bn-20261224：從表格開始介紹幣安 12009漢字 | bn-20261224/ + Gist https://gist.github.com/taiiyang/d3cb3be5c259f8454216bfa52ac454c9 + Release https://github.com/taiiyang/taiyi-sheng-shui/releases/tag/bn-20261224 + Threads https://www.threads.com/share/FUnARoJS3 |
 | 2026-12-25 | 丙午冬月十七 | 廣州海珠三五一室 | hk-va-exam-20261224：香港虛擬資產考試通過與持證營業備考教材 99044 bytes 一檢 b2b67aaa...ae5f0e 僅一檢，二至五檢放棄 | hk-va-exam-20261224/ + Gist https://gist.github.com/taiiyang/5da0bdfced0668675ce7de81c4df2a0b + Release https://github.com/taiiyang/taiyi-sheng-shui/releases/tag/hk-va-exam-20261224 + Threads https://www.threads.com/share/HEQvsNzG1 |
 | 2026-12-25 | 丙午冬月十七 | 廣州海珠三五一室 | qd-20261224：銷債報告，乾宮為我、坎宮為債權人，甲辰時甲遁戊 646漢字 一檢 70a3fa05...5274b0 僅一檢，二至五檢放棄 | qd-20261224/ + Gist https://gist.github.com/taiiyang/a49082695993c8427413bbd6efad533a + Release https://github.com/taiiyang/taiyi-sheng-shui/releases/tag/qd-20261224 + Threads https://www.threads.com/share/F_WsKsdnJ |
