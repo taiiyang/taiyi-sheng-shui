@@ -1,3 +1,13 @@
+# SOP 置頂 · 2026-12-25 03:45 CST · 貼上吞行問題與解法
+## 問題
+- 貼上吞首行：gh gist變gist、git add變t add、git add整行消失，後續命令照跑，假象已執行。
+- 連鎖：Gist未建先跳Release；commit無staged推空，Everything up-to-date誤判完成。
+## 解法
+- 護欄：命令塊首行加echo START;，見START才算整塊入終端。
+- 逐條驗回顯：No command、no changes added、Everything up-to-date出現即停，補跑缺失條，不假設已成。
+- 完成判準：git log見新commit加當件status空，兩者齊才收官；push成功字樣不單獨作準。
+- 沿用：先讀線上SOP 1至200行，publish.sh --check門前置，來源Gist與正式Gist分記，置頂帶機時時間戳。
+---
 # SOP 置頂 · 2026-12-25 03:43 CST · m9-20261225 執行總結
 ## 本件閉合
 - 一檢 93f34170...3a61，826漢字，CHECK PASS，PDF 2頁，豆腐0，Download雙蓋 sha 6145b8fe...aba51 三處一致
