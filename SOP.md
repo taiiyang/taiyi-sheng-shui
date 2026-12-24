@@ -1,3 +1,12 @@
+# SOP 置頂 · 2026-12-24 · xuanti-audit-20261224 執行總結
+## 本件閉合
+- 一檢 0bdc5f0b...aa7ac7d，493漢字，CHECK PASS，PDF 1頁75K，豆腐0
+- 兩條提交踐行：內容 ba215c9，閉合本條。Gist公開、Release、Threads、Download雙蓋 sha 7c39dd0c...f6ad067267 三處一致
+## 本次正誤
+- 誤1：正文寫□0，豆腐驗grep誤報1。改：正文避寫□字，寫豆腐0。
+- 誤2：剝舊一檢用/tmp，Termux無權限，雙hash藏正文而CHECK假過。改：臨時檔用本地.x.txt，封後tail -n 3驗只一行hash。
+- 誤3：gh gist create默認secret，不能轉公開。改：建時加--public，誤建即刪重建。
+---
 # SOP 置頂 · 2026-12-24 下午 · yasheng-qian-20261224 一套執行總結
 ## 本件閉合
 - 正文一檢 46b0b236...6891a，128位，body=追加前整份txt，publish.sh CHECK PASS
