@@ -1,3 +1,13 @@
+# SOP 置頂 · 2026-12-25 07:28 CST · paid-roll-20261225 對規格執行總結
+## 本件閉合
+- 一檢 a6bc32e8...de9563，12000漢字，body 41019 bytes，CHECK PASS，PDF 13頁336861 bytes，豆腐0，Download雙蓋 sha512 2a3a583a...d1852 一致
+- 來源Gist 1952d151（secret，初發版），正式Gist 6bb532f9（public，四件），Release五資產，Threads EHSwyhRZy 全齊
+- 提交：初發 5a41f2b，對規格 dafdb1d，閉合本條
+## 本次正誤
+- 誤：初發未對規格，缺三件套、尾行一檢、PDF即建Gist/Release入表。改：已發件對規格補齊，來源與正式Gist分記，根表一檢改a6bc32e8。
+- 誤：貼上吞段，雙蓋與git段兩度未入終端。改：echo START護欄加逐條驗回顯，缺段即補跑。
+- 正：先讀線上SOP 1至200行，publish.sh --check門前置，make_pdf12.py加--font-path，git add只帶當件加README。
+---
 # SOP 置頂 · 2026-12-25 03:45 CST · 貼上吞行問題與解法
 ## 問題
 - 貼上吞首行：gh gist變gist、git add變t add、git add整行消失，後續命令照跑，假象已執行。
