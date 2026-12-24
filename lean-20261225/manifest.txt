@@ -1,0 +1,7 @@
+file: lean-20261225.txt
+han: 8000
+chars: 9976
+bytes: 28068
+lines: 32
+sha512: 0a8894daf1d48fc3339164f844ddaa4b9ae5a4260d11d11c574cc05306a78b34cf7c2e893e47800c3fd8893b961fd13dec57bd15523bbe04013387d60bf56256
+gist: https://gist.github.com/taiiyang/6922f91be1b0cd02826e23cac61f01bc
