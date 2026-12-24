@@ -12,7 +12,7 @@ taiiyang archive
 | 2026-12-25 | 丙午冬月十七 | 廣州海珠三五一室 | xuanti-audit-20261224：選題審計，流程與內容5比1 493漢字 一檢 0bdc5f0b...aa7ac7d CHECK PASS | xuanti-audit-20261224/ + Gist https://gist.github.com/taiiyang/23b8a56e6b7fc89127650a0fe5dcdf20 + Release https://github.com/taiiyang/taiyi-sheng-shui/releases/tag/xuanti-audit-20261224 + Threads https://www.threads.com/share/HxZO6mmsq |
 | 2026-12-25 | 丙午冬月十七 | 廣州海珠三五一室 | m9-20261225：九條矩陣 826漢字 一檢 93f34170...3a61 CHECK PASS | m9-20261225/ + Gist https://gist.github.com/taiiyang/9a4d35b541a7afa04293d42d963b089f + Release https://github.com/taiiyang/taiyi-sheng-shui/releases/tag/m9-20261225 + Threads https://www.threads.com/share/G1QjRjMEx |
 | 2026-12-25 | 丙午冬月十七 | 廣州海珠三五一室 | matrix-20261224：矩陣收訊結算，收4發0 257漢字 一檢 fb61e55c...c15c8 CHECK PASS | matrix-20261224/ + Gist https://gist.github.com/taiiyang/f1a4f71436b2b2f40f87fee61772b0ad + Release https://github.com/taiiyang/taiyi-sheng-shui/releases/tag/matrix-20261224 + Threads https://www.threads.com/share/GcKZDHams |
-| 2026-12-25 | 丙午冬月十七 | 廣州海珠三五一室 | lean-20261225：混淆證明與科學門禁 8000漢字 28068 bytes 一檢 0a8894da...bf56256 CHECK PASS | lean-20261225/ + Gist https://gist.github.com/taiiyang/f55e4f7d80126ebdfc07055395fd547d + Release 待建 |
+| 2026-12-25 | 丙午冬月十七 | 廣州海珠三五一室 | lean-20261225：混淆證明與科學門禁 8000漢字 28068 bytes 一檢 0a8894da...bf56256 CHECK PASS | lean-20261225/ + Gist https://gist.github.com/taiiyang/f55e4f7d80126ebdfc07055395fd547d + Release https://github.com/taiiyang/taiyi-sheng-shui/releases/tag/lean-20261225 |
 
 ## 置頂 · 冬月十六日表格（明日）
 
