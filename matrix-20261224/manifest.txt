@@ -4,3 +4,6 @@ body bytes: 1019
 一檢: fb61e55c92270ca77088ac9ae30531ab15367738676c7f5b796724bcd650944459c095ee94979423077cceb39bf785c22e41124350c1d403030783727cec15c8
 僅一檢，二至五檢放棄
 來源Gist: https://gist.github.com/taiiyang/3ba7772f38cc87ce657e10cfdf02c202
+Gist: https://gist.github.com/taiiyang/f1a4f71436b2b2f40f87fee61772b0ad
+Release: https://github.com/taiiyang/taiyi-sheng-shui/releases/tag/matrix-20261224
+Threads: https://www.threads.com/share/GcKZDHams
