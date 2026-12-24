@@ -7,6 +7,7 @@ taiiyang archive
 | --- | --- | --- | --- | --- |
 | 2026-12-25 | 丙午冬月十七 | 廣州海珠三五一室 | bn-20261224：從表格開始介紹幣安 12009漢字 | bn-20261224/ + Gist https://gist.github.com/taiiyang/d3cb3be5c259f8454216bfa52ac454c9 + Release https://github.com/taiiyang/taiyi-sheng-shui/releases/tag/bn-20261224 + Threads https://www.threads.com/share/FUnARoJS3 |
 | 2026-12-25 | 丙午冬月十七 | 廣州海珠三五一室 | hk-va-exam-20261224：香港虛擬資產考試通過與持證營業備考教材 99044 bytes 一檢 b2b67aaa...ae5f0e 僅一檢，二至五檢放棄 | hk-va-exam-20261224/ + Gist https://gist.github.com/taiiyang/5da0bdfced0668675ce7de81c4df2a0b + Release https://github.com/taiiyang/taiyi-sheng-shui/releases/tag/hk-va-exam-20261224 + Threads https://www.threads.com/share/HEQvsNzG1 |
+| 2026-12-25 | 丙午冬月十七 | 廣州海珠三五一室 | qd-20261224：銷債報告，乾宮為我、坎宮為債權人，甲辰時甲遁戊 646漢字 一檢 70a3fa05...5274b0 僅一檢，二至五檢放棄 | qd-20261224/ + Gist https://gist.github.com/taiiyang/a49082695993c8427413bbd6efad533a + Release https://github.com/taiiyang/taiyi-sheng-shui/releases/tag/qd-20261224 |
 
 ## 置頂 · 冬月十六日表格（明日）
 
