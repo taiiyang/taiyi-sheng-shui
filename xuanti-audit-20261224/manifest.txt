@@ -1,0 +1,8 @@
+件：xuanti-audit-20261224
+日期：2026-12-24
+本文：xuanti-audit-20261224.txt
+標準：SOP 一檢，以TXT為準
+一檢 sha512：
+0bdc5f0b8037986f7dd6709a495c02710cc0c69dcdd2b57d46e5f84182226e92cfdd0ed3395a5e33733633efb6c823d349a4089792c941a2c4024ecf9aa7ac7d
+三檢：— 已放棄
+倉庫：https://github.com/taiiyang/taiyi-sheng-shui
