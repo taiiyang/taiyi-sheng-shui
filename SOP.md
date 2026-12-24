@@ -1,3 +1,17 @@
+# SOP 置頂 · 2026-12-24 下午 · yasheng-qian-20261224 一套執行總結
+## 本件閉合
+- 正文一檢 46b0b236...6891a，128位，body=追加前整份txt，publish.sh CHECK PASS
+- PDF 394K，14頁，NotoSansCJKTC-Regular emb yes，□0
+- Git b6be18f 已推；Release PDF --clobber 覆蓋；Threads 已回填 README
+- Download 雙蓋待 sha512 三處一致驗
+- PDF 每兩頁拼一張：pdftoppm -jpeg -r 150 拆頁，PIL 左右拼，導 /sdcard/Download/yasheng-qian-01.jpg 至 07.jpg，共7張
+## 本次正誤
+- 誤1：起草方手寫 typ 裸編 typst，無 --font-path，PDF 全豆腐塊。改：只用 make_pdf12.py 生成 typ，編譯帶 --font-path ~/.local/share/fonts，驗只用 pdffonts/pdftotext。
+- 誤2：make_pdf12.py 只生 .typ 不編 PDF，易誤以為一步完成。改：兩步必全：python3 make_pdf12.py <slug>，再 typst compile --font-path ~/.local/share/fonts <slug>/<slug>.typ <slug>/<slug>.pdf，見 COMPILE_OK。
+- 誤3：PDF 修好只改本地，線上仍舊版。改：重跑 publish.sh --check，git add 只帶當件+README，commit+push，gh release upload <tag> <pdf> --clobber，Download 雙蓋 sha512 三處一致，全鏈更新才閉合。
+- 正：驗 PDF 三件套：pdffonts 見 NotoSansCJKTC emb yes；pdftotext 前5行中文；grep -c "□" 為0；pdfinfo Pages 對齊。
+- 正：拼圖不改原 PDF，拆頁放臨時目錄 .yq-pages，成品直導 /sdcard/Download，檔名序號兩位。
+---
 # SOP 置頂 · 2026-12-24 07:10 更新 · bn-20261224 一套執行總結
 ## 本次正誤
 - 正：publish.sh CHECK PASS；一檢 46b0b236...6891a，128位，body=追加前整份txt；make_pdf12.py 重編 PDF，NotoSansCJKTC emb yes，□0，14頁，372K；Git+Gist+Release+Threads+Download雙驗全齊。
