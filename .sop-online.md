@@ -3,7 +3,7 @@
 - 正文一檢 46b0b236...6891a，128位，body=追加前整份txt，publish.sh CHECK PASS
 - PDF 394K，14頁，NotoSansCJKTC-Regular emb yes，□0
 - Git b6be18f 已推；Release PDF --clobber 覆蓋；Threads 已回填 README
-- Download 雙蓋待 sha512 三處一致驗
+- Download 雙蓋 sha512 708b7a3f...bfe7c5 三處一致，7張jpg已驗
 - PDF 每兩頁拼一張：pdftoppm -jpeg -r 150 拆頁，PIL 左右拼，導 /sdcard/Download/yasheng-qian-01.jpg 至 07.jpg，共7張
 ## 本次正誤
 - 誤1：起草方手寫 typ 裸編 typst，無 --font-path，PDF 全豆腐塊。改：只用 make_pdf12.py 生成 typ，編譯帶 --font-path ~/.local/share/fonts，驗只用 pdffonts/pdftotext。
