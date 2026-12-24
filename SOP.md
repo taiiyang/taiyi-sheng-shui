@@ -581,3 +581,11 @@ Threads: https://www.threads.com/share/F_mM_0-NM
 - 2026-12-24 04:51 CST 補原則：買下是抵消的過程，不要太用力。用力買，買來的還是損耗。
 Threads: https://www.threads.com/share/QJdzKYKUY
 Threads release v20261224 回覆1: https://www.threads.com/share/BqldGe_4DW
+
+## 執行記錄 2026-12-25 05:24 rite-reason-20261225
+- 用時：04:40下令，05:17 PDF編成（29頁），約05:24 Threads已發；全套約44分鐘，發佈閉環約7分鐘。
+- 順利：32009漢字32段，一檢f3785381，豆腐0，CHECK PASS，Gist 98b492d8，Release資產5件，提交4ec2f1a/97d010a/d713a7a/b364479。
+- 問題1：manifest無release欄，斷言失敗，根表先行提交造成分兩次回填。修正：回填前先cat manifest/README確認欄位格式，缺欄則追加，不假設待建字串。
+- 問題2：Gist raw緩存未更新，diff誤報。修正：PATCH後以gh api讀files content驗證，不只靠raw。
+- 問題3：Threads草稿誤貼終端機。修正：草稿須明標貼去Threads App、勿貼終端機；誤貼無害，未執行。
+- 問題4：冬月十七表欄位與新套不合。修正：新批次在置頂另建新表，舊表不動。
