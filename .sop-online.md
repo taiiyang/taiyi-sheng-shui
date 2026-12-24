@@ -1,8 +1,561 @@
 # SOP 置頂 · 2026-12-24 · matrix-20261224 執行總結
 ## 本件閉合
 - 一檢 fb61e55c...c15c8，257漢字，CHECK PASS，PDF 1頁，豆腐0，Download雙蓋 sha 6f8e56b3...0f117 三處一致
-- 兩條提交：內容 ad3d720，閉合本條。來源Gist 3ba7772f，正式Gist f1a4f714，Release、Threads全齊
+- 兩條提交：內容 ad3d720，閉合 2318703 誤截SOP，修復本條。來源Gist 3ba7772f，正式Gist f1a4f714，Release、Threads全齊
 ## 本次正誤
-- 正：先讀線上SOP 1至200行再開工，封文至外發不亂序，舊件M與未入庫件全程未動。
-- 誤：git push與gh release連遇TLS EOF，curl驗200後重推即成。改：TLS抖動先curl -I驗連通，再重試，不改配置，不重建已成Gist。
+- 誤1：open(f,'w').write(top+open(f).read())先截斷後讀，SOP雙檔552行變8行，commit刪1099行。改：先讀入變量，再開寫；推前必看git diff --stat，deletions異常即停。
+- 誤2：git push與gh release連遇TLS EOF。改：curl -I驗200後重試，不改配置，不重建已成Gist。
+- 正：先讀線上SOP 1至200行再開工，舊件M與未入庫件全程未動。
 ---
+# SOP 置頂 · 2026-12-24 · xuanti-audit-20261224 執行總結
+## 本件閉合
+- 一檢 0bdc5f0b...aa7ac7d，493漢字，CHECK PASS，PDF 1頁75K，豆腐0
+- 兩條提交踐行：內容 ba215c9，閉合本條。Gist公開、Release、Threads、Download雙蓋 sha 7c39dd0c...f6ad067267 三處一致
+## 本次正誤
+- 誤1：正文寫□0，豆腐驗grep誤報1。改：正文避寫□字，寫豆腐0。
+- 誤2：剝舊一檢用/tmp，Termux無權限，雙hash藏正文而CHECK假過。改：臨時檔用本地.x.txt，封後tail -n 3驗只一行hash。
+- 誤3：gh gist create默認secret，不能轉公開。改：建時加--public，誤建即刪重建。
+---
+# SOP 置頂 · 2026-12-24 下午 · yasheng-qian-20261224 一套執行總結
+## 本件閉合
+- 正文一檢 46b0b236...6891a，128位，body=追加前整份txt，publish.sh CHECK PASS
+- PDF 394K，14頁，NotoSansCJKTC-Regular emb yes，□0
+- Git b6be18f 已推；Release PDF --clobber 覆蓋；Threads 已回填 README
+- Download 雙蓋 sha512 708b7a3f...bfe7c5 三處一致，7張jpg已驗
+- PDF 每兩頁拼一張：pdftoppm -jpeg -r 150 拆頁，PIL 左右拼，導 /sdcard/Download/yasheng-qian-01.jpg 至 07.jpg，共7張
+## 本次正誤
+- 誤1：起草方手寫 typ 裸編 typst，無 --font-path，PDF 全豆腐塊。改：只用 make_pdf12.py 生成 typ，編譯帶 --font-path ~/.local/share/fonts，驗只用 pdffonts/pdftotext。
+- 誤2：make_pdf12.py 只生 .typ 不編 PDF，易誤以為一步完成。改：兩步必全：python3 make_pdf12.py <slug>，再 typst compile --font-path ~/.local/share/fonts <slug>/<slug>.typ <slug>/<slug>.pdf，見 COMPILE_OK。
+- 誤3：PDF 修好只改本地，線上仍舊版。改：重跑 publish.sh --check，git add 只帶當件+README，commit+push，gh release upload <tag> <pdf> --clobber，Download 雙蓋 sha512 三處一致，全鏈更新才閉合。
+- 正：驗 PDF 三件套：pdffonts 見 NotoSansCJKTC emb yes；pdftotext 前5行中文；grep -c "□" 為0；pdfinfo Pages 對齊。
+- 正：拼圖不改原 PDF，拆頁放臨時目錄 .yq-pages，成品直導 /sdcard/Download，檔名序號兩位。
+---
+# SOP 置頂 · 2026-12-24 07:10 更新 · bn-20261224 一套執行總結
+## 本次正誤
+- 正：publish.sh CHECK PASS；一檢 46b0b236...6891a，128位，body=追加前整份txt；make_pdf12.py 重編 PDF，NotoSansCJKTC emb yes，□0，14頁，372K；Git+Gist+Release+Threads+Download雙驗全齊。
+- 誤 1：起草方手寫 typ 裸編 typst，無 --font-path，PDF 全豆腐塊。改：只用 make_pdf12.py 生成 typ，編譯帶 --font-path ~/.local/share/fonts，驗只用 pdffonts/pdftotext。
+- 誤 2：起草方讀舊附件 SOP，沒讀線上版，漏 Download雙驗、Threads。改：每件先 curl raw SOP.md head -n 50 讀線上置頂。
+- 誤 3：statement 寫 justify: false 帶空格，publish.sh 只認 justify:false。改：不帶空格。
+## 本件閉合
+- Git c4f596a，表冬月十七第1行全齊
+- Gist d3cb3be5c259f8454216bfa52ac454c9
+- Release bn-20261224，PDF 已 --clobber 換新版
+- Threads https://www.threads.com/share/FUnARoJS3
+- Download bn-20261224.pdf 372K，sha512 88d316f0...44b，三處一致
+---
+# SOP 置頂 · 2026-12-24 04:30 更新 · shelun-20261224-r1 一套執行總結
+## 本次正誤
+- 正：r1 全按 publish.sh CHECK PASS；一檢 57da45d5...90，128 位，head -n -1 重算一致；Git + Gist 3 件 + Release 4 件全齊。
+- 誤 1：舊 shelun-20261224 缺 manifest / 尾行一檢 / typ，驗收不了。改：舊版作廢不刪，開 r1 重做。
+- 誤 2：尾一檢用 head -n -1 算，少一行正文，重算不一致。改：body = 追加前整份 txt，LAST = sha512(body)。
+- 誤 3：typ 寫 justify: false 帶空格，publish.sh 只認 justify:false。改：typ 寫 justify:false 不帶空格，重編 PDF。
+## 本件閉合
+- Git shelun-20261224-r1 CHECK PASS
+- Gist 30efe5f2c2bca8123131ea3ca5efcb11
+- Release shelun-20261224-r1
+- 一檢 57da45d5b5bf8f50e6077370d6770d2180c6f3575ad1c24763aab731d102ee9e7c2a3766237a079f41617200496cb9f2d11b773d68ad9a3f50f312e01bd3ef90
+---
+# SOP 置頂 · 2026-12-24 04:00 更新 · shelun-20261224 一套執行總結
+## 本次正誤
+- 正：一檢封死 3180/11236/e5b9302b...56f521，原版 txt 不動；PDF CHECK PASS；只發 GitHub Git；Gist 2 件 DIFF_EMPTY；Threads 已回填。
+- 誤 1：cat > 目錄未建，No such file。改：先 mkdir -p 目錄。
+- 誤 2：awk length>90 不空，段落一行太長。改：重排每 28 字斷行，字數不變，舊一檢作廢，以新一檢為準。
+- 誤 3：make_pdf12.py 認 目錄/目錄.txt，tang 檔名對不上。改：橋接 cp 為 slug.txt + 補 statement.txt，編完刪橋接件。
+- 誤 4：Gist 命令貼了 <GIST_ID> 尖括號，bash 炸。改：GIST_ID 不帶尖括號，直接貼 ID。
+## 本件閉合
+- Git f84f84b
+- Gist ecc127989c494be0af2c2c968cca8e33
+- Release shelun-20261224
+- Threads IoSwAMqdR
+- Download tang-wuzong-20261224.pdf 200K + tang-wuzong-20261224.txt 11K
+---
+# SOP 置頂 · 2026-12-24 03:05 更新 · 廣州海珠地方時 UTC+8 北京時間 · news-20261224 一套執行總結
+## 本件閉合
+- 正文 漢字1048 / 98行 / 3717 bytes，一檢 be10b14c...3220，head -n -1 重算一致
+- PDF 191K，NotoSansCJK，□ 0，Statement + 一檢 4 行，CHECK PASS
+- Git e2f469f + 40dec6e + 表 4767afe + 補Release 962df31 + 補Threads b3159c2
+- Gist dd67cc1d1b8943b3afc1e1dcd491005d，4 件 DIFF_EMPTY
+- Release news-20261224，Assets PDF + txt
+- Threads FRrm9-y8A，發完立刻回填 README
+- Download 雙蓋，PDF sha512 3a8d4742...485b，三處一致
+## 本次正誤
+- 正：按 SOP 順序絕不亂序；英文短檔名 news-20261224；git add 只帶當件，未動舊件 M / ??；Release 先寫待建，建完回填真連結；Threads 發完立刻回填。
+- 誤：起草方先給 11pt + justify:true + 無 font-path + fitz 驗 PDF，全違 SOP。改：只用 make_pdf12.py，12pt + justify:false + --font-path，驗只用 pdftotext / pdffonts。
+- 誤：statement.txt 未建就跑模板，FileNotFound。改：先建 statement + manifest + README.txt，再跑模板。
+- 誤：txt 未補尾行一檢就想編 PDF。改：先補尾行一檢，publish.sh 驗尾行 128 位 + 重算一致，才編 PDF。
+- 誤：pdftotext / pdffonts 未裝。改：先 pkg install -y poppler 再驗。
+- 誤：gist create 漏 gh 前綴。改：全寫 gh gist create，不寫 gist create。
+---
+# SOP 置頂 · 2026-12-24 02:50 更新 · 廣州海珠地方時 UTC+8 北京時間 · hold-20261224 一套執行總結
+## 本件閉合
+- 正文 1246 字 / 2486 bytes / 33 行，一檢 29c909ac...08feb8，head -n -1 重算一致
+- PDF 116358 bytes，NotoSansCJKTC emb yes，□ 0，Statement + 一檢 4 行
+- Git 8f9ea99 + 表 01299f5 + 補Release db3ed22 + 補Threads c516e18
+- Gist 6a0b512a2313edea857325a50e34f146，4 件 DIFF_EMPTY
+- Release hold-20261224，Assets PDF 116358 + txt 2486
+- Threads NRZ1IJpWG，發完立刻回填 README
+- Download 雙蓋，PDF sha512 a34544ec...1bfd37，三處一致
+## 本次正誤
+- 正：按 08:20 順序絕不亂序；選 txt 已排除 for_pdf.txt，publish.sh 未誤判；全寫 git，不用 t；git add 只帶件名，未動舊件 M / ??；Release 先寫待建，建完回填真連結；Threads 發完立刻回填。
+- 誤：git push 前漏 add + commit，推了空的 Everything up-to-date。改：push 前必 git status + git log 核 commit 已生成。
+- 誤：git status 全倉一堆舊 M / ??，差點一起清。改：只驗當件 status，當件空即乾淨，舊件凍結不動。
+---
+# SOP 置頂 · 2026-12-23 更新 · trump-eisenkot-20261223 一套執行總結
+## 本次正誤
+- 正：一檢重封 bdd79c36...674c57，Gist = 本地 DIFF_EMPTY；PDF 100K CHECK PASS；只發 GitHub Git。
+- 誤 1：我給的 gh gist view --raw <檔名> 用法錯，gh 報 accepts at most 1 arg。改：驗 Gist 用 curl gist.githubusercontent.com/.../raw/<檔名>。
+- 誤 2：我給的重封指令重複 head -n -1，把正文最後一行也扣掉，尾行一直變不回 cd26。改：刪廢尾行後，直接 sha512sum 檔案，不再 head -n -1。
+- 誤 3：cat > README.md 在根目錄跑，蓋掉根 README 14K。改：件內 README 必須先 cd 進資料夾再寫；根 README 蓋掉用 git checkout -- README.md 救。
+- 誤 4：gh gist delete 後新 Gist 沒建起來，Gist 斷鏈。改：delete 後必 gh gist view --files 查 4 件，沒 4 件不算補上。
+## 本件閉合
+- Git trump-eisenkot-20261223/
+- Gist 66562e89cfa0819335cfd6b6f1c4ab7f
+- Release trump-eisenkot-20261223
+- Threads https://www.threads.com/share/Ds9kGF3fa
+- Download trump-eisenkot-20261223.pdf 100K
+---
+# SOP 置頂 · 2026-12-23 10:40 Asia/Shanghai · hx-20261223-r1 執行總結 · 桓玄
+
+## 本件閉合
+- txt 正文 12000字（不含一檢），全文 12129字，289行，35293 bytes
+- 一檢 sha512：080f1bc1...097fe33，尾行一檢，僅一檢，二至五檢放棄
+- Gist：https://gist.github.com/taiiyang/041c6c166c394e29d63d9e3557b6e488
+- Release：https://github.com/taiiyang/taiyi-sheng-shui/releases/tag/hx-20261223-r1（PDF + txt）
+- README：冬月十六表第 9 行，Gist + Release r1 + Threads 全齊
+- Threads：https://www.threads.com/share/GSwTWUd31
+- Download：12頁 A4，327986 bytes，sha512 a843fe37...d9c48be3fd4fd，本地 = Downloads
+
+## 錯 1：Release tag 已存在就硬蓋
+- 現象：`gh release create hx-20261223` 報 `a release with the same tag name already exists`
+- 原因：舊 tag 是舊 SEAL-1 版（2026-12-23T02:10:58Z，只有 manifest / statement / txt，無 PDF，無尾行一檢）
+- 修正：廢版斷鏈不蓋，新版用新版本號 `hx-20261223-r1`，notes 寫明舊 tag 作廢
+- SOP：tag 已存在，先 `gh release view <tag>` 看資產，確認是廢版就建 `r1`，不復用舊 tag 當新版
+
+## 錯 2：/tmp 落不了盤，誤判成內容不同
+- 現象：`curl -o /tmp/hx-final.txt` 後 `ls` 報 No such file，`diff_exit=2`
+- 原因：`/tmp` 落盤失敗，curl 靜默失敗，不是 Gist 內容不同
+- 修正：改用 `.gist-check/` 落盤再 `diff`，`curl_exit=0` + `diff_exit=0` 才算 Gist 閉合
+- SOP：`diff_exit=2` 先看文件在不在，不准直接判內容不同
+
+## 錯 3：gh release download 卡回顯就連跑三次
+- 現象：卡在 `Finding assets to download`，以為沒下完
+- 原因：其實第一條已下完，只是回顯卡住
+- 修正：先 `ls -lh ~/Downloads/xxx.pdf` 看文件，有了就 `Ctrl+C` 斷掉，不連跑
+- SOP：download 卡住先 `ls`，不重複下
+
+## 錯 4：Termux ~/Downloads ≠ 手機 Download
+- 現象：`~/Downloads/hx-20261223.pdf` 已有 321K，手機文件管理器 Download 文件夾沒 pdf
+- 原因：前者是 Termux 私有 `/data/data/com.termux/files/home/Downloads/`，手機看不到；手機看的是共享 `/sdcard/Download/`
+- 修正：`cp ~/Downloads/xxx.pdf /sdcard/Download/xxx.pdf`，`Permission denied` 先跑 `termux-setup-storage`
+- SOP：PDF 入 Download 必須雙驗：`~/Downloads` + `/sdcard/Download` 兩邊 `ls -lh` 都有，`sha512sum` 本地 = Downloads 一致 + `pdfinfo Pages` 能讀
+
+## 本次正誤
+- 對：冬月十六表 5 列格式，錨定 shelun 行後插入，沒插到冬月十五表；Gist 三件 DIFF_EMPTY；Release 一次傳 PDF + txt；README 先寫 Release 待建，建完再回填真連結，不留假連結
+- 錯：上面錯 1-4，下次開工前先看本節
+
+# SOP 置頂 · 2026-12-23 07:33 更新 · 廣州海珠地方時 UTC+8 北京時間 · shelun-20261223 一套執行總結
+publish.sh 與 SOP.md 均為 Meta AI 起草，錯歸起草方，不歸執行方。下次讀檔先按置頂最新改進走。
+本輪確認：以已執行並親手製定之可閉合標準，超度當時判斷，判斷可重啟，本輪確認正確。
+## 本次正誤
+- 正：一檢封死 8129/16221/30d06f71...9672d5，原版 txt 不動；PDF CHECK PASS；只發 GitHub Git，不發中國本土化仿造的 git；Gist 4 件 DIFF_EMPTY；Threads 已補錄。
+- 誤 1：publish.sh 選 txt 抓到 for_pdf.txt，尾行空誤判 FAIL。改：選 txt 必須排除 for_pdf.txt。
+- 誤 2：typ 寫 justify: false 帶空格，grep 抓不到。改：一律 justify:false，不帶空格。
+- 誤 3：for_pdf.txt 裡 @taiiyanghere 沒轉義，Typst 報 label 不存在。改：for_pdf.txt 裡 @ 轉義為 \@，原版不動。
+- 誤 4：Gist 復用舊 Gist，混進 mech-exam 別件，statement 還是舊版。改：發完必 gh gist view --files 查 4 件，diff 4 件全空，statement 必須含一檢。
+- 誤 5：/tmp 沒權限。改：驗證下載用 .gist-check，不用 /tmp。
+- 誤 6：冬月十五/十六表來回改。改：冬月十五表不追補，執行只入冬月十六置頂表。
+- 誤 7：Threads 發完沒立刻入表。改：Threads 發完立刻把連結寫進根 README 同行，再推。
+## 本件閉合
+- Git 5a57ccb + 977050e + 43483e9 + ffed7db
+- Gist c8b45d823242264db6d796f0a4deb1e6
+- Release shelun-20261223
+- Threads Fa7zLUyUM
+- Download shelun-20261223.pdf 303K + shelun-de-shelun-20261223.txt 16K
+---
+# SOP 置頂 · 2026-12-23 03:40 Asia/Shanghai · 冬月十五 mech-exam-20261223 執行錯誤與修正
+
+## 錯 1：pip 裝 pymupdf
+- 錯：`pip install pymupdf` 取消 / 慢，還硬裝，`fitz` 不是必須。
+- 改：用已有的 `pypdf`。`python3 -c "import pypdf"` 先驗。
+- 驗：`total: 30 / out pages: 8 / Page size: A4`。
+
+## 錯 2：腳本放 /tmp，分段貼丟第一段
+- 錯：`cat > /tmp/...` + `python3 /tmp/...` 分兩段貼，只跑了第二段，`No such file`；`/tmp/*.json` 寫不進去 `Permission denied`。
+- 改：整塊一起貼，腳本 / JSON 放 `~/` 不放 `/tmp`，如 `~/make2up.py` / `~/gist-fix.json`。
+- 驗：`python3 ~/make2up.py` 能跑。
+
+## 錯 3：用 gh gist view 對 Gist
+- 錯：`gh gist view` 會換行 / 截尾，字數 / 尾巴都不准。
+- 改：對 Gist 正文一律用 Raw：`curl -sL https://gist.githubusercontent.com/.../raw/<file> -o ~/gist-raw.txt` 再 `wc -m / sha512sum / diff`。
+- 驗：Raw 字數 = 本地字數。
+
+## 錯 4：SHA-256 / SHA-512 混了
+- 錯：一檢是 SHA-512（128 位十六進），卻用 `sha256sum` 對，永遠對不上。
+- 改：一律 `sha512sum`，不要重算成 SHA-256。
+- 驗：去哈希行正文 `sha512` = manifest 里的 `sha512`。
+
+## 錯 5：哈希自指，拿全文哈希否 manifest
+- 錯：正文末尾追加了哈希行，`sha512(全文)` 永遠 ≠ 哈希，就說 manifest 錯。
+- 改：manifest 里的 `sha512` 是去哈希行正文的哈希，`chars` 是含哈希行的全文。本件：正文 32002 + 哈希行 129 = 32131。
+- 驗：`body = 去最後一行哈希`，`sha512(body) = 7fb1...`。
+
+## 錯 6：Gist 上傳截尾，少了 5 + 哈希行
+- 錯：Gist 第一次只有 32000 字，少了 `5\n` + 哈希行，就只補 manifest。
+- 改：`5` 在 `.typ` 里有（`封存5`），是正文不是贅字。修法是重傳全文 32131 字 + 補第二文件。
+- 驗：Raw 尾巴 = `...封存5` + `7fb1...`，`wc -m = 32131`。
+
+## 錯 7：Gist 缺文件，以為只有正文
+- 錯：Gist 必須三件齊，正文 `.txt` + `manifest.txt` + `statement.txt`，缺一就是未封。
+- 改：`gh api -X PATCH gists/<id> --input ~/gist-fix.json` 加 / 改文件，不重建 Gist，不改 Gist 链接，README 不用動。
+- 驗：`gh gist view <id> --filename manifest.txt` 能看到全文，Raw 字數 32131。
+
+## 錯 8：README bytes 手填，bytes / chars 混了
+- 錯：`本文bytes` 手填 / 用字數代替。
+- 改：`本文bytes` 用 `wc -c` 實測。本件 `.txt` = 88727 bytes，`chars` = 32131 字，兩數不同。
+- 驗：`wc -c` = README 里的 bytes。
+
+## 錯 9：manifest / 哈希當命令貼進終端
+- 錯：把 manifest 內容當命令貼，報 `No command chars: / sha512: / gist:`。
+- 改：manifest / 哈希只貼進文件 / `gh api --input` 的 JSON，不直接當命令貼。
+- 驗：終端無 `No command`。
+
+## 錯 10：Threads 沒發就補 README
+- 錯：README 先補 Threads，链接是空的。
+- 改：Threads 發完，拿 `https://www.threads.com/share/<id>` 再補，格式：`Release <br>Threads: ...`。本件：`GCcuHz9t4`。
+- 驗：`grep mech-exam README.md` 有 `Threads:`。
+
+## 下一輪開工前三數必對
+- 本地 `.txt` 字數 / Raw Gist 字數 / manifest `chars` 三數一致 + 去哈希行哈希一致，才算封。有一數不對就停，不要推。
+
+# SOP 置頂 · 2026-12-22 08:42 Asia/Shanghai · CATFI 復盤
+
+## 錯 1：豆腐塊
+- 錯：Typst 報 `unknown font family`，還硬編，PDF 全豆腐塊。
+- 改：字體在 `~/.local/share/fonts/`，編譯必須加 `--font-path ~/.local/share/fonts`，字體名用 `Noto Sans CJK TC`，不猜 SC / Noto Sans TC。
+- 驗：`pdffonts` 出 `NotoSansCJK`，不是 `LibertinusSerif`；`pdftotext` 前 5 行是中文。
+
+## 錯 2：PDF 結尾無聲明
+- 錯：短英文 PDF 只留正文，漏一檢 / 來源 / 以 txt 為準。
+- 改：結尾必有 Statement / 聲明：短英文版 + 以原版 txt 為準 + Body bytes + 一檢 + 僅一檢 + 來源 + Gist + Release。
+- 驗：`pdftotext | tail -15` 能看到聲明全文。
+
+## 錯 3：字號混用
+- 錯：typ 第一行 `11pt` / 聲明 `10pt`，和全篇 12pt 混了。
+- 改：全篇 12pt，聲明也是 12pt，不存在 10pt / 11pt。`grep "size:" *.typ` 只剩 12pt。
+- 驗：`grep -n "set text"` 是 `Noto Sans CJK TC, 12pt`。
+
+## 錯 4：長串出邊，改了 3 次沒生效
+- 錯：零寬空格 `\u200b` Typst 不認；`\` 硬斷 Typst 不認；拆獨立段落 Typst 又連回；還留孤 `/` 導致 `expected colon` 編譯失敗，PDF 還是舊版。
+- 改：不要在 typ 裡猜斷行。原版 txt 不動，另做 `for_pdf.txt`，一檢拆成 4 行，每行 32 字，段間空一行；typ 改 `#include "for_pdf.txt"`。
+- 驗：`pdftotext -layout | grep -E "9b183d46|7c0c3415|9cc91beb|860714a7"` 出 8 行，每行 32 字；`awk '{ if (length($0)>90) }'` 空輸出。
+
+## 錯 5：正文一檢不在 typ 裡
+- 錯：前 3 次只改 typ，正文一檢在 `#include "*.txt"` 的 txt 裡，改不到。
+- 改：先 `grep -n "一檢|Check-1" *.typ` 定位。如果 typ 裡只有聲明 1 處，正文在 txt 裡，就去改 `for_pdf.txt`，不要再改 typ。
+- 驗：`grep -n "for s in"` / `grep -n "include"` 對上，正文 + 聲明各 1 處。
+
+## CATFI 定版判準（以後每件都按這個驗）
+- `typst compile --font-path ~/.local/share/fonts` 出 `COMPILE_OK`，無警告
+- `pdffonts` 有 `NotoSansCJK`
+- `pdftotext -layout | awk length>90` 空輸出
+- `pdftotext | tail -15` 有聲明
+- `grep "size:"` 只剩 12pt
+- 原版 txt 不動，`for_pdf.txt` 只做 PDF 拆行
+- 再 `gh release upload --clobber` + `git push` + `cp ... /sdcard/Download/`
+
+---
+
+# SOP 置頂 · 2026-12-23 08:20 更新
+
+## 冬月十五實測：12000漢字一件 47分鐘閉合
+- 07:33 下令 → 08:20 Download + Threads 全閉合
+- 正文 12000 / 本文 43110 bytes / 一檢 c485f046...6f7575
+- Git 528a395 + 表 cb69096 + 補Release 98098b5
+- Gist de8fa5992129601d5a2d47ce5fd67ecf
+- Release dongyue15-20261223
+- Threads FdxeVnm9o
+
+## 一套執行順序，絕不亂序
+1. 寫正文 → 壓到定額 → head -n -1 | sha512sum → 尾行一檢 → manifest / statement
+2. make_pdf → typst compile → pdftotext 抽文字 diff → ./publish.sh --check
+3. git add <當件>/ → commit → git push origin main（全寫 git，不要 t）
+4. gh gist create <txt> <manifest> <statement> <README> → 記完整ID → gh gist view 下載 → diff 必須空
+5. README.md 表入行（bytes / 一檢 / Gist / Release 待建）
+6. gh release create <tag> + pdf + txt → 把表裡「待建」換成真 Release 連結 → 再推一次
+7. Threads 發 manifest 版（一檢全文，不截斷）→ cp pdf + txt 到 /sdcard/Download/
+
+## 禁止
+- 禁止 /tmp，禁止 fitz，PDF 抽文字只用 pdftotext + 當前目錄
+- 禁止 git add -A，禁止動舊件 M / ??
+- 禁止短 ID，Gist / Release 一律完整 ID
+- 禁止改 txt，正文以原版 txt 為準，只修 manifest / Gist / PDF
+- 二至五檢放棄，此後判定只看一檢
+
+# 太一生水 SOP
+## 0. 總規則
+- 以原版 txt 為準，不動正文。
+- manifest 必須跟 txt 對上，不另造新值。
+- 一檢是自指行，永不拿 sha512(全文) 去對一檢。
+## 1. PDF呼叫模板
+- 來源只有一個：taiyi-sheng-shui-full-20261221/taiyi-sheng-shui-full-20261221.txt
+- PDF只做呈現，不改原文、不補字、不刪行、不重排。
+- PDF生成後必須反向抽文字，與 txt 做 diff，有差即作廢重出。
+- PDF內必須保留第438行一檢原文，不可省略。
+## 2. Gist介面
+- Gist完整ID：eae7001d0c93ea67f5c9c9dd52c4cacb
+- 禁用短ID eae700。
+- 更新用完整ID + PATCH API，txt 和 manifest 一起推。
+- 驗：gh gist view $GIST -f txt -r > ~/gist-check/gist.txt
+- 驗：diff ~/gist-check/gist.txt 本地txt 必須空
+- 驗：diff ~/gist-check/manifest.txt 本地manifest 必須空
+## 3. 五檢（還原初始規則）
+- 一檢：可驗。sha512(BODY)，BODY = txt 去掉一檢行後的正文，必須等於 txt 第438行，也等於 manifest 一檢。
+- 二檢：未驗證。初始規則無確定演算法，不用。
+- 三檢：未驗證。初始規則無確定演算法，不用。
+- 四檢：未驗證。初始規則無確定演算法，不用。
+- 五檢：未驗證。初始規則無確定演算法，不用。
+## 4. 判定
+- 五檢全過：透過，方可釋出。
+- 任一檢不過：以 txt 為準，只修 manifest/Gist/PDF，不修 txt。
+- 出現“舊一檢作廢”類孤兒值：直接刪，不認。
+
+## 5. 規則變更（2026-12-21 18:30 Asia/Shanghai，不向前追改）
+- 從 2026-12-21 18:30 起：只留一檢，唯一判定；二至五檢放棄。
+- 放棄原因：不可維護、不可識別過程、執行有歧義、無法驗證。
+- 不向前追改：此前已留痕的二至五檢歷史記錄不改、不刪、不重算，只作歷史留存；此後不再寫入、不再驗證、不再使用。
+- 此後判定只看一檢：sha512(去一檢行後正文) 必須等於 txt 第438行，也等於 manifest 一檢。
+
+## 5.2 入庫閉合（2026-12-21 19:xx Asia/Shanghai，不向前追改）
+- 入庫：2026-12-21_今日只收不發_4條入庫.txt
+- 一檢：c7f77a21014ce2ebd008dce15c2f549ef5cff2baaa7b78f43078e7fb62a6c8ca83b84d16bcf4d9badf45eb1a6078b9b8a61d6af8ae6900e94d8bd9330667af1f
+- Gist：https://gist.github.com/taiiyang/7c61aa002bbd4c47699b3d9bd0a7934b
+- 判定：txt 第438行 = 重算一檢 = Gist 內容，Gist = 本地，閉合。
+
+## 5.3 修正（2026-12-21，不向前追改）
+- 修正：不再固定 438 行。一檢 = 最後一行，sha512(除最後一行外全部正文) = 最後一行。
+- 原因：上一篇 438 行是正文字身長度，不是規則。本篇短，不補空行湊行數。
+- 本篇：2026-12-21_今日只收不發_4條入庫.txt，27 行，一檢 9d7f33c1c4e671d901e8b6891306ae6f68e2e8058b199a1dce471319206f98d8e81c6622ebbaf5c40fa282f8ad370ee070fcf2fb7d245759cd785da801862553
+- Gist：https://gist.github.com/taiiyang/7c61aa002bbd4c47699b3d9bd0a7934b
+- 舊雜湊 c7f77a21 作廢，不認。
+
+## 5.4 PDF 模板（2026-12-21，不向前追改）
+- 模板：make_pdf12.py，已入庫 e21fa46
+- 引擎：Typst，版式 A4，邊距 2.5cm
+- 字型：Noto Sans CJK TC，12pt
+- 段距：leading 0.9em，spacing 1.2em
+- 雜湊：附於正文後，長串每 32 字斷行
+- 編譯：加 --font-path ~/.local/share/fonts
+- 此後 PDF 一律套此模板，不用 fpdf2，不另創模板。
+
+## 5.5 發布閉合（2026-12-21，不向前追改）
+- 入庫：2026-12-21_今日只收不發_4條入庫.txt，27 行，一檢 9d7f33c1...
+- Gist：https://gist.github.com/taiiyang/7c61aa002bbd4c47699b3d9bd0a7934b
+- Release：https://github.com/taiiyang/taiyi-sheng-shui/releases/tag/v2026.12.21-4tiao
+- Threads：https://www.threads.com/share/Gy7V_w8I8
+- 判定：Gist = Threads = Release = 本地，閉合。
+
+## 6. 工作流程總則（2026-12-21，不向前追改）
+### 6.1 判定：只留一檢
+- 一檢 = 最後一行，sha512(除最後一行外全部正文) = 最後一行
+- 二至五檢放棄：不可維護、不可識別過程、執行有歧義、無法驗證
+- 孤兒值「舊一檢作廢」類：直接刪，不認
+
+### 6.2 時間點：不向前追改
+- 從 2026-12-21 18:30 起只留一檢
+- 此前歷史不改、不刪、不重算，只作歷史留存
+- 此後每條加時間點，追加寫入，不覆蓋歷史
+
+### 6.3 txt：不湊行數
+- 正文多長就多長，短就是短，不補空行湊 438 行
+- 438 行是上一篇正文字身長度，不是規則
+- 驗證：head -n -1 txt | sha512sum 必須等於最後一行
+
+### 6.4 PDF：只用一個模板
+- 模板檔案：make_pdf12.py，已入庫
+- 引擎 Typst，A4，邊距 2.5cm
+- 字型 Noto Sans CJK TC，12pt
+- 段距 leading 0.9em，spacing 1.2em
+- 雜湊附於正文後，長串每 32 字斷行
+- 編譯加 --font-path ~/.local/share/fonts
+- 不用 fpdf2，不另創模板
+- 對齊：左對齊，`justify: false`，禁止 `justify: true` 兩端對齊
+- 兩步編譯：`make_pdf12.py <目錄名>` 只生成 `.typ`，不編 PDF；必須再跑 `typst compile --font-path ~/.local/share/fonts <目錄>/<檔案>.typ <目錄>/<檔案>.pdf`
+- 調用：只傳目錄名，例如 `python3 make_pdf12.py trump-gop-20261222`，禁止傳 `xxx.txt` 路徑
+- 驗證：PDF 時間戳必須是現在，`git commit` 必須包含 `.typ + .pdf`，否則就是沒編出來
+
+### 6.5 資料夾：三件套，一份 PDF
+- txt + pdf + README.txt
+- PDF 只留一份，名字和 txt 同名
+- README.txt 只寫判定：檔案、行數、一檢、Gist、驗證命令、狀態
+
+### 6.6 釋出順序：固定
+- txt 入庫 → 算一檢 → Gist → 資料夾入庫 → Release → Threads → README 表 → SOP 追加
+- Gist = Threads = Release = 本地，才算閉合
+
+### 6.7 README 表：7 列格式
+- 日期 | 件 | 本文bytes | 一檢 | 三檢 | Gist | Release
+- 一檢只寫短碼：前 8 + ... + 後 6
+- 三檢寫 — 已放棄，不入，不留空，不塞長串
+- Gist / Release 寫裸連結，Threads 放 Release 列第二行
+
+### 6.8 執行原則
+- 無可創製，執行規則就行
+- 雜湊是熔斷：算不出、驗不了、說不清，就斷掉，不再接回去
+- 傻瓜結論顯而易見，能算、能驗、能閉合，才活得下來
+
+## 2026-12-22 daily-9x9 閉合總結 — 2026-12-22 冬月十四
+- 條目：2026-12-22_daily-9x9，txt 2333 bytes，一檢 b9deca6f...cf6b6b
+- 生成到發行閉合用時：0:08:19（8.3 min），6888104 2026-12-22 03:29:43+08:00 → 5d42c98 2026-12-22 03:38:02+08:00；Release createdAt 2026-12-21T19:31:57Z / 北京 2026-12-22 03:31:57
+- Release：v2026.12.22-daily-9x9，Assets PDF + txt
+- Threads：https://www.threads.com/share/ENMyieay3
+
+### 問題項 1：表插錯行，行跑到表外變散文字
+- 現象：daily-9x9 行插在「冬月十三表」標題前，中間隔空行，表格斷開，GitHub 不認表內行。
+- 解決：先刪錯位行，再緊貼冬月十四表最後一行「今日只收不發 4條」後插入，不留空行。驗證：grep + sed 前 30 行看行連續。
+- SOP：插錶行一律錨定上一行末尾插入，禁止插到下一表標題前；插完必須 sed 看連續性。
+
+### 問題項 2：Release 只有 PDF，沒 txt
+- 現象：gh release create 只傳了 PDF，Assets 缺 txt，截圖可見。
+- 解決：gh release upload v2026.12.22-daily-9x9 <txt> --clobber，gh release view 核對 Assets 兩件。
+- SOP：建 Release 必須一次傳 PDF + txt；建完立即 gh release view 核 Assets 數，不靠記憶。
+
+### 問題項 3：README Release 欄是 —
+- 現象：Release 建完，README 沒回填連結。
+- 解決：python 替換該行 Release 欄 — → [tag](link)，commit + push。
+- SOP：Release 建完 1 分鐘內回填 README，禁止先發 Threads 再回填。
+
+### 問題項 4：Threads 沒回填 README
+- 現象：Threads 發完，README 只有 Release，無 Threads 連結。
+- 解決：Release 欄後加 <br>Threads: <連結>，格式照前幾條，commit + push。
+- SOP：Threads 發完立即回填，格式固定：Release<br>Threads: ...
+
+### 閉合檢查清單（以後每條照打勾）
+- [ ] txt + 一檢 + PDF + manifest
+- [ ] Gist = 本地
+- [ ] README 表內行連續，無空行斷表
+- [ ] Release Assets = PDF + txt
+- [ ] README Release 連結
+- [ ] README Threads 連結
+
+## §7 發佈事故規避（2026-12-22 trump-gop 條）
+
+### 7.1 一檢演算法禁令
+- 一檢一律用 `sha512sum`，禁止用 `sha256`、`sha1`、`md5` 當一檢。
+- 判定只看長度：`sha512 = 128 位十六進制`，`sha256 = 64 位`，`sha1 = 40 位`。
+- 任何一檢若不是 128 位，直接作廢，不修補、不沿用舊連結。
+
+### 7.2 一檢必須重算，不准只看格式
+- 發佈前必須執行：`head -n -1 <檔案> | sha512sum`，結果必須等於檔案尾行的一檢。
+- `manifest` 的 `lines` 必須等於 `wc -l` 的實際行數。
+- Gist / Release / Threads 三處的一檢，必須是同一串，不一致就停發。
+
+### 7.3 廢版必須斷鏈，不准留舊連結流傳
+- 一檢作廢後，舊 Gist / 舊 Threads / 舊 Release 一律標註作廢，不再轉發。
+- 新版必須用新版本號（例如 `r1`）、新 Threads、新連結，舊連結不准當新版用。
+
+### 7.4 SOP §6.5 閉合檢查清單
+- 發佈完成前，必須同時具備：`README.txt`、`manifest.txt`、`statement.txt`、正文 `.txt`、`.typ`、`.pdf`。
+- 資料夾 `README.txt` 與根 `README.md` 必須同時補上：Gist、Release、Threads 三個連結。
+- 缺任何一項，不准說「閉合」，必須補齊後再推一次並貼 `git log`。
+
+### 7.5 本條事故對照
+- 第一版 `trump-gop` 用 `sha256`（64 位），一檢 `38455107...` 已作廢；重發 `r1` 改 `sha512`（128 位），一檢 `de262d24...27d`。
+- 舊 Threads 貼的是廢版，已停用；新 Threads `r1`：`https://www.threads.com/share/Gc5eGOiyI`，`ce506af` 已推。
+- `2026-12-22_daily-9x9` Gist 一檢 `b9deca6f...6b6b` 經 `head -n -1 | sha512sum` 重算通過，`lines: 20` 與 `wc -l` 一致。
+
+## 2026-12-22 10:55  small-crypto-20261222 執行錯誤總結 / 優化流程
+
+### 錯 1：PDF 無聲明
+- 現象：PDF 最後無 Statement，txt 有 statement.txt 但 typ 沒拼進去
+- 修正：typ 末尾 `#pagebreak()` + `Statement / 聲明` + statement.txt 全文，再 compile
+- SOP：以後 PDF 必須含聲明頁，`pdftotext | grep Statement` 必驗
+
+### 錯 2：一檢 128 位出邊
+- 現象：聲明頁 128 位 hex 一行出邊
+- 修正：typ 裡 128 位拆 4 行，每行 32 字；typ 長行 >90 字自動斷行；txt 原版不動
+- SOP：`grep -n 930437ec typ` 必須是 4 行，`pdftotext | grep -A4 一檢` 驗 4 行
+
+### 錯 3：Gist 傳 PDF 失敗
+- 現象：`gh gist create ... pdf` 報 `binary file not supported`
+- 修正：Gist 只放 txt：txt + manifest + statement + README.md；PDF 走 Release
+- SOP：Gist 永不放 PDF
+
+### 錯 4：TLS unexpected eof
+- 現象：`git push` 報 TLS connect error
+- 修正：重推一次 `git push || git push`，不改配置
+- SOP：TLS 抖動先重試，不動遠端 / 不動證書
+
+### 錯 5：README 放錯表
+- 現象：小幣種誤入冬月十四表，十四已完稿封表，此件是入十五內容
+- 修正：從十四表刪出，移至十五表 CATFI 行後；留歷史思考註解，不刪原令
+- SOP：表按批次不按日曆日期；十四封表不動；放錯表要留 `<!-- 歷史思考 -->`，不改歷史
+
+### 錯 6：git add 誤傷別件
+- 現象：`git status` 一堆 SOP.bak / release-assets / usdc-china 等未入庫文件
+- 修正：永不 `git add .`，只 `git add README.md <件名>/`
+- SOP：`git add` 必須帶件名，推前 `git diff --stat` 只看本件
+
+### 錯 7：Download 看到舊版
+- 現象：`~/Download` 是新版 290K，`/sdcard/Download` 是舊版 288K，手機檔案 App 看的是後者
+- 修正：兩個位置都 `cp -f` 蓋，`ls -lh` 兩邊都要是新版
+- SOP：PDF 改後，`~/Download` + `/sdcard/Download` 雙蓋，驗 `pdftotext | grep Statement`
+
+### 本件閉合清單
+- txt 12000 漢字，CHECK PASS，一檢 930437ec...11d8
+- Gist：https://gist.github.com/taiiyang/260034bdce6affff02d28e5888cdc9bb
+- Release：https://github.com/taiiyang/taiyi-sheng-shui/releases/tag/small-crypto-20261222
+- README：冬月十五表，小幣種行
+- Threads：https://www.threads.com/share/ITy5kgpa_
+- Download：雙位置 290K 新版
+
+
+## 禁隨便開倉 (2026-12-22 補，Bloomberg 2026 Old Money 教訓)
+- 禁止為單本書 / 單篇文章隨便開新倉 (如 bloomberg-2026-old-money 屬錯倉)。
+- 所有書一律入主倉 taiyi-sheng-shui 當文件夾：taiyi-sheng-shui/<書名>/，內含 txt + typ + pdf + manifest + statement + README。
+- Gist / Release 仍可單本發，但 Git 倉只用主倉。
+- 開新倉須先經主人明確同意，否則一律不開。
+- 錯倉處理：搬回主倉，驗證 sha512 一致後，再刪錯倉。
+
+## 禁隨便開倉 (2026-12-22 補，Bloomberg 2026 Old Money 教訓)
+- 禁止為單本書 / 單篇文章隨便開新倉 (如 bloomberg-2026-old-money 屬錯倉)。
+- 所有書一律入主倉 taiyi-sheng-shui 當文件夾：taiyi-sheng-shui/<書名>/，內含 txt + typ + pdf + manifest + statement + README。
+- Gist / Release 仍可單本發，但 Git 倉只用主倉。
+- 開新倉須先經主人明確同意，否則一律不開。
+- 錯倉處理：搬回主倉，驗證 sha512 一致後，再刪錯倉。
+
+## zcash-pq-20261223
+Gist: https://gist.github.com/taiiyang/9ea2808787c8db892608f350a27533d6
+Release: https://github.com/taiiyang/taiyi-sheng-shui/releases/tag/zcash-pq-20261223
+Threads: https://www.threads.com/share/F_mM_0-NM
+
+## 2026-12-24 實踩：拼版 + README 去重
+
+### 1. A5 逆時針 90° 兩兩拼 A4
+- 不裝 `pymupdf`，`pip` 取消了就不裝
+- 先驗：`pdfinfo xxx.pdf | grep Pages` + `python3 -c "import pypdf; print('pypdf ok')"`
+- `pypdf ok` 就用 `pypdf`，`PyPDF2` 沒有、`pdfjam` 沒有都不用管
+- 做法：`Transformation(ctm=(0, s, -s, 0, e, f))`，`s=min(595/sh, 420/sw)`，上槽 `slot_y=421`，下槽 `slot_y=0`
+- 驗：`src pages: 4` → `dst pages: 2`，兩邊 `sha512sum` 一樣才算成
+- 只放手機 Download，不進 Git、不進 Release
+
+### 2. 文件找不到
+- 錯：`ls: cannot access '/sdcard/Download/xxx.pdf': No such file`
+- 查：拼版輸出在 `~/Downloads/`，不是 `/sdcard/Download/`，要 `cp` 過去才有
+- 驗：`ls -lh ~/Downloads/xxx.pdf /sdcard/Download/xxx.pdf` + `sha512sum` 兩邊對
+
+### 3. README 去重，留正確的
+- 原則：留 `r1 CHECK PASS`，刪舊的 `3180漢字` 那條
+- 先備份：`cp README.md README.md.bak`
+- 刪：`python3 -c` 過濾 `('shelun-20261224：' in l and '3180' in l)`，不要用 `sed` 全刪，會誤傷 `r1`
+- 驗：`grep -n "shelun-20261224" README.md` 只剩 `r1`，`git diff` 只少 1 行
+- 推：`git add README.md` + `commit "README：刪重複舊條，留 shelun-20261224-r1 CHECK PASS"` + `push`
+- 驗：`1 file changed, 1 deletion(-)`，`log` 對上才結案
+
+### 4. 通用排錯口訣
+- 報錯先貼 `Pages + ok + which`，不要先裝包
+- 刪之前先 `grep -n` + `cp .bak` + `git diff`，刪錯還能回
+- 推之前先 `git diff` 只看自己改的那幾行，多一行都不推
+
+- 2026-12-24 04:51 CST 補原則：買下是抵消的過程，不要太用力。用力買，買來的還是損耗。
+Threads: https://www.threads.com/share/QJdzKYKUY
+Threads release v20261224 回覆1: https://www.threads.com/share/BqldGe_4DW
