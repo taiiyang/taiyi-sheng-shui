@@ -1,0 +1,7 @@
+Statement / 聲明
+以原版 txt 為準。
+Body bytes: 41019
+一檢: a6bc32e84982918a35a42712306107b0bf7b652e78e1ba2620492461cbe12fabce63e17c1092a2248ea981bec5b07025aa535ed7dfe0d6a2dcf3dcac43de9563
+僅一檢，二至五檢放棄。
+版式 justify:false
+來源Gist: https://gist.github.com/taiiyang/1952d151647677333f6a1063ad756acd
