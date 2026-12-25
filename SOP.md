@@ -1,3 +1,16 @@
+# SOP 置頂 · 2026-12-25 11:23 CST · memo-20261225 總結執行
+## 本件閉合
+- 一檢 61c6e019...b8b492，3310漢字，18段，body 11772 bytes，CHECK PASS，PDF 4頁217611 bytes，豆腐0，Download雙蓋 sha512 cabb8b7c...03d05 一致
+- 來源根目錄 memo-20261225.txt 提交 ca99a19，正式Gist 437d9c0b（public，四件，DIFF_EMPTY），Release memo-20261225 資產PDF加txt，Threads IEeQWOSZT 全齊
+- 提交：內容 ee12210，閉合 9a779c1，補Threads a9876c1，總結本條。當件status空
+## 執行順序
+- 先讀SOP 1至200行，publish.sh --check門前置。建目錄，封尾行一檢，建manifest加statement加README.txt，make_pdf12.py生成typ，typst帶--font-path編PDF，pdffonts加pdftotext驗豆腐0，CHECK PASS才發。
+- 根表置頂插行，git add只帶當件加根README，提交推送。gh gist create --public四件，curl raw diff驗DIFF_EMPTY。gh release create帶PDF加txt。cp至/sdcard/Download雙蓋sha512一致。回填根表加件內README加SOP置頂，閉合提交。Threads發完立刻回填。
+## 本次正誤
+- 正：echo START護欄，逐條驗回顯，舊件髒檔全程未動，diff --stat先看deletions，push後git log加當件status空雙判準。
+- 誤：WhatsApp複製不完，正文分8段追加，每段wc驗字數才續。終端字體被捏合放大，雙指捏合加clear加reset恢復。
+- 誤：publish.sh有兩個待命風險，set -u下缺第二參數報錯，多PDF時-nt判斷出錯。本件未觸發，未擅改。
+---
 # SOP 置頂 · 2026-12-25 11:15 CST · memo-20261225 執行總結
 ## 本件閉合
 - 一檢 61c6e019...b8b492，3310漢字，18段，body 11772 bytes，CHECK PASS，PDF 4頁217611 bytes，豆腐0，Download雙蓋 sha512 cabb8b7c...03d05 一致
