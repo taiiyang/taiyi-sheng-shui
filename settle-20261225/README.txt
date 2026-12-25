@@ -3,5 +3,5 @@ settle-20261225 必答題 1340字
 來源Gist: https://gist.github.com/taiiyang/ac944753f2b5cfb2ed86fb6d435bad39
 正式Gist: https://gist.github.com/taiiyang/aa47b00ec5afa2b4d686a2c784745d4e
 Release: https://github.com/taiiyang/taiyi-sheng-shui/releases/tag/settle-20261225
-Threads: 待發
+Threads: https://www.threads.com/share/GGrt0ikKn
 狀態: CHECK PASS PDF124503 bytes 豆腐0
