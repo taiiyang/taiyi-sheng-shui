@@ -1,0 +1,5 @@
+settle-20261225 必答題
+正文: 1340字
+全文: 1491字 20行 4177 bytes
+一檢 SHA-512: b65875587904c490b20a9263dbee8ce5549f00e03cf08a393fc1412659eefefc512445b49605a0e292ed44ef04a8aa03c94bd97508cb962200e69ac8cdb8df8a
+來源Gist: https://gist.github.com/taiiyang/ac944753f2b5cfb2ed86fb6d435bad39

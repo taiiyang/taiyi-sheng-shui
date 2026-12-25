@@ -6,6 +6,7 @@ taiiyang archive
 |---|---|---|---|---|---|---|---|---|---|---|
 | rite-reason-20261225 | 儀式理性 獻給塗爾幹 | 32009 | 32 | f3785381 | 丙午冬月十八日 | 2026-12-25 | 廣州海珠三五一室 | [目錄](rite-reason-20261225/) | [Gist](https://gist.github.com/taiiyang/98b492d8db1e94d29fb239194ffbe7eb) | [Release](https://github.com/taiiyang/taiyi-sheng-shui/releases/tag/rite-reason-20261225) |
 | paid-roll-20261225 | 有償滾續 | 12000 | 70 | a6bc32e8 | 丙午冬月十八日 | 2026-12-25 | 廣州海珠三五一室 | [目錄](paid-roll-20261225/) | [Gist](https://gist.github.com/taiiyang/6bb532f9544445ef54b736e11594a0a0) | [Release](https://github.com/taiiyang/taiyi-sheng-shui/releases/tag/paid-roll-20261225) |
+| settle-20261225 | 必答題 | 1340 | 10 | b6587558 | 丙午冬月十八日 | 2026-12-25 | 廣州海珠三五一室 | [目錄](settle-20261225/) | [Gist](https://gist.github.com/taiiyang/aa47b00ec5afa2b4d686a2c784745d4e) | [Release](https://github.com/taiiyang/taiyi-sheng-shui/releases/tag/settle-20261225) |
 
 ## 置頂 · 冬月十七日表格：混淆證明與科學門禁、幣安表格、香港虛擬資產考試、銷債報告、厭勝錢、選題審計、九條矩陣、矩陣收訊結算
 
