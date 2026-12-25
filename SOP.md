@@ -1,3 +1,14 @@
+# SOP 置頂 · 2026-12-26 05:43 CST · bound-20261226 執行總結
+## 本件閉合
+- 一檢 a1c79492...cc4fd，1628漢字，18段，2045字元，5765 bytes，PDF 3頁148250 bytes，豆腐0，Download雙蓋 sha512 007ff2ec...a1280a06 一致
+- 來源Gist e503a516，正式Gist a9e0c007（public，四件，diff=0），Release bound-20261226 資產PDF加txt，根表冬月十八首行加件內README已回填，Threads https://www.threads.com/share/EM4r3Ge8q
+- 提交：內容 3d7da6b，Threads 0d36cd7，移表 9248dad，PDF修復 626de12，總結本條。當件status空
+## 本次正誤
+- 誤：typst編譯未帶--font-path，PDF全豆腐且假2頁。改：先讀SOP 1至200行，typst compile --font-path ~/.local/share/fonts --font-path /system/fonts，pdffonts見NotoSansCJKTC emb yes，pdftotext中文，豆腐grep為0，Release --clobber加Download雙蓋全鏈更新。
+- 誤：publish.sh參數序寫反。改：./publish.sh <目錄名> --check，CHECK PASS。
+- 誤：Threads文案貼入終端。改：文案貼Threads App，終端只跑指令。
+- 正：echo START護欄，逐件diff，git add只帶當件加根README，舊檔未動。
+---
 # SOP 置頂 · 2026-12-26 04:xx CST · info-20261226 執行總結
 ## 本件閉合
 - 一檢 2699204d...ca4d4，923漢字，13段，1336字元，3376 bytes，PDF 2頁169K，豆腐0，Download雙蓋 sha512 457bb51d...b64 三處一致
