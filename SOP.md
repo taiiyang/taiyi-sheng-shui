@@ -1,3 +1,13 @@
+# SOP 置頂 · 2026-12-26 06:05 CST · TTFOR-20261226 執行總結
+## 本件閉合
+- 合集64頁，漢字63473，一檢 f3785381...4370ff，豆腐0，另5頁列印版
+- Release TTFOR-20261226 資產兩件，標題加詞組，說明複製冬月十八表
+- 根表冬月十八首行，Threads https://www.threads.com/share/IF8yRiFsp，提交 5a20e41 加 dbfcdfb
+## 本次正誤
+- 誤：逐頁首行全輸出太長。改：只出短結果。
+- 誤：notes寫/tmp權限拒。改：寫~/ttfor-notes.md。
+- 正：bound拼版第一頁原樣，2至3頁縮A5逆時針拼A4，只存Download。
+---
 # SOP 置頂 · 2026-12-26 05:43 CST · bound-20261226 執行總結
 ## 本件閉合
 - 一檢 a1c79492...cc4fd，1628漢字，18段，2045字元，5765 bytes，PDF 3頁148250 bytes，豆腐0，Download雙蓋 sha512 007ff2ec...a1280a06 一致
