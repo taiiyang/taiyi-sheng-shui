@@ -4,6 +4,7 @@ taiiyang archive
 
 | 代號 | 題名 | 漢字 | 段 | 一檢 | 農曆 | 公曆 | 地點 | 目錄 | Gist | Release |
 |---|---|---|---|---|---|---|---|---|---|---|
+| memo-20261225 | 備忘錄：底線、映射與無待 | 3310 | 18 | 61c6e019 | 丙午冬月十八日 | 2026-12-25 | 廣州海珠三五一室 | [目錄](memo-20261225/) | Gist待建 | Release待建 |
 | rite-reason-20261225 | 儀式理性 獻給塗爾幹 | 32009 | 32 | f3785381 | 丙午冬月十八日 | 2026-12-25 | 廣州海珠三五一室 | [目錄](rite-reason-20261225/) | [Gist](https://gist.github.com/taiiyang/98b492d8db1e94d29fb239194ffbe7eb) | [Release](https://github.com/taiiyang/taiyi-sheng-shui/releases/tag/rite-reason-20261225) |
 | paid-roll-20261225 | 有償滾續 | 12000 | 70 | a6bc32e8 | 丙午冬月十八日 | 2026-12-25 | 廣州海珠三五一室 | [目錄](paid-roll-20261225/) | [Gist](https://gist.github.com/taiiyang/6bb532f9544445ef54b736e11594a0a0) | [Release](https://github.com/taiiyang/taiyi-sheng-shui/releases/tag/paid-roll-20261225) |
 | settle-20261225 | 必答題 | 1340 | 10 | b6587558 | 丙午冬月十八日 | 2026-12-25 | 廣州海珠三五一室 | [目錄](settle-20261225/) | [Gist](https://gist.github.com/taiiyang/aa47b00ec5afa2b4d686a2c784745d4e) | [Release](https://github.com/taiiyang/taiyi-sheng-shui/releases/tag/settle-20261225) |
