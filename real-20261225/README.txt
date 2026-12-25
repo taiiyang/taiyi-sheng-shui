@@ -6,6 +6,6 @@ check1: add70b5ecebb53ad3b3fa8262b760ecdeb04f0de9dbd4ca9f0a7ad9fe516aae2fd066b3b
 source_gist: https://gist.github.com/taiiyang/bf2175dde3d4e8defa6f0be7bcf4821d
 gist: https://gist.github.com/taiiyang/bc0f839b1ceac48567209dcacb647d60
 release: https://github.com/taiiyang/taiyi-sheng-shui/releases/tag/real-20261225
-threads: 待建
+threads: https://www.threads.com/share/Gk9CGHSzo
 verify: head -n -1 real-20261225/real-20261225.txt | sha512sum
-status: CHECK PASS, Gist DIFF_EMPTY, Release PDF+txt, Download sha512 c674e3b3...eccf4, Threads待發
+status: CHECK PASS, Gist DIFF_EMPTY, Release PDF+txt, Download sha512 c674e3b3...eccf4, Threads Gk9CGHSzo 全齊

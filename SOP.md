@@ -1,3 +1,12 @@
+# SOP 置頂 · 2026-12-25 13:40 CST · real-20261225 執行總結
+## 本件閉合
+- 一檢 add70b5e...814e3dd，12007漢字，30段，body 41246 bytes，CHECK PASS，PDF 11頁，豆腐0，Download雙蓋 sha512 c674e3b3...eccf4 三處一致
+- 來源Gist bf2175dd，正式Gist bc0f839b（public，四件，DIFF_EMPTY），Release real-20261225 資產PDF加txt，Threads Gk9CGHSzo 全齊
+- 提交：內容 24247b8，閉合 4dc3e9e，補Threads本條。當件status空
+## 本次正誤
+- 正：echo START護欄，逐條驗回顯，git add只帶當件加根README，Gist回填後PATCH同步README重驗diff_readme=0，push後git log加當件status空雙判準。
+- 誤：件內README回填後Gist舊版未同步，險留DIFF。改：回填件內README必PATCH Gist並重diff。
+---
 # SOP 置頂 · 2026-12-25 11:23 CST · memo-20261225 總結執行
 ## 本件閉合
 - 一檢 61c6e019...b8b492，3310漢字，18段，body 11772 bytes，CHECK PASS，PDF 4頁217611 bytes，豆腐0，Download雙蓋 sha512 cabb8b7c...03d05 一致
