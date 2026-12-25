@@ -1,0 +1,8 @@
+file: info-20261226.txt
+chars: 1336
+bytes: 3376
+body_chars: 1207
+body_bytes: 3247
+sha512: 2699204d8a13478f6bf143ccf721cad045720360414baa47491ae156df7a2704ff8a1ba35215ac732a2c82b0e5da5ac1f8c273be4abea8ca3027037e027ca4d4
+check: only check-1, tail line, head -n -1 recomputed
+source_gist: https://gist.github.com/taiiyang/8c43f96b5a488e7efa4bb9357acd2bb9
