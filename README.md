@@ -3,7 +3,7 @@ taiiyang archive
 ## 置頂·冬月十九日表格
 | 代號 | 題名 | 漢字 | 段 | 一檢 | 農曆 | 公曆 | 地點 | 目錄 | Gist | Release |
 |---|---|---|---|---|---|---|---|---|---|---|
-| bound-20261226 | 有限批判 | 1628 | 18 | a1c79492 | 丙午冬月十九日 | 2026-12-26 | 廣州海珠三五一室 | [目錄](bound-20261226/) | [Gist](https://gist.github.com/taiiyang/a9e0c007554198c762c90de083fe1b12) | [Release](https://github.com/taiiyang/taiyi-sheng-shui/releases/tag/bound-20261226) |
+| bound-20261226 | 有限批判 | 1628 | 18 | a1c79492 | 丙午冬月十九日 | 2026-12-26 | 廣州海珠三五一室 | [目錄](bound-20261226/) | [Gist](https://gist.github.com/taiiyang/a9e0c007554198c762c90de083fe1b12) | [Release](https://github.com/taiiyang/taiyi-sheng-shui/releases/tag/bound-20261226) [Threads](https://www.threads.com/share/EM4r3Ge8q) |
 
 ## 置頂·冬月十八日表格
 
