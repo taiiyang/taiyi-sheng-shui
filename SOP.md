@@ -1,3 +1,12 @@
+# SOP 置頂 · 2026-12-25 22:xx CST · recv4-20261225 執行總結
+## 本件閉合
+- 一檢 d93dd70d...c6b6，306漢字，3段，598字元，1292 bytes，PDF 1頁76K，Download雙蓋 sha512 80dadd8f...b0f3 三處一致
+- Gist d0d38945（public，四件，DIFF_EMPTY），Release recv4-20261225 資產PDF加txt，根表加件內README已回填，Threads pending待發
+## 本次正誤
+- 誤：curl raw 35 TLS unexpected eof，正文首拉失敗，--retry 3補拉成功，diff=2只判未落盤不判內容異。
+- 誤：gh api PATCH Gist連續EOF三次，讀API正常。改：gh gist edit --filename README.txt 本地文件替換，edit=0，diff=0。
+- 正：echo START護欄，逐件diff，舊檔未動，.gist-check不入庫。
+---
 # SOP 置頂 · 2026-12-25 13:40 CST · real-20261225 執行總結
 ## 本件閉合
 - 一檢 add70b5e...814e3dd，12007漢字，30段，body 41246 bytes，CHECK PASS，PDF 11頁，豆腐0，Download雙蓋 sha512 c674e3b3...eccf4 三處一致
