@@ -1,0 +1,5 @@
+statement: 實值 屠呦呦，12007漢字，正文以原版 txt 為準。僅一檢，二至五檢放棄。
+body_bytes: 41246
+check1_sha512: add70b5ecebb53ad3b3fa8262b760ecdeb04f0de9dbd4ca9f0a7ad9fe516aae2fd066b3b8b95afb83f0a865da950d69ba96597f6c293ef151d945b812814e3dd
+source_gist: https://gist.github.com/taiiyang/bf2175dde3d4e8defa6f0be7bcf4821d
+justify:false
