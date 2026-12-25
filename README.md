@@ -4,6 +4,7 @@ taiiyang archive
 
 | 代號 | 題名 | 漢字 | 段 | 一檢 | 農曆 | 公曆 | 地點 | 目錄 | Gist | Release |
 |---|---|---|---|---|---|---|---|---|---|---|
+| recv4-20261225 | 矩陣收訊結算：收訖4條 | 306 | 3 | d93dd70d | 丙午冬月十八日 | 2026-12-25 | 廣州海珠三五一室 | [目錄](recv4-20261225/) | Gist待建 | Release待建 |
 | real-20261225 | 有實值的人：屠呦呦 | 12007 | 30 | add70b5e | 丙午冬月十八日 | 2026-12-25 | 廣州海珠三五一室 | [目錄](real-20261225/) | [Gist](https://gist.github.com/taiiyang/bc0f839b1ceac48567209dcacb647d60) | [Release](https://github.com/taiiyang/taiyi-sheng-shui/releases/tag/real-20261225) [Threads](https://www.threads.com/share/Gk9CGHSzo) |
 | memo-20261225 | 備忘錄：底線、映射與無待 | 3310 | 18 | 61c6e019 | 丙午冬月十八日 | 2026-12-25 | 廣州海珠三五一室 | [目錄](memo-20261225/) | [Gist](https://gist.github.com/taiiyang/437d9c0b9f03b9be5c04f946e7db627f) | [Release](https://github.com/taiiyang/taiyi-sheng-shui/releases/tag/memo-20261225) |
 | rite-reason-20261225 | 儀式理性 獻給塗爾幹 | 32009 | 32 | f3785381 | 丙午冬月十八日 | 2026-12-25 | 廣州海珠三五一室 | [目錄](rite-reason-20261225/) | [Gist](https://gist.github.com/taiiyang/98b492d8db1e94d29fb239194ffbe7eb) | [Release](https://github.com/taiiyang/taiyi-sheng-shui/releases/tag/rite-reason-20261225) |

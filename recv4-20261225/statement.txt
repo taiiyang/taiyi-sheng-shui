@@ -1,0 +1,6 @@
+Statement
+Original txt prevails. Only check-1 is used.
+Body bytes: 1163
+sha512: d93dd70de4b9abe887ca3c0af406cf67f6e67d8a083c093d94af6d129689363e8326178fbfa46030ade7db51d39641a79e482bd8f8df6a211efbb87352f7c6b6
+Source gist: https://gist.github.com/taiiyang/07993c0cab0d7584e02fd2af1a7dc54a
+Release: pending
