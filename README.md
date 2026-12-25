@@ -3,7 +3,7 @@ taiiyang archive
 ## 置頂·冬月十九日表格
 | 代號 | 題名 | 漢字 | 段 | 一檢 | 農曆 | 公曆 | 地點 | 目錄 | Gist | Release |
 |---|---|---|---|---|---|---|---|---|---|---|
-| info-20261226 | 今日資訊九條矩陣 | 923 | 13 | 2699204d | 丙午冬月十九日 | 2026-12-26 | 廣州海珠三五一室 | [目錄](info-20261226/) | [Gist](https://gist.github.com/taiiyang/30f02830f7d5a66e2b0342c729be69c9) | [Release](https://github.com/taiiyang/taiyi-sheng-shui/releases/tag/info-20261226) |
+| info-20261226 | 今日資訊九條矩陣 | 923 | 13 | 2699204d | 丙午冬月十九日 | 2026-12-26 | 廣州海珠三五一室 | [目錄](info-20261226/) | [Gist](https://gist.github.com/taiiyang/30f02830f7d5a66e2b0342c729be69c9) | [Release](https://github.com/taiiyang/taiyi-sheng-shui/releases/tag/info-20261226) [Threads](https://www.threads.com/share/EMI-mEEeT) |
 
 ## 置頂·冬月十八日表格
 

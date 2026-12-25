@@ -1,7 +1,7 @@
 # SOP 置頂 · 2026-12-26 04:xx CST · info-20261226 執行總結
 ## 本件閉合
 - 一檢 2699204d...ca4d4，923漢字，13段，1336字元，3376 bytes，PDF 2頁169K，豆腐0，Download雙蓋 sha512 457bb51d...b64 三處一致
-- 來源Gist 8c43f96b，正式Gist 30f02830（public，四件，DIFF_EMPTY），Release info-20261226 資產PDF加txt，根表冬月十九加件內README已回填，Threads pending待發
+- 來源Gist 8c43f96b，正式Gist 30f02830（public，四件，DIFF_EMPTY），Release info-20261226 資產PDF加txt，根表冬月十九加件內README已回填，Threads https://www.threads.com/share/EMI-mEEeT
 ## 本次正誤
 - 誤：貼上吞gi，commit未成推空。改：true護欄補跑，git log加當件status空雙判準。
 - 正：先讀SOP 1至200行，publish.sh --check門前置，echo START護欄，逐件diff，舊檔未動。
