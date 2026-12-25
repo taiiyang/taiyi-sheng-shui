@@ -1,3 +1,12 @@
+# SOP 置頂 · 2026-12-25 11:15 CST · memo-20261225 執行總結
+## 本件閉合
+- 一檢 61c6e019...b8b492，3310漢字，18段，body 11772 bytes，CHECK PASS，PDF 4頁217611 bytes，豆腐0，Download雙蓋 sha512 cabb8b7c...03d05 一致
+- 來源根目錄 memo-20261225.txt 提交 ca99a19，正式Gist 437d9c0b（public，四件，DIFF_EMPTY），Release memo-20261225 資產PDF加txt，Threads待發
+- 提交：內容 ee12210，閉合本條
+## 本次正誤
+- 正：先讀SOP 1至200行，publish.sh --check門前置，echo START護欄，逐條驗回顯，git add只帶當件加根README，舊件髒檔未動。
+- 誤：WhatsApp複製不完，正文分8段追加才入終端。改：長文分段，每段wc驗字數。
+---
 # SOP 置頂 · 2026-12-25 07:28 CST · paid-roll-20261225 對規格執行總結
 ## 本件閉合
 - 一檢 a6bc32e8...de9563，12000漢字，body 41019 bytes，CHECK PASS，PDF 13頁336861 bytes，豆腐0，Download雙蓋 sha512 2a3a583a...d1852 一致
