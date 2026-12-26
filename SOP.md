@@ -1,3 +1,17 @@
+# SOP 置頂 · 2026-12-27 02:xx CST · daily9-20261227 執行總結
+## 本件閉合
+- 一檢 94b92a6c，787漢字，13段，CHECK PASS，PDF 2頁A4，豆腐0
+- 正式Gist efd46329（public，四件），Release daily9-20261227，Threads https://www.threads.com/share/BsGTkmpOQQ
+- 根表：新建置頂冬月二十空表，本件入冬月十九表首行（人定，不按公曆日期自動歸表）
+- 提交：內容 f83f87c，Gist/Release回填 b8b3d75，Threads回填 3b0c322，PDF模板修正 89e0a4d，Release PDF已--clobber覆蓋
+- 手機Download：~/storage/downloads/daily9-20261227.pdf，已入
+## 本次正誤
+- 誤1：PDF自創格式，margin:2cm、無spacing、標題#text(weight:"bold")加粗。改：直接按模板，margin:2.5cm，par(leading:0.9em,spacing:1.2em,justify:false)，show heading/strong/emph三行，標題與小標題純文字不加粗，#號剝除
+- 誤2：豆腐驗 grep -c '[STRIPPED 3 bytes]' 是字元集誤報（曾報0、曾報34皆不準）。改：grep -cF '[STRIPPED 3 bytes]' 固定字串，0才算過
+- 誤3：歸表先假設入冬月二十。改：建表與入表分開問，人定入十九
+- 誤4：SD卡在~/storage無external掛載，/storage不可列。改：不猜SD路徑，手機Download即~/storage/downloads（/storage/emulated/0/Download）
+- 正：CHECK PASS才發，git add只帶當件加根README，pending回填逐項assert count==1，修正後Git與Release資產同步覆蓋
+---
 # SOP 置頂 · 2026-12-26 14:xx CST · paper-constitution-20261226 執行總結
 ## 本件閉合
 - 一檢 892b784e...30b6bc，24117漢字，234段，28161字元，82919 bytes，CHECK PASS，PDF 26頁481688 bytes，豆腐0，Download雙蓋 sha512 b4eb0049... 一致
