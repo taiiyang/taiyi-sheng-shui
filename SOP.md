@@ -1,3 +1,12 @@
+# SOP 置頂 · 2026-12-26 10:xx CST · bc4-20261226 對規格執行總結
+## 本件閉合
+- 一檢 57816412...ebf6d，12033漢字，60段，13727字元，40517 bytes，CHECK PASS，PDF 12頁，豆腐0，Download雙蓋 sha512 e2810c20...fc9cd 一致
+- 來源Gist 465eabcf（public，兩件），正式Gist 1657682b（public，四件，DIFF_EMPTY），Release bc4-20261226 資產PDF加txt，根表冬月十九Gist改正式，Threads H4J04Ewmi
+## 本次正誤
+- 誤：起草方憑記憶寫錯一檢與source_gist，publish --check攔下。改：真值只認tail加head重算、根表與gh回顯，不認記憶。
+- 誤：.gist-check是目錄非檔，diff假異。改：寫入目錄內同名檔逐件diff。
+- 正：先讀SOP 1至200行，echo START護欄，make_pdf12加雙font-path，git add只帶當件加根README加SOP。
+---
 # SOP 置頂 · 2026-12-26 06:05 CST · TTFOR-20261226 執行總結
 ## 本件閉合
 - 合集64頁，漢字63473，一檢 f3785381...4370ff，豆腐0，另5頁列印版

@@ -1,15 +1,8 @@
 file: bc4-20261226.txt
-title: 北上廣深區塊鏈明確可行許諾級別核查報告
-date: 2026-12-26
-hanzi: 12033
-paragraphs: 60
-body_chars: 13598
-body_bytes: 40388
-body_lines: 132
 chars: 13727
 bytes: 40517
-lines: 133
+body_chars: 13598
+body_bytes: 40388
 sha512: 57816412ed023081d8e8b1d1829c0f1d6ad30c777ee791b8d0c8ab24e4ad7df581bbb84b09f603f4d4342ec953b9c1c64bcd64f20509898248fa3667c2eebf6d
-check: Check-1 only, sha512(body without last line) = last line
-gist: pending
-release: pending
+check: only check-1, tail line, head -n -1 recomputed
+source_gist: https://gist.github.com/taiiyang/465eabcf9ce06afe662114c1c4f354b3
