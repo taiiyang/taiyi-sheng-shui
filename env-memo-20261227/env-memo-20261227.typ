@@ -73,6 +73,6 @@ Body bytes: 2286
 
 來源 Source: https://gist.github.com/ taiiyang/93bb2cd58ee56a11​5386fa7 434c3d7c8
 
-Gist: 待建
+Gist: https://gist.github.com/taiiyang /d05c0db985cd3d84​cf5fc19b5b6dcdf 0
 
-Release: 待建
+Release: https://github.com/taiiyang/taiy i-sheng-shui/releases/tag/env-me mo-20261227
