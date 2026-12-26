@@ -5,6 +5,7 @@
 - 故障：遠端 SOP raw 只回 17 行，與本地 712 行不符。解決：以本地 SOP.md 為準，遠端僅作對照，不據殘本執行。
 - 故障：長輸出複製不齊、貼回截斷。解決：指令加 echo START 與 echo DONE 夾界，輸出壓短，只回關鍵行（stat、log -1、DIFF_EMPTY），長文走檔案不走終端。
 - 故障：git add 易誤帶他件。解決：只 add 當件目錄加 README.md、SOP.md，commit 前必看 git diff --cached --stat。
+- 故障：gh api POST gists/<id>/comments 成功但 -q .html_url 無輸出，易誤判未發而重發。解決：不重發，以 gh api gists/<id>/comments 列表驗 id 與首行；評論連結格式為 https://gist.github.com/<user>/<id>#gistcomment-<comment_id>。
 ---
 # SOP 置頂 · 2026-12-27 03:xx CST · env-memo-20261227 執行總結
 ## 本件閉合
