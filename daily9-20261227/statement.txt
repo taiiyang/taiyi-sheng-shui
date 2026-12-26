@@ -1,0 +1,4 @@
+聲明：以原版txt為準，僅一檢。
+check1: 94b92a6c2b0db72b70b23f6bec6dc2ced06151fc68ded445a77c0c13a9b93213a3c303a1708be0f3bc4925948c43e8912407f3a373bf5956347569a82c6f511c
+Gist: pending
+Release: pending
