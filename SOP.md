@@ -1,3 +1,11 @@
+# SOP 故障與解決 · 2026-12-27 · env-memo-20261227
+- 故障：gh gist edit 進互動編輯器，終端貼上易卡。解決：禁用互動，改 python json.dump 加 gh api -X PATCH gists/<id> --input ~/gist-fix.json，同步後 curl raw diff 驗 DIFF_EMPTY。
+- 故障：Gist raw 快取滯後，PATCH 成功後 diff 仍顯舊版（Threads 待發）。解決：不重 edit，以 gh gist view <id> --raw --filename <檔> 驗真值，真值對即閉合，raw 僅供參考。
+- 故障：回填改了件內 README，Gist 副本即過期。解決：凡回填 statement 或 README，必同步 Gist 對應檔並驗真值，才算閉合；statement 回填另須重編 PDF 並 gh release upload --clobber。
+- 故障：遠端 SOP raw 只回 17 行，與本地 712 行不符。解決：以本地 SOP.md 為準，遠端僅作對照，不據殘本執行。
+- 故障：長輸出複製不齊、貼回截斷。解決：指令加 echo START 與 echo DONE 夾界，輸出壓短，只回關鍵行（stat、log -1、DIFF_EMPTY），長文走檔案不走終端。
+- 故障：git add 易誤帶他件。解決：只 add 當件目錄加 README.md、SOP.md，commit 前必看 git diff --cached --stat。
+---
 # SOP 置頂 · 2026-12-27 03:xx CST · env-memo-20261227 執行總結
 ## 本件閉合
 - 一檢 f13df650...1f284c，253漢字，8段，2286 bytes，CHECK PASS，PDF 2頁A4 64329 bytes，豆腐0
