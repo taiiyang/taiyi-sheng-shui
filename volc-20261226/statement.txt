@@ -1,0 +1,13 @@
+Statement / 聲明
+本件以原版 txt 為準，PDF 只做呈現，不改原文。
+Body chars: 30062
+Body bytes: 84032
+Chars: 30191
+Bytes: 84161
+Lines: 816
+一檢 sha512: a8b17b0a989dddbc999b5ccb2b1d67de3a837bcf948223b314de0e158797110381879c1d1fc8dd8f3e0eaf4a4378449817da1f3981edbcbec8e86695a505f0d6
+僅一檢，二至五檢放棄。
+驗證: head -n -1 volc-20261226.txt | sha512sum 必須等於尾行。
+來源: taiiyang/taiyi-sheng-shui volc-20261226
+Gist: pending
+Release: pending

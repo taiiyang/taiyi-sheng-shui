@@ -1,0 +1,12 @@
+file: volc-20261226.txt
+title: 火山引擎實值核查報告
+date: 2026-12-26
+body_chars: 30062
+body_bytes: 84032
+chars: 30191
+bytes: 84161
+lines: 816
+sha512: a8b17b0a989dddbc999b5ccb2b1d67de3a837bcf948223b314de0e158797110381879c1d1fc8dd8f3e0eaf4a4378449817da1f3981edbcbec8e86695a505f0d6
+check: Check-1 only, sha512(body without last line) = last line
+gist: pending
+release: pending
