@@ -7,7 +7,7 @@ taiiyang archive
 ## 冬月十九日表格
 | 代號 | 題名 | 漢字 | 段 | 一檢 | 農曆 | 公曆 | 地點 | 目錄 | Gist | Release |
 |---|---|---|---|---|---|---|---|---|---|---|
-| daily9-20261227 | 今日九條制 | 787 | 13 | 94b92a6c | 丙午冬月二十日 | 2026-12-27 | — | [目錄](daily9-20261227/) | pending | pending |
+| daily9-20261227 | 今日九條制 | 787 | 13 | 94b92a6c | 丙午冬月二十日 | 2026-12-27 | — | [目錄](daily9-20261227/) | [Gist](https://gist.github.com/taiiyang/efd46329fff8516c7f66cd89b81621b0) | [Release](https://github.com/taiiyang/taiyi-sheng-shui/releases/tag/daily9-20261227) |
 | signal-20261227 | 只收4條真信號 | 311 | 4 | 1320f4d3 | 丙午冬月十九日 | 2026-12-26 | — | [目錄](signal-20261227/) | [Gist](https://gist.github.com/taiiyang/5260a68536d282cfcc6cddc064d655e6) | [Release](https://github.com/taiiyang/taiyi-sheng-shui/releases/tag/signal-20261227) [Threads](https://www.threads.com/share/Npc9WivsZ) |
 | paper-constitution-20261226 | Anthropic的無從執行的違憲的紙面憲法 | 24117 | 234 | 892b784e | 丙午冬月十九日 | 2026-12-26 | 廣州海珠三五一室 | [目錄](paper-constitution-20261226/) | [Gist](https://gist.github.com/taiiyang/1552509ee0b0de088d0638857c0f5903) | [Release](https://github.com/taiiyang/taiyi-sheng-shui/releases/tag/paper-constitution-20261226) [Threads](https://www.threads.com/share/ETLfOwXk-) |
 | volc-20261226 | 火山引擎實值核查報告 | 30062 | 199 | a8b17b0a | 丙午冬月十九日 | 2026-12-26 | 廣州海珠三五一室 | [目錄](volc-20261226/) | [Gist](https://gist.github.com/taiiyang/ce3d7ac660dec8872f90cf6028bd2348) | [Release](https://github.com/taiiyang/taiyi-sheng-shui/releases/tag/volc-20261226) [Threads](https://www.threads.com/share/IAcXNiNHL) |
