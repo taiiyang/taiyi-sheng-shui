@@ -1,3 +1,13 @@
+# SOP 置頂 · 2026-12-26 11:xx CST · bc4一套可沿續經驗
+## 沿續
+- 讀序：SOP本地檔分段讀1至200行，每段50行貼回確認再續；Termux無/tmp，臨時檔一律本地或~/，不寫/tmp。
+- 真值：起草方記憶不可作準。一檢認tail加head -n -1重算，連結認根表加gh回顯，字數認wc現場算；寫入三件套後必跑publish.sh <目錄> --check，FAIL即停改正，不編PDF不發。
+- 對規格：已發件缺件不重建。來源Gist與正式Gist分記，正式四件public加逐件raw diff DIFF_EMPTY；Release資產只PDF加txt，多餘資產delete-asset，缺PDF用upload --clobber補；根表Gist改正式，Threads已發只回填不重發。
+- PDF：先建statement加manifest加README.txt，再make_pdf12.py生typ，typst雙--font-path編，pdffonts加pdftotext加豆腐0三驗，CHECK PASS才發；statement內容改動必重編PDF。
+- 貼上：多行塊易吞首字吞整段。護欄首行true;或echo START;，見回顯才算入；關鍵步改單行分號鏈，一步一貼回，No command即補跑不假設已成。
+- diff：.gist-check是目錄非檔，寫.gist-check/<檔名>逐件diff，不rm目錄。
+- 收官：git add只帶當件加根README加SOP，推前diff --cached --stat看deletions，git log見新commit加當件status空雙判準；Download雙蓋sha512一致才閉合。
+---
 # SOP 置頂 · 2026-12-26 10:xx CST · bc4-20261226 對規格執行總結
 ## 本件閉合
 - 一檢 57816412...ebf6d，12033漢字，60段，13727字元，40517 bytes，CHECK PASS，PDF 12頁，豆腐0，Download雙蓋 sha512 e2810c20...fc9cd 一致
