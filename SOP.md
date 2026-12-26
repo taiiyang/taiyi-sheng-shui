@@ -1,7 +1,7 @@
 # SOP 置頂 · 2026-12-26 14:xx CST · paper-constitution-20261226 執行總結
 ## 本件閉合
 - 一檢 892b784e...30b6bc，24117漢字，234段，28161字元，82919 bytes，CHECK PASS，PDF 26頁481688 bytes，豆腐0，Download雙蓋 sha512 b4eb0049... 一致
-- 來源根目錄 paper-constitution.txt，正式Gist 1552509e（public，四件，DIFF_EMPTY，README回填後raw快取滯後，gh gist view驗新版），Release paper-constitution-20261226 資產PDF加txt，根表冬月十九首行，Threads pending
+- 來源根目錄 paper-constitution.txt，正式Gist 1552509e（public，四件，DIFF_EMPTY，README回填後raw快取滯後，gh gist view驗新版），Release paper-constitution-20261226 資產PDF加txt，根表冬月十九首行，Threads https://www.threads.com/share/ETLfOwXk-
 - 提交：內容 448e2a1，閉合本條
 ## 本次正誤
 - 正：先讀SOP 1至200行，echo START護欄，封尾行一檢重算一致，make_pdf12加雙font-path，publish CHECK PASS才發，git add只帶當件加根README
