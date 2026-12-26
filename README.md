@@ -4,6 +4,7 @@ taiiyang archive
 | 代號 | 題名 | 漢字 | 段 | 一檢 | 農曆 | 公曆 | 地點 | 目錄 | Gist | Release |
 |---|---|---|---|---|---|---|---|---|---|---|
 | volc-20261226 | 火山引擎實值核查報告 | 30062 | 199 | a8b17b0a | 丙午冬月十九日 | 2026-12-26 | 廣州海珠三五一室 | [目錄](volc-20261226/) | [Gist](https://gist.github.com/taiiyang/ce3d7ac660dec8872f90cf6028bd2348) | [Release](https://github.com/taiiyang/taiyi-sheng-shui/releases/tag/volc-20261226) [Threads](https://www.threads.com/share/IAcXNiNHL) |
+| bc4-20261226 | 北上廣深區塊鏈明確可行許諾級別核查報告 | 12033 | 60 | 57816412 | 丙午冬月十九日 | 2026-12-26 | 廣州海珠三五一室 | [目錄](bc4-20261226/) | [Gist](https://gist.github.com/taiiyang/465eabcf9ce06afe662114c1c4f354b3) | [Release](https://github.com/taiiyang/taiyi-sheng-shui/releases/tag/bc4-20261226) |
 
 ## 置頂·冬月十八日表格
 
