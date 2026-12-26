@@ -1,3 +1,13 @@
+# SOP 置頂 · 2026-12-27 03:xx CST · env-memo-20261227 執行總結
+## 本件閉合
+- 一檢 f13df650...1f284c，253漢字，8段，2286 bytes，CHECK PASS，PDF 2頁A4 64329 bytes，豆腐0
+- 來源Gist 93bb2cd58ee56a115386fa7434c3d7c8（public，單件公示），正式Gist d05c0db985cd3d84cf5fc19b5b6dcdf0（public，四件，DIFF_EMPTY），Release env-memo-20261227 資產PDF加txt，根表冬月二十首行（人定），Threads https://www.threads.com/share/E3lHmvwnR
+- 提交：內容 416e60e，回填 7624d34，Threads回填本條
+- 手機Download：~/storage/downloads/env-memo-20261227.pdf 加 txt，已入
+## 本次正誤
+- 正：先讀SOP分段，publish CHECK PASS才發，git add只帶當件加根README，歸表人定冬月二十，statement回填後重編PDF並Release --clobber，Gist API PATCH同步DIFF_EMPTY
+- 誤：遠端SOP raw只回17行，本地712行為準；複製不齊改短輸出
+---
 # SOP 置頂 · 2026-12-27 02:xx CST · daily9-20261227 執行總結
 ## 本件閉合
 - 一檢 94b92a6c，787漢字，13段，CHECK PASS，PDF 2頁A4，豆腐0
