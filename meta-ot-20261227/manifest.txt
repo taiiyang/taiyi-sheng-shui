@@ -1,0 +1,9 @@
+file: meta-ot-20261227.txt
+title: Meta Project OT 公開證據整理
+date: 2026-12-27
+body_chars: 9049
+chars: 9178
+body_bytes: 25019
+bytes: 25148
+sha512: 642b9d81486c7a2e507e7789b13ee5ad1e386beca7e0dde902fa14936689f1f6053f6226cc96f81600df8c960b0ff8a9bdda125f84746cdeab17521d3b45cade
+check: tail line only, sha512 of body without tail line
