@@ -1,3 +1,12 @@
+# SOP 置頂 · 2026-12-28 · intake-20261228-n9 執行總結
+## 本件閉合
+- 一檢 a5ac26cb...193354，775漢字，12段，3121 bytes，CHECK PASS，Download雙蓋 sha512 b0ccd3bd... 一致
+- 來源Gist 831b5a1d，正式Gist f41d7977（四件DIFF_EMPTY），Release intake-20261228-n9，TXT_DIFF_EMPTY加PDF_CMP_EMPTY，根表冬月二十首行，Threads https://www.threads.com/share/GZNwNEk4H
+- 提交：內容 1921218，回填 1cad317，Threads回填本條
+## 本次正誤
+- 正：flow.py狀態機逐步推進，status認NEXT，verify只取DIFF行，歸表首行插入
+- 誤：多行回顯擠壓、log行被吞。改：尾段截取加grep關鍵行，未見即補查
+---
 # SOP 置頂 · 2026-12-28 01:32 CST · intake-20261228 執行總結
 ## 本件閉合
 - 一檢 319221bd...324c16f，275漢字，3段，529字元，1155 bytes，CHECK PASS，PDF 1頁A4 69223 bytes，豆腐0，Download雙蓋 sha512 5251705e... 三處一致
