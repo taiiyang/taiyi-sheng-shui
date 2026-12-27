@@ -1,3 +1,9 @@
+# SOP 更正 · 2026-12-28 · seal-page 主檔換 verify.py
+- 主檔: verify.py，649 字節，三方檢工具本身為主檔
+- SHA-512: 31c70363231fe5f5badd240aad4409465a03483156b1ba4607e8ea48f665d0b101b57be6a2bb466b445db84c1aa567e4378020eb18aaa7a6791f190a285a2250
+- manifest.txt 全文替換，Gist 提交 3734377
+- seal-page.md 留頁上，不再是主檔，舊置頂條哈希作廢以本條為準
+- Gist: https://gist.github.com/taiiyang/b216b1ff3d3d65b1ac8f092e1c5e7160
 # SOP 置頂 · 2026-12-28 · seal-page 門禁驗收與公開公示執行總結
 ## 本件閉合
 - 主檔: seal-page.md，798 字節，定稿後不動
