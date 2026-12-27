@@ -18,5 +18,5 @@ Meta Project OT 公開證據整理 · statement
 bdda125f84746cdeab17521d3b45cade
 
 來源：路透社二零二六年八月二十六日Project OT調查及後續問答；路透社三月、四月、五月裁員報道；Meta聲明、員工備忘錄和內部會議公開轉述；二零二六年第一季和第三季財務及員工人數公開整理；七月訴訟報道及Meta回應。
-Gist: 待建
-Release: 待建
+Gist: https://gist.github.com/taiiyang/53e33fab2606ff3d47a92612b7feb694
+Release: https://github.com/taiiyang/taiyi-sheng-shui/releases/tag/meta-ot-20261227
