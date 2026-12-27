@@ -1,0 +1,7 @@
+file: tieban-49000-20261227.txt
+chars: 60276
+bytes: 178568
+lines: 901
+hanzi: 49000
+sha512: 02bb952b72c63cb517cc8d1bfa820871bb460780389bbc587b271bd6fdb38a01476584913a24165d7229331158af5d38bc6b13975aaabe9d14c7ed96497aeb95
+source_gist: https://gist.github.com/taiiyang/3d5cb7c69b753d8ff162b9900c9b6f0e

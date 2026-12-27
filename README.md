@@ -4,6 +4,7 @@ taiiyang archive
 | 代號 | 題名 | 漢字 | 段 | 一檢 | 農曆 | 公曆 | 地點 | 目錄 | Gist | Release |
 |---|---|---|---|---|---|---|---|---|---|---|
 | env-memo-20261227 | 環境工作記錄備忘錄 | 253 | 8 | f13df650 | 丙午冬月二十日 | 2026-12-27 | — | [目錄](env-memo-20261227/) | [Gist](https://gist.github.com/taiiyang/d05c0db985cd3d84cf5fc19b5b6dcdf0) | [Release](https://github.com/taiiyang/taiyi-sheng-shui/releases/tag/env-memo-20261227) [Threads](https://www.threads.com/share/E3lHmvwnR) |
+| tieban-49000-20261227 | 太乙生水鐵版49000漢字 | 49000 | 392 | 02bb952b | 丙午冬月二十日 | 2026-12-27 | — | [目錄](tieban-49000-20261227/) | [Gist](https://gist.github.com/taiiyang/c7463d48d23491ae2bd81711e6c08544) | [Release](https://github.com/taiiyang/taiyi-sheng-shui/releases/tag/tieban-49000-20261227) |
 
 ## 冬月十九日表格
 | 代號 | 題名 | 漢字 | 段 | 一檢 | 農曆 | 公曆 | 地點 | 目錄 | Gist | Release |

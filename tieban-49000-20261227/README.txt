@@ -1,0 +1,9 @@
+file: tieban-49000-20261227.txt
+lines: 901
+bytes: 178568
+hanzi: 49000
+sha512: 02bb952b72c63cb517cc8d1bfa820871bb460780389bbc587b271bd6fdb38a01476584913a24165d7229331158af5d38bc6b13975aaabe9d14c7ed96497aeb95
+Gist: https://gist.github.com/taiiyang/c7463d48d23491ae2bd81711e6c08544
+Release: https://github.com/taiiyang/taiyi-sheng-shui/releases/tag/tieban-49000-20261227
+Threads: 待發
+status: pending
