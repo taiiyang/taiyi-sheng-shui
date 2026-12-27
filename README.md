@@ -1,8 +1,13 @@
 taiiyang archive
 
-## 置頂·冬月二十日表格
+## 置頂·冬月廿一日表格
 | 代號 | 題名 | 漢字 | 段 | 一檢 | 農曆 | 公曆 | 地點 | 目錄 | Gist | Release |
 |---|---|---|---|---|---|---|---|---|---|---|
+
+## 冬月二十日表格
+| 代號 | 題名 | 漢字 | 段 | 一檢 | 農曆 | 公曆 | 地點 | 目錄 | Gist | Release |
+|---|---|---|---|---|---|---|---|---|---|---|
+| TTFOR-20261228 | TTFOR合集64頁 | — | — | 13bdb112 | 丙午冬月二十日 | 2026-12-28 | 廣州海珠三五一室 | — | [Gist](https://gist.github.com/taiiyang) | [Release](https://github.com/taiiyang/taiyi-sheng-shui/releases/tag/TTFOR-20261228) [Threads](https://www.threads.com/@taiiyanghere) |
 | seal-20261228 | 穿透結界的可驗收輸出動作 | 4079 | 45 | fed7e879 | 丙午冬月二十日 | 2026-12-28 | — | [目錄](seal-20261228/) | [Gist](https://gist.github.com/taiiyang/940bca4e0128475544b99108c86ed384) | [Release](https://github.com/taiiyang/taiyi-sheng-shui/releases/tag/seal-20261228) [Threads](https://www.threads.com/share/EOObe5_2d) |
 | intake-20261228-n9 | 20261228九線收訊 | 775 | 12 | a5ac26cb | 丙午冬月二十日 | 2026-12-28 | — | [目錄](intake-20261228-n9/) | [Gist](https://gist.github.com/taiiyang/f41d7977b68574ba8395a3d4071f610f) | [Release](https://github.com/taiiyang/taiyi-sheng-shui/releases/tag/intake-20261228-n9)  [Threads](https://www.threads.com/share/GZNwNEk4H) |
 | intake-20261228 | 收訊結算：只收4條 | 275 | 3 | 319221bd | 丙午冬月二十日 | 2026-12-28 | — | [目錄](intake-20261228/) | [Gist](https://gist.github.com/taiiyang/28250ad92246e27dfb60f459f592dbf1) | [Release](https://github.com/taiiyang/taiyi-sheng-shui/releases/tag/intake-20261228) [Threads](https://www.threads.com/share/GJi02BByl) |
