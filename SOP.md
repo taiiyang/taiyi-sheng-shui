@@ -1,3 +1,11 @@
+# SOP 故障與解決 · 2026-12-27 · meta-ot-20261227
+- 故障：多行貼上時 git 開頭 gi 被吃成 t，三次 commit 未成，隨後 push 顯 Everything up-to-date，易誤判已推。解決：commit 加 push 加 log 加 status 單行 && 串連一次貼上；認 log 首行新 commit 才算推成，不認 push 回顯單獨作準。
+- 故障：git diff 進 pager，輸出重複、貼回截斷。解決：一律 git --no-pager diff，長輸出加 echo START 與 echo DONE 夾界。
+- 故障：漢字7378、總字9178、段108 三口徑易混，commit 題只寫9178字。解決：漢字正則 [\u3400-\u4dbf\u4e00-\u9fff\uf900-\ufaff] 實測並以舊件校準（env-memo 253 吻合才用），段等於空行加一，manifest 分列 hanzi 與 chars。
+- 故障：statement.txt 仍寫 Gist 待建、Release 待建即發 Gist 與 Release，副本過期未回填。解決：Gist、Release 建後必回填 statement 真連結，同步 Gist 對應檔驗 DIFF_EMPTY，重編 PDF，gh release upload --clobber，才進 Threads 回填。
+- 故障：舊件多檔 M 與雜檔 ?? 混在 status，易誤帶。解決：只 add 當件目錄或 README.md 單檔，commit 前看 git diff --cached --stat，收尾 git status --short -- 當件 README.md publish.sh 須空。
+- 正：新 Gist 四件不復用舊單件 Gist，curl raw 逐件 diff 全 DIFF_EMPTY；Release 下載 TXT_DIFF_EMPTY 加 PDF_CMP_EMPTY；根表入置頂冬月二十日首行，Threads 連結回填單獨 commit 2726ef4。
+
 # SOP 故障與解決 · 2026-12-27 · env-memo-20261227
 - 故障：gh gist edit 進互動編輯器，終端貼上易卡。解決：禁用互動，改 python json.dump 加 gh api -X PATCH gists/<id> --input ~/gist-fix.json，同步後 curl raw diff 驗 DIFF_EMPTY。
 - 故障：Gist raw 快取滯後，PATCH 成功後 diff 仍顯舊版（Threads 待發）。解決：不重 edit，以 gh gist view <id> --raw --filename <檔> 驗真值，真值對即閉合，raw 僅供參考。
