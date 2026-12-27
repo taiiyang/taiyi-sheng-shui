@@ -31,6 +31,6 @@ Body bytes: 1026
 
 來源 Source: https://gist.github.com/ taiiyang/5bf416e2b7caa422​40bda04 64fc8f423
 
-Gist: 待建
+Gist: https://gist.github.com/taiiyang /28250ad92246e27d​fb60f459f592dbf 1
 
-Release: 待建
+Release: https://github.com/taiiyang/taiy i-sheng-shui/releases/tag/intake -20261228
