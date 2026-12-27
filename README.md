@@ -3,6 +3,7 @@ taiiyang archive
 ## 置頂·冬月二十日表格
 | 代號 | 題名 | 漢字 | 段 | 一檢 | 農曆 | 公曆 | 地點 | 目錄 | Gist | Release |
 |---|---|---|---|---|---|---|---|---|---|---|
+| intake-20261228-n9 | 20261228九線收訊 | 775 | 12 | a5ac26cb | 丙午冬月二十日 | 2026-12-28 | — | [目錄](intake-20261228-n9/) | [Gist](https://gist.github.com/taiiyang/f41d7977b68574ba8395a3d4071f610f) | [Release](https://github.com/taiiyang/taiyi-sheng-shui/releases/tag/intake-20261228-n9) |
 | intake-20261228 | 收訊結算：只收4條 | 275 | 3 | 319221bd | 丙午冬月二十日 | 2026-12-28 | — | [目錄](intake-20261228/) | [Gist](https://gist.github.com/taiiyang/28250ad92246e27dfb60f459f592dbf1) | [Release](https://github.com/taiiyang/taiyi-sheng-shui/releases/tag/intake-20261228) [Threads](https://www.threads.com/share/GJi02BByl) |
 | meta-ot-20261227 | Meta Project OT 公開證據整理 | 7378 | 108 | 642b9d81 | 丙午冬月二十日 | 2026-12-27 | — | [目錄](meta-ot-20261227/) | [Gist](https://gist.github.com/taiiyang/53e33fab2606ff3d47a92612b7feb694) | [Release](https://github.com/taiiyang/taiyi-sheng-shui/releases/tag/meta-ot-20261227) [Threads](https://www.threads.com/share/FVcZbL2SF) |
 | env-memo-20261227 | 環境工作記錄備忘錄 | 253 | 8 | f13df650 | 丙午冬月二十日 | 2026-12-27 | — | [目錄](env-memo-20261227/) | [Gist](https://gist.github.com/taiiyang/d05c0db985cd3d84cf5fc19b5b6dcdf0) | [Release](https://github.com/taiiyang/taiyi-sheng-shui/releases/tag/env-memo-20261227) [Threads](https://www.threads.com/share/E3lHmvwnR) |

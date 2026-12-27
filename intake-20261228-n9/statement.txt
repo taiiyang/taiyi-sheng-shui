@@ -1,0 +1,8 @@
+Statement / 聲明
+以原版 txt 為準。The original txt prevails.
+Body bytes: 3121
+一檢 Check-1 sha512: a5ac26cbce98c740e4e9261fae3b9ba0b110cc6405221d7e3b9daf4f25b28d4d9e629aaf3f040bf47c56be3df00e5ddd6a83f41f470d1a6af5b66f3bdf193354
+僅一檢。Check-1 only.
+來源 Source: https://gist.github.com/taiiyang/831b5a1d723d169e4f2575a95e290d4e
+Gist: 待發
+Release: 待發
