@@ -1,3 +1,12 @@
+# SOP 置頂 · 2026-12-28 01:32 CST · intake-20261228 執行總結
+## 本件閉合
+- 一檢 319221bd...324c16f，275漢字，3段，529字元，1155 bytes，CHECK PASS，PDF 1頁A4 69223 bytes，豆腐0，Download雙蓋 sha512 5251705e... 三處一致
+- 來源Gist 5bf416e2（public，單件），正式Gist 28250ad9（public，四件，DIFF_EMPTY），Release intake-20261228 資產PDF加txt，TXT_DIFF_EMPTY加PDF_CMP_EMPTY，根表冬月二十首行（人定1），Threads https://www.threads.com/share/GJi02BByl
+- 提交：內容 28b5a92，回填 70e9718，Threads回填本條
+## 本次正誤
+- 正：先讀SOP 1至200行分段貼回，publish CHECK PASS才發，git add只帶當件加根README，歸表人定，statement回填後重編PDF並Release --clobber，Gist API PATCH同步DIFF_EMPTY
+- 誤：多行貼上回顯錯序，echo DONE被擠到後行。改：認START與關鍵回顯，不認回顯順序，未見關鍵行即補跑
+---
 # SOP 故障與解決 · 2026-12-27 · meta-ot-20261227
 - 故障：多行貼上時 git 開頭 gi 被吃成 t，三次 commit 未成，隨後 push 顯 Everything up-to-date，易誤判已推。解決：commit 加 push 加 log 加 status 單行 && 串連一次貼上；認 log 首行新 commit 才算推成，不認 push 回顯單獨作準。
 - 故障：git diff 進 pager，輸出重複、貼回截斷。解決：一律 git --no-pager diff，長輸出加 echo START 與 echo DONE 夾界。
