@@ -1,3 +1,22 @@
+# SOP 置頂 · 2026-12-28 · seal-page 門禁驗收與公開公示執行總結
+## 本件閉合
+- 主檔: seal-page.md，798 字節，定稿後不動
+- 三方校驗: sha512sum / openssl / hashlib，三值逐字一致
+- SHA-512: 7716b0b866406e39051f6b3d8540c608f1fa2912d77b9d8e6a3a31689b745ffc074d66d11430ad954db3262202c8c03eac04afb639edc0186fdb4587c6992538
+- manifest.txt: 主檔名、字節、三方哈希、校驗結論、Gist 連結；不含自身哈希
+- 公開 Gist: https://gist.github.com/taiiyang/b216b1ff3d3d65b1ac8f092e1c5e7160 ，主檔、manifest、SOP 三件同頁
+- Threads: https://www.threads.com/share/EJ1omEOEZ ，全串哈希無截斷，預覽卡正常
+- 仍是三件: git 管過程，gist 管正本，threads 管公示
+## 流程
+- 封主檔，wc -c 記字節
+- 三方重算，一致才寫 manifest
+- gh gist create <主檔> manifest.txt --public
+- 新頁網址回填 manifest 的 Gist 行，clone 後 cp、commit、push
+- Threads 發全串哈希加 Gist 連結，發後回傳核對
+- 接手: 開 Gist 下載主檔重算，與 manifest 對照
+## 本次正誤
+- 錯: 先建成 secret，想改 open
+- 正: secret 建成後不能改公開，只能新建 public，回填 manifest 指向，舊 secret 頁刪除
 - Threads更正公示: https://www.threads.com/share/IpVW7VhJm （n9 PDF模板更正2026-12-28）
 # SOP 更正 · 2026-12-28 · n9 PDF模板
 - intake-20261228-n9 typ原為2cm/10pt/0.8/1.0且直讀txt長串出邊，不合make_pdf12模板。已重生typ（A4/2.5cm/Noto Sans CJK TC 12pt/0.9/1.2，長串32斷/16零寬），PDF 159384 bytes 2頁，Release已--clobber換版，PDF_CMP_EMPTY。正文哈希不變，Gist無typ/pdf不受影響。
