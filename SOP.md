@@ -1,3 +1,6 @@
+# SOP 修復 · 2026-12-28 · flow.py 豆腐門禁
+- flow.py加compile_pdf：release與backfill兩處自動typst雙--font-path編譯，pdffonts無NotoSansCJK即REFUSE停。flow Gist 6948d4ee已PATCH同步，FLOW_GIST_DIFF_EMPTY。flow.py未入庫，Gist為家。
+---
 # SOP 修復 · 2026-12-28 · intake-20261228-n9 豆腐
 - 誤：flow backfill後typst compile未帶雙--font-path，PDF只有LibertinusSerif，全豆腐，豆腐grep固定字串仍0假過。改：typst compile --font-path ~/.local/share/fonts --font-path /system/fonts，pdffonts見NotoSansCJKTC emb yes為準，pdftotext中文，Release --clobber，Download雙蓋 sha512 2af798eb... 一致。flow.py待修：compile步內建雙font-path加pdffonts驗Noto。
 ---
