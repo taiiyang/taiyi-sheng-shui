@@ -1,3 +1,4 @@
+- Threads公示: https://www.threads.com/share/JjVzCZFGu （@taiiyanghere，修改留痕公示2026-12-28）
 # SOP 修復 · 2026-12-28 · flow.py 豆腐門禁
 - flow.py加compile_pdf：release與backfill兩處自動typst雙--font-path編譯，pdffonts無NotoSansCJK即REFUSE停。flow Gist 6948d4ee已PATCH同步，FLOW_GIST_DIFF_EMPTY。flow.py未入庫，Gist為家。
 ---
