@@ -1,0 +1,82 @@
+遠程外部合作說明
+
+一、性質
+本人不尋求受僱於Meta，亦不經複雜程序申請資格。
+本說明僅記錄：若Meta或其合作機構有需要，可就公開證據整理
+與查核工作，進行遠程、外部、項目制的合作。
+
+二、現有工作
+就重大公開事件，整理公開證據並分級：
+已確認事實、媒體查閱文件後之報道、知情人士說法、轉述整理，
+四類分欄，不混寫。
+對照公司聲明與媒體報道，列明重疊與差異，不替任何一方定性。
+取消原因、動機等證據不足之處，明寫證據不足，不補猜測。
+
+三、驗真方法
+正文以txt為準，PDF僅作呈現。
+封尾行記錄字數、字節數與SHA-512一檢，任何人可重算。
+Git、Gist、Release三處發布，連結回填至聲明與說明檔，
+下載後逐檔diff或cmp驗證一致，不認快取。
+
+四、可交付
+公開證據整理報告、聲明對照表、時間線、
+來源清單與證據強度標註、雜湊封存與發布驗真記錄。
+中文寫作，繁體；英文摘要可另附。
+
+五、邊界
+只用公開來源，不索取、不接收內部文件。
+保持獨立判斷，結論不預設，報酬不換結論。
+合作與否、形式與報酬，屆時另議；本說明不構成要約。
+
+六、樣本
+Meta Project OT公開證據整理（2026-12-27）
+Gist: https://gist.github.com/taiiyang/53e33fab2606ff3d47a92612b7feb694
+Release: https://github.com/taiiyang/taiyi-sheng-shui/releases/tag/meta-ot-20261227
+
+---
+
+Statement on Remote External Collaboration
+
+1. Nature
+I am not seeking employment at Meta, nor applying through
+lengthy qualification procedures. This statement records only
+that, if Meta or a partner institution has a need, I am open
+to remote, external, project-based collaboration on public
+evidence compilation and verification.
+
+2. Current work
+For major public events, I compile public evidence in tiers:
+confirmed facts; reporting based on documents reviewed by
+journalists; accounts from people familiar with the matter;
+and secondary summaries. The tiers are kept separate.
+Company statements are set against press reporting, with
+overlaps and differences listed, without adopting either
+side's characterization. Where evidence is insufficient,
+for example on motives or reasons for a reversal, that is
+stated plainly rather than filled with speculation.
+
+3. Verification method
+The plain-text file is authoritative; the PDF is presentation
+only. A closing line records character count, byte count,
+and a SHA-512 check that anyone can recompute. Publication
+runs across Git, Gist, and Release, with links backfilled
+into the statement files, and downloads verified by diff
+or cmp rather than trusting caches.
+
+4. Deliverables
+Public evidence reports, statement-versus-reporting
+comparisons, timelines, source lists with evidence-strength
+labels, and hash-sealed publication records.
+Written in Traditional Chinese; English summaries on request.
+
+5. Boundaries
+Public sources only. I do not solicit or accept internal
+documents. Judgments remain independent; conclusions are
+not predetermined and are not exchanged for payment.
+Any collaboration, its form and terms, would be agreed
+separately. This statement is not an offer.
+
+6. Sample
+Meta Project OT: A Compilation of Public Evidence (2026-12-27)
+Gist: https://gist.github.com/taiiyang/53e33fab2606ff3d47a92612b7feb694
+Release: https://github.com/taiiyang/taiyi-sheng-shui/releases/tag/meta-ot-20261227
