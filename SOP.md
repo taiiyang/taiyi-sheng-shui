@@ -1,3 +1,6 @@
+# SOP 更正 · 2026-12-28 · n9 PDF模板
+- intake-20261228-n9 typ原為2cm/10pt/0.8/1.0且直讀txt長串出邊，不合make_pdf12模板。已重生typ（A4/2.5cm/Noto Sans CJK TC 12pt/0.9/1.2，長串32斷/16零寬），PDF 159384 bytes 2頁，Release已--clobber換版，PDF_CMP_EMPTY。正文哈希不變，Gist無typ/pdf不受影響。
+---
 - Threads公示: https://www.threads.com/share/JjVzCZFGu （@taiiyanghere，修改留痕公示2026-12-28）
 # SOP 修復 · 2026-12-28 · flow.py 豆腐門禁
 - flow.py加compile_pdf：release與backfill兩處自動typst雙--font-path編譯，pdffonts無NotoSansCJK即REFUSE停。flow Gist 6948d4ee已PATCH同步，FLOW_GIST_DIFF_EMPTY。flow.py未入庫，Gist為家。

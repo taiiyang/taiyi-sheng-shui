@@ -1,6 +1,62 @@
-#set page(paper:"a4",margin:2cm)
-#set text(font:"Noto Sans CJK TC",size:10pt)
-#set par(leading:0.8em,spacing:1em,justify:false)
-#for line in read("intake-20261228-n9.txt").split("\n") [#line #linebreak()]
-#pagebreak()
-#for line in read("statement.txt").split("\n") [#line #linebreak()]
+#set page(paper:"a4",margin:2.5cm)
+#set text(font:"Noto Sans CJK TC",size:12pt)
+#set par(leading:0.9em,spacing:1.2em,justify:false)
+#show heading: set text(size:12pt,weight:"bold")
+#show strong: set text(size:12pt)
+#show emph: set text(size:12pt)
+\# 20261228九線收訊
+\> 凌晨結算，取近一日訊號，不喊單。
+
+\#\# 內亞九條
+1.烏市MERS三例一死，源未明；2.病毒近哈薩克駱駝株；3.南疆西藏暴雪；4.內蒙降溫逾12度；5.烏昌零下34度保氣；6.新疆煤外運破億噸；7.南疆推勞動密集產業；8.新疆查壩管舊房防震；9.維語規例元旦收緊。
+
+\#\# 機械智慧九條
+1.螞蟻開源Ling多模態；2.中國人形機逾十萬台；3.優必選工業機破五千；4.智元101台群舞；5.ACE三機入店洗衣；6.Figure四百機共學；7.川崎斥人形機噱頭；8.海力士量產HBM4E；9.中國限人形機技術出口。
+
+\#\# 數位加密貨幣九條
+1.BTC約49838美元；2.ETH約1593美元；3.總市值1.79兆；4.恐懼指數16；5.BTC年跌約44%；6.挖礦難度再降；7.中國擬擴大礦禁；8.Coinbase被盜約8600萬；9.今日ETF重開看流向。
+
+\#\# 當代藝術九條
+1.印度拍賣八破紀錄；2.Raza領銜高價；3.首爾SONGEUN二十強；4.阿布達比首拍國際藝術；5.莫內《鳶尾》五千萬歐；6.謝曉澤重構敦煌藏經洞；7.邁阿密巴斯奇亞隱畫；8.釜山人機共生衣；9.古根漢阿布達比開館裁員。
+
+\#\# 全球崩毀九條
+1.俄烏聖誕停火破；2.基輔多區停電；3.以軍襲貝魯特近郊；4.胡塞碎片殺利雅德二女；5.剛果伊波拉死逾七千；6.秘魯泥石流死73；7.蘇丹戰火再擴；8.美軍艦逼近古巴；9.聯合國秘書長僵局代行。
+
+\#\# 中華民國九條
+1.總預算僅四會初審；2.紐時揭竊台晶片密；3.東部海域斥中船騷擾；4.澎湖現疑中水下載具；5.全台47北斗天線移除；6.台鐵柳營出軌續查；7.寒流平地7.8度；8.跨年四銀ATM停擺；9.盧秀燕走藍白合路。
+
+\#\# 以色列九條
+1.艾森科特新政府上台；2.特拉維夫右翼三週衝突；3.約百人被捕；4.31警受傷；5.內塔尼亞胡視頻煽動；6.加薩續襲死逾十；7.哈瑪斯指揮官被殺；8.停火後死逾1800；9.貝卡谷地再遭空襲。
+
+\#\# 中國焦點及邊緣九條
+1.渤海軍務禁航兩週；2.台東執法四日畢；3.對美貿易壁壘調查畢；4.寒潮保煤保氣；5.漠河零下36度紮營被勸；6.景區除夕不辦倒數；7.深圳拐賣案開審；8.神舟駐留破紀錄；9.騰衝議邊疆治理。
+
+\#\# 貴州五分鐘
+全省多雲到陰，雨暫退，最高溫續升，晝夜差大；中東部晨霜霧，西北零星凍雨。貴陽約3至9度。出行防霧，取暖防一氧化碳，不急減衣。
+
+\#\# 興義天氣五分鐘
+陰，約2至10度，東南微風，無雨；夜晨近3度，濕度約68%，高地防霧，炭火通風。
+
+\#\# 金融實時五分鐘
+美股休市待今日開盤：標普7431，道指50539，納指25187；十年債息5.03%，美元106.06，金約3636，布油90.8，WTI約80.9。油輪遇襲未入價，開盤先看油與晶片。
+
+\#\# 矽谷九條
+1.Pickle個人代理融資；2.All Purpose集體智慧融資；3.物理智能估值飆升；4.Figure四百機實驗室；5.Cognition估值780億；6.Exa融資推估值；7.Databricks再融資；8.戰場200新創亮相；9.矽谷哨兵安全融資。
+a5ac26cbce98c740​e4e9261fae3b9ba0​b110cc6405221d7e​3b9daf4f25b28d4d​9e629aaf3f040bf4​7c56be3df00e5ddd​6a83f41f470d1a6a​f5b66f3bdf193354
+
+
+Statement / 聲明
+
+以原版 txt 為準。The original txt prevails.
+
+Body bytes: 3121
+
+一檢 Check-1 sha512: a5ac26cbce98c740 e4e9261fae3b9ba0​b110cc6405221d7e 3b9daf4f25b28d4d​9e629aaf3f040bf4 7c56be3df00e5ddd​6a83f41f470d1a6a f5b66f3bdf193354
+
+僅一檢。Check-1 only.
+
+來源 Source: https://gist.github.com/ taiiyang/831b5a1d723d169e​4f2575a 95e290d4e
+
+Gist: https://gist.github.com/taiiyang /f41d7977b68574ba​8395a3d4071f610 f
+
+Release: https://github.com/taiiyang/taiy i-sheng-shui/releases/tag/intake -20261228-n9
