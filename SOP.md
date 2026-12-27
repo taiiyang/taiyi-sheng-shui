@@ -1,3 +1,6 @@
+# SOP 修復 · 2026-12-28 · intake-20261228-n9 豆腐
+- 誤：flow backfill後typst compile未帶雙--font-path，PDF只有LibertinusSerif，全豆腐，豆腐grep固定字串仍0假過。改：typst compile --font-path ~/.local/share/fonts --font-path /system/fonts，pdffonts見NotoSansCJKTC emb yes為準，pdftotext中文，Release --clobber，Download雙蓋 sha512 2af798eb... 一致。flow.py待修：compile步內建雙font-path加pdffonts驗Noto。
+---
 # SOP 置頂 · 2026-12-28 · intake-20261228-n9 執行總結
 ## 本件閉合
 - 一檢 a5ac26cb...193354，775漢字，12段，3121 bytes，CHECK PASS，Download雙蓋 sha512 b0ccd3bd... 一致
