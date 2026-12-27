@@ -210,4 +210,6 @@ Body bytes: 19791
 
 來源 Source: ~/seal.txt local
 
+Gist: https://gist.github.com/taiiyang /940bca4e01284755​44b99108c86ed38 4
+
 Release: https://github.com/taiiyang/taiy i-sheng-shui/releases/tag/seal-2 0261228

@@ -1,3 +1,12 @@
+# SOP 置頂 · 2026-12-28 05:48 CST · seal-20261228 一套執行總結
+## 本件閉合
+- 一檢 fed7e879...，4079漢字，45段，10601 body字元，19920 bytes，CHECK PASS，PDF 8頁，豆腐0，Download雙蓋 sha512 f26457e8... 一致
+- 來源本地 ~/seal.txt 191行正文去尾空行封尾，正式Gist 940bca4e（public，四件，DIFF_EMPTY），Release seal-20261228 資產PDF加txt，根表冬月二十首行，Threads https://www.threads.com/share/EOObe5_2d
+- 提交：內容 4086e21，閉合本條
+## 本次正誤
+- 正：先讀SOP 1至200行分段確認，echo START護欄，publish CHECK PASS才發，statement回填Gist後重編PDF並全鏈同步Gist、Release、Download，git add只帶當件加根README加SOP
+- 誤：無。本件未觸發 publish.sh 多PDF與缺參數風險
+---
 # SOP 更正 · 2026-12-28 · seal-page 主檔換 verify.py
 - 主檔: verify.py，649 字節，三方檢工具本身為主檔
 - SHA-512: 31c70363231fe5f5badd240aad4409465a03483156b1ba4607e8ea48f665d0b101b57be6a2bb466b445db84c1aa567e4378020eb18aaa7a6791f190a285a2250
