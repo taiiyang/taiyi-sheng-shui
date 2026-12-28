@@ -1,0 +1,13 @@
+file: fuyao-600660-20261228.txt
+title: 福耀玻璃600660事實清單（玻璃也是矽）
+date: 2026-12-28
+hanzi: 12819
+segments: 1080
+body_chars: 19331
+chars: 19460
+body_bytes: 47623
+bytes: 47752
+lines: 1081
+sha512: 2fddba616dcc032aa25007ed1d15961bf6922e281e7793112c136d22a2dc5fc0e7379fc43489ee29c983a85cc9f4df307ce761e098dbee21e950a708143c571b
+source: ~/fuyao-600660-facts.txt local, source gist https://gist.github.com/taiiyang/4d9e18f66a01d17d9b15ad497b393f55
+check: tail line only, sha512 of body without tail line
