@@ -2185,8 +2185,8 @@ Body bytes: 47623
 
 僅一檢。Check-1 only.
 
-來源 Source: ~/fuyao-600660-facts.txt local
+來源 Source: \~/fuyao-600660-facts.txt local
 
-Gist: 待建
+Gist: https://gist.github.com/taiiyang/62db00f2cb527116​8eb6d0ada320551f
 
-Release: 待建
+Release: https://github.com/taiiyang/taiyi-sheng-shui/releases/tag/fuyao-600660-20261228
