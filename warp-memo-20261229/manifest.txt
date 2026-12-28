@@ -1,0 +1,13 @@
+file: warp-memo-20261229.txt
+title: WARP無法連接備忘錄
+date: 2026-12-29
+hanzi: 3639
+segments: 17
+body_chars: 4276
+chars: 4405
+body_bytes: 12408
+bytes: 12537
+lines: 35
+sha512: fac31f5cc72a7263660326397a0bcff9018c2bcc20f1399c7902f5218bca76206be21a358a84eaec4b6bc95e4408c741250837e48bd23c180233be5972a5d1d9
+source: warp-memo.txt local, source Gist https://gist.github.com/taiiyang/ef4706fd58181bb33a9df80c6db76c09
+check: tail line only, sha512 of body without tail line
