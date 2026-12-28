@@ -44,6 +44,6 @@ Body bytes: 2925
 
 來源 Source: ~/d1229.txt local
 
-Gist: pending
+Gist: https://gist.github.com/taiiyang /b7372a4fa8512e19​7641cfcff2cbe68 5
 
-Release: pending
+Release: https://github.com/taiiyang/taiy i-sheng-shui/releases/tag/d1229- 20261229
