@@ -1,0 +1,14 @@
+title: 算話簽收 suanhua-20261228
+file: suanhua-算話簽收-20261228.txt
+hanzi: 40353
+body_chars: 49026
+chars: 49155
+body_bytes: 143030
+bytes: 143159
+lines: 992
+paras: 464
+numbered: 121
+sha512: 32ccb77b6883fb59baa341af51e8ab5befc565e88d8aea9ac6861065d0e63767ae7c692c37a3fe2c018dfebb85c113800f794d2c18abec361f3817ba6b2f168d
+source_gist: https://gist.github.com/taiiyang/83bdcd11b2483dda3d8009baf077dea4
+gist: 待建
+release: 待建

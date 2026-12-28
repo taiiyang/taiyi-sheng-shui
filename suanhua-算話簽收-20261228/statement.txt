@@ -1,0 +1,9 @@
+Statement / 聲明
+算話簽收 suanhua-20261228
+以原版 txt 為準。
+Body bytes: 143030
+一檢 sha512: 32ccb77b6883fb59baa341af51e8ab5befc565e88d8aea9ac6861065d0e63767ae7c692c37a3fe2c018dfebb85c113800f794d2c18abec361f3817ba6b2f168d
+僅一檢，二至五檢放棄。
+來源 Gist: https://gist.github.com/taiiyang/83bdcd11b2483dda3d8009baf077dea4
+Gist: 待建
+Release: 待建
