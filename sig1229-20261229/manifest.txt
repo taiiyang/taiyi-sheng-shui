@@ -1,0 +1,12 @@
+file: sig1229-20261229.txt
+hanzi: 393
+segments: 4
+body_chars: 640
+body_bytes: 1514
+chars: 769
+bytes: 1643
+lines: 14
+sha512: e1181c75d0f206fcf1846e8da7760dc60325f1845a86eb65458512c3de58a76c1ab1137b68034e990afc424436a0efb4238b8d96bb5f305b0742bd7994cf19b6
+source_gist: https://gist.github.com/taiiyang/0296438dc414af79bd9cbf1d6040d01b
+gist: pending
+release: pending
