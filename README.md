@@ -3,7 +3,7 @@ taiiyang archive
 ## 置頂·冬月廿一日表格
 | 代號 | 題名 | 漢字 | 段 | 一檢 | 農曆 | 公曆 | 地點 | 目錄 | Gist | Release |
 |---|---|---|---|---|---|---|---|---|---|---|
-| fuyao-600660-20261228 | 福耀玻璃600660事實清單（玻璃也是矽） | 12819 | 1080 | 2fddba61 | 丙午 冬月廿一日 | 2026-12-28 | — | [目錄](fuyao-600660-20261228/) | [Gist](https://gist.github.com/taiiyang/62db00f2cb5271168eb6d0ada320551f) | [Release](https://github.com/taiiyang/taiyi-sheng-shui/releases/tag/fuyao-600660-20261228) |
+| fuyao-600660-20261228 | 福耀玻璃600660事實清單（玻璃也是矽） | 12819 | 1080 | 2fddba61 | 丙午 冬月廿一日 | 2026-12-28 | — | [目錄](fuyao-600660-20261228/) | [Gist](https://gist.github.com/taiiyang/62db00f2cb5271168eb6d0ada320551f) | [Release](https://github.com/taiiyang/taiyi-sheng-shui/releases/tag/fuyao-600660-20261228) [Threads](https://www.threads.com/share/ELyU3sfIz) |
 | suanhua-20261228 | 算話簽收 | 40353 | 121 | 32ccb77b | 丙午冬月廿一日 | 2026-12-28 | — | [目錄](suanhua-算話簽收-20261228/) | [Gist](https://gist.github.com/taiiyang/d247020512613ecc835a1649e3fb4956) | [Release](https://github.com/taiiyang/taiyi-sheng-shui/releases/tag/suanhua-20261228) [Threads](https://www.threads.com/share/IVefv0DEe) |
 
 ## 冬月二十日表格

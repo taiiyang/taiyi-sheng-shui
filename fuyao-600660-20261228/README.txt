@@ -8,5 +8,5 @@ sha512: 2fddba616dcc032aa25007ed1d15961bf6922e281e7793112c136d22a2dc5fc0e7379fc4
 source: ~/fuyao-600660-facts.txt local
 Gist: https://gist.github.com/taiiyang/62db00f2cb5271168eb6d0ada320551f
 Release: https://github.com/taiiyang/taiyi-sheng-shui/releases/tag/fuyao-600660-20261228
-Threads: 待建
+Threads: https://www.threads.com/share/ELyU3sfIz
 status: sealed, pending PDF check
