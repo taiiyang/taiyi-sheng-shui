@@ -3,7 +3,7 @@ taiiyang archive
 ## 置頂·冬月廿一日表格
 | 代號 | 題名 | 漢字 | 段 | 一檢 | 農曆 | 公曆 | 地點 | 目錄 | Gist | Release |
 |---|---|---|---|---|---|---|---|---|---|---|
-| suanhua-20261228 | 算話簽收 | 40353 | 121 | 32ccb77b | 丙午冬月廿一日 | 2026-12-28 | — | [目錄](suanhua-算話簽收-20261228/) | [Gist](https://gist.github.com/taiiyang/d247020512613ecc835a1649e3fb4956) | [Release](https://github.com/taiiyang/taiyi-sheng-shui/releases/tag/suanhua-20261228) |
+| suanhua-20261228 | 算話簽收 | 40353 | 121 | 32ccb77b | 丙午冬月廿一日 | 2026-12-28 | [Threads](https://www.threads.com/share/IVefv0DEe) | [目錄](suanhua-算話簽收-20261228/) | [Gist](https://gist.github.com/taiiyang/d247020512613ecc835a1649e3fb4956) | [Release](https://github.com/taiiyang/taiyi-sheng-shui/releases/tag/suanhua-20261228) |
 
 ## 冬月二十日表格
 | 代號 | 題名 | 漢字 | 段 | 一檢 | 農曆 | 公曆 | 地點 | 目錄 | Gist | Release |
