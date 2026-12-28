@@ -1,3 +1,12 @@
+# SOP 置頂 · 2026-12-29 05:xx CST · d1229-20261229 執行總結
+## 本件閉合
+- 一檢 009844b9...f700，793漢字，12段，1149 body字元，3054 bytes，CHECK PASS，PDF 2頁169384 bytes，豆腐0，Download雙蓋 sha512 13b0daf1... 一致
+- 來源 ~/d1229.txt local，正式Gist b7372a4f（public，四件，DIFF_EMPTY），Release d1229-20261229 資產PDF加txt，根表冬月廿一日首行，Threads https://www.threads.com/share/H-TPTQCCD
+- 提交：內容 eac66a2，回填 fd74143，閉合本條
+## 本次正誤
+- 正：先讀SOP 1至200行，echo START護欄，封尾行一檢重算一致，make_pdf12加雙font-path，publish CHECK PASS才發，git add只帶當件加根README，pending回填逐項assert count==1，statement改後重編PDF並Gist、Release、Download全鏈同步
+- 誤：豆腐grep字元類誤報37。改：python認chr(0xfffd)真值0，不用grep字元類
+---
 # SOP 置頂 · 2026-12-28 05:48 CST · seal-20261228 一套執行總結
 ## 本件閉合
 - 一檢 fed7e879...，4079漢字，45段，10601 body字元，19920 bytes，CHECK PASS，PDF 8頁，豆腐0，Download雙蓋 sha512 f26457e8... 一致
