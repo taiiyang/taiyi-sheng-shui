@@ -1012,6 +1012,6 @@ Body bytes: 143030
 
 來源 Gist: https://gist.github.com/ta iiyang/83bdcd11b2483dda​3d8009baf 077dea4
 
-Gist: 待建
+Gist: https://gist.github.com/taiiyang /d247020512613ecc​835a1649e3fb495 6
 
-Release: 待建
+Release: https://github.com/taiiyang/taiy i-sheng-shui/releases/tag/suanhu a-20261228
