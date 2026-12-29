@@ -1,0 +1,15 @@
+slug: bbmemo-20261230
+title: 巴西加密交易所熱錢包事件合規備忘錄
+date: 2026-12-30 07:30 CST
+hanzi: 8048
+body_chars: 9123
+chars: 9252
+body_bytes: 27009
+bytes: 27138
+lines: 131
+paras: 130
+sha512: 5712821885103273e4db8f16e3bf84cb9a2f4c4598e4a8cbbbc79bb6f907e22b2a3298f207cfec2f589c27c677c1ea40fd3384dc2b1d191e35faa8ca75ebb480
+source_gist: https://gist.github.com/taiiyang/1c4e005a8a2ef0faaa35dfefb1f65444
+gist: pending
+release: pending
+threads: pending
