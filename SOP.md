@@ -1,3 +1,17 @@
+# SOP 置頂 · 2026-12-30 04:56 CST · umber-finch-20261230 一套執行總結
+## 本件閉合
+- 正文漢字5954 / 全文8148字 / 21546 bytes / 50行 / 15段，一檢 d0383832...eb148，128位，body=追加前整份txt，publish.sh CHECK PASS
+- PDF 299043 bytes，7頁，NotoSansCJKTC-Regular emb yes，豆腐0
+- Git 570aa99 內容，3d0396f 回填Gist Release，ebae8da 回填Threads，根表冬月廿二置頂首行全齊
+- 來源Gist 2479c2ef67fa780a6fd5b0725b184219 單件分記；正式Gist 01eb3c278a534c566a5e8d5a047f7a8f 四件public，DIFF_EMPTY
+- Release umber-finch-20261230，Assets PDF加txt
+- Threads HQFSlyiom，發完立刻回填三處加根表，pending全0
+- Download雙蓋，PDF sha512 e21bf464...70bb2，本地、Download、Release三處一致
+## 本次正誤
+- 正：來源Gist與正式Gist分記不混；連結先pending待建，建完回填真連結；git add只帶當件加根表。
+- 誤1：Gist同步後raw立刻diff報DIFF，疑同步失敗。改：raw有快取滯後，sleep 5加時間戳參數重驗，DIFF_EMPTY才算數。
+- 誤2：口頭稱八千漢字，機算漢字5954，八千是含標點連結總字數8019。改：manifest分列hanzi與body_chars兩口徑，根表只填漢字。
+---
 # SOP 置頂 · 2026-12-30 04:25 CST · 總綱補：用sha-512不用sha-256
 - 存檔要扛的時間比演算法壽命長，選餘量不選夠用。512碰撞界2的256次方，256只有2的128次方，攻擊進一代256先被逼近。
 - 量子Grover開方：512降到256級剛好夠，256降到128級太薄。
