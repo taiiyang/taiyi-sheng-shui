@@ -5,4 +5,4 @@ umber-finch-20261230
 來源Gist: https://gist.github.com/taiiyang/2479c2ef67fa780a6fd5b0725b184219
 正式Gist: https://gist.github.com/taiiyang/01eb3c278a534c566a5e8d5a047f7a8f
 Release: https://github.com/taiiyang/taiyi-sheng-shui/releases/tag/umber-finch-20261230
-Threads: pending
+Threads: https://www.threads.com/share/HQFSlyiom

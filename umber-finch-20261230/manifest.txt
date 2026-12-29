@@ -13,4 +13,4 @@ source: https://mp.weixin.qq.com/s/kjrCVHmf8ZLqHceGbfy4WA
 source_gist: https://gist.github.com/taiiyang/2479c2ef67fa780a6fd5b0725b184219
 gist: https://gist.github.com/taiiyang/01eb3c278a534c566a5e8d5a047f7a8f
 release: https://github.com/taiiyang/taiyi-sheng-shui/releases/tag/umber-finch-20261230
-threads: pending
+threads: https://www.threads.com/share/HQFSlyiom
