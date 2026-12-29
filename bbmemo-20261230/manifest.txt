@@ -12,4 +12,4 @@ sha512: 5712821885103273e4db8f16e3bf84cb9a2f4c4598e4a8cbbbc79bb6f907e22b2a3298f2
 source_gist: https://gist.github.com/taiiyang/1c4e005a8a2ef0faaa35dfefb1f65444
 gist: https://gist.github.com/taiiyang/aa59140af145b6ffd6da20f7fdc9f49b
 release: https://github.com/taiiyang/taiyi-sheng-shui/releases/tag/bbmemo-20261230
-threads: pending
+threads: https://www.threads.com/share/FAfgpw94n

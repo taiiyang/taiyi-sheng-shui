@@ -3,7 +3,7 @@ taiiyang archive
 ## 置頂·冬月廿三日表格
 | 代號 | 題名 | 漢字 | 段 | 一檢 | 農曆 | 公曆 | 地點 | 目錄 | Gist | Release |
 |---|---|---|---|---|---|---|---|---|---|---|
-| bbmemo-20261230 | 巴西加密交易所熱錢包事件合規備忘錄 | 8048 | 130 | 57128218 | 丙午 冬月廿三日 | 2026-12-30 | 廣州 | [目錄](bbmemo-20261230/) | [Gist](https://gist.github.com/taiiyang/aa59140af145b6ffd6da20f7fdc9f49b) | [Release](https://github.com/taiiyang/taiyi-sheng-shui/releases/tag/bbmemo-20261230) |
+| bbmemo-20261230 | 巴西加密交易所熱錢包事件合規備忘錄 | 8048 | 130 | 57128218 | 丙午 冬月廿三日 | 2026-12-30 | 廣州 | [目錄](bbmemo-20261230/) | [Gist](https://gist.github.com/taiiyang/aa59140af145b6ffd6da20f7fdc9f49b) | [Release](https://github.com/taiiyang/taiyi-sheng-shui/releases/tag/bbmemo-20261230) [Threads](https://www.threads.com/share/FAfgpw94n) |
 
 ## 置頂·冬月廿二日表格
 | 代號 | 題名 | 漢字 | 段 | 一檢 | 農曆 | 公曆 | 地點 | 目錄 | Gist | Release |

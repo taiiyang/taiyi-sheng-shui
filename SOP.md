@@ -1,3 +1,8 @@
+# SOP 置頂 · 2026-12-30 07:38 CST · bbmemo-20261230閉合
+## 判斷
+- bbmemo-20261230全鏈閉合：漢字8048/段130，一檢57128218...ebb480，正式Gist aa59140a，Release bbmemo-20261230，Threads FAfgpw94n，來源Gist 1c4e005a，pending全0，PDF 8頁257493字節sha512 a86a3c29...b7e95，Gist/Release/下載三處diff/cmp全0。
+- 流程驗證：結算前查來源Gist、回填後重編PDF再clobber、Threads回填後三件套同步Gist，均按序完成。
+
 # SOP 置頂 · 2026-12-30 05:08 CST · 要點判斷：未封一檢者不入結算
 ## 判斷
 - 有sha-512的Gist才叫Gist。結算賬：正文尾行一檢、manifest、statement三處互指的四件Gist，Gist、Release、Threads三處互證證的是這一本。
