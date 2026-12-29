@@ -1,3 +1,15 @@
+# SOP 置頂 · 2026-12-30 02:xx CST · kz-nl-debt-20261230 執行總結
+## 本件閉合
+- 一檢 a167d32d...185b7，12003漢字，35段，13133 body字元，39374 bytes，CHECK PASS，PDF 12頁337554 bytes，豆腐0，入/sdcard/Download
+- 來源 ~/kz-nl-debt.txt local，Gist 0212ff54（public，四件），Release kz-nl-debt-20261230 資產五件，根表冬月廿二第二行，Threads https://www.threads.com/share/HearLw6g-
+- 提交：內容 0d5a41d，Threads回填 3b0ede4，status CHECK PASS closed
+## 本次正誤
+- 正：echo START護欄，封尾一檢重算，make_pdf12加雙font-path三驗，publish CHECK PASS才發，git add只帶當件加根README，Threads發manifest錨點
+- 誤1：heredoc回顯被吞。改：cat manifest加tail加head重算三驗代回顯
+- 誤2：statement回填後PDF變舊重編兩次。改：先回填Gist/Release URL再生PDF，或重編加clobber全鏈同步
+- 誤3：根表sed含管線符unterminated。改：表格行一律python replace加assert
+- 誤4：publish.sh只有門禁。改：gist create四件、release create五件、edit加upload --clobber手動三步
+---
 # SOP 置頂 · 2026-12-29 17:xx CST · ustw49k-20261230 執行總結
 ## 本件閉合
 - 一檢 99bd2bcd...81a1b，49000漢字，140段，55307 body字元，165486 bytes，CHECK PASS，PDF 45頁719869 bytes，豆腐0，Download雙蓋 sha512 1bce2917...0e56 一致
