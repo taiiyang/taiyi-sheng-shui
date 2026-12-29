@@ -1,0 +1,13 @@
+file: kz-nl-debt-20261230.txt
+title: 哈薩克斯坦為什麼欠荷蘭的錢，而不是欠中國和俄羅斯的錢
+date: 2026-12-30
+hanzi: 12003
+segments: 35
+body_chars: 13133
+chars: 13262
+body_bytes: 39245
+bytes: 39374
+lines: 76
+sha512: a167d32de9e5c27d01f1949bd54dbb8474630ba6a48d20d72fccc34db2865644212bcee858cf4c1f186f71e4374269fbfdf2df9a66dbfe0cdbfe3910664185b7
+source: ~/kz-nl-debt.txt local
+check: tail line only, sha512 of body without tail line
