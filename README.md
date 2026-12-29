@@ -3,6 +3,7 @@ taiiyang archive
 ## 置頂·冬月廿二日表格
 | 代號 | 題名 | 漢字 | 段 | 一檢 | 農曆 | 公曆 | 地點 | 目錄 | Gist | Release |
 |---|---|---|---|---|---|---|---|---|---|---|
+| news1230-20261230 | 今日資訊 | 872 | 13 | e225a7bb | 丙午 冬月廿二日 | 2026-12-30 | — | [目錄](news1230-20261230/) | 待建 | 待建 |
 | ustw49k-20261230 | 美國背叛刺激台灣，保護重新談出 | 49000 | 140 | 99bd2bcd | 丙午 冬月廿二日 | 2026-12-30 | — | [目錄](ustw49k-20261230/) | [Gist](https://gist.github.com/taiiyang/a153f92771446f1eb224ef20fc412d72) | [Release](https://github.com/taiiyang/taiyi-sheng-shui/releases/tag/ustw49k-20261230) [Threads](https://www.threads.com/share/Go14sBMN9) |
 | kz-nl-debt-20261230 | 哈薩克斯坦為什麼欠荷蘭的錢，而不是欠中國和俄羅斯的錢 | 12003 | 35 | a167d32d | 丙午 冬月廿二日 | 2026-12-30 | — | [目錄](kz-nl-debt-20261230/) | [Gist](https://gist.github.com/taiiyang/0212ff542d586704d3a32ef465342f83) | [Release](https://github.com/taiiyang/taiyi-sheng-shui/releases/tag/kz-nl-debt-20261230) [Threads](https://www.threads.com/share/HearLw6g-) |
 | matrix-20261230 | 矩陣收訊結算 | 378 | 4 | 1d983184 | 丙午 冬月廿二日 | 2026-12-30 | — | [目錄](matrix-20261230/) | [Gist](https://gist.github.com/taiiyang/f25293fbf0afa1457999dcce3bbbb349) | [Release](https://github.com/taiiyang/taiyi-sheng-shui/releases/tag/matrix-20261230) |
