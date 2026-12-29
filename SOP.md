@@ -1,3 +1,12 @@
+# SOP 置頂 · 2026-12-29 17:xx CST · ustw49k-20261230 執行總結
+## 本件閉合
+- 一檢 99bd2bcd...81a1b，49000漢字，140段，55307 body字元，165486 bytes，CHECK PASS，PDF 45頁719869 bytes，豆腐0，Download雙蓋 sha512 1bce2917...0e56 一致
+- 來源 /sdcard/Download/ustw49k.txt local，正式Gist a153f927（public，四件，DIFF_EMPTY），Release ustw49k-20261230 資產PDF加txt，TXT_DIFF_EMPTY加PDF_CMP_EMPTY，根表冬月廿二首行，Threads https://www.threads.com/share/Go14sBMN9
+- 提交：內容 c06b47d，Threads回填加閉合本條。明日編選總集
+## 本次正誤
+- 正：先讀SOP 1至200行分段確認，echo START護欄，封尾行一檢重算一致，make_pdf12加雙font-path，publish CHECK PASS才發，git add只帶當件加根README，statement回填後重編PDF並Gist、Release、Download全鏈同步
+- 誤：gh api PATCH Gist EOF。改：gh gist edit --filename 本地替換，diff驗DIFF_EMPTY
+---
 # SOP 置頂 · 2026-12-29 05:xx CST · d1229-20261229 執行總結
 ## 本件閉合
 - 一檢 009844b9...f700，793漢字，12段，1149 body字元，3054 bytes，CHECK PASS，PDF 2頁169384 bytes，豆腐0，Download雙蓋 sha512 13b0daf1... 一致
