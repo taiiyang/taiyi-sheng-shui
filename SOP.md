@@ -1,3 +1,16 @@
+# SOP 置頂 · 2026-12-30 04:07 CST · news1230-20261230 本套問題與經驗總結
+## 問題
+- SOP本地落後線上：本地427行對線上832行，錨點在366行。改：先diff定位錨點，新增段分塊讀至與本地重合才停，不憑舊附件開工。
+- 回填漏全鏈：根表與件內三件改真連結後，typ與PDF仍帶pending，險發舊版。改：回填必grep pending全目錄，命中typ即重編PDF，publish --check，Release --clobber，Download雙蓋重驗。
+- Gist同步不止README：manifest與statement同帶pending，只同步README仍留DIFF。改：三件逐件gh gist edit --filename，edit=0後重克隆逐件diff，四件全0才算DIFF_EMPTY。
+- 回顯被吞：封尾後tail與head重算回顯未出，差點假設已驗。改：見DONE與關鍵回顯才算入，缺回顯即補跑單行驗，不假設已成。
+## 經驗
+- 來源與正式分記：來源Gist 170b59e2單件只作還原，正式Gist f2558bad另建public四件，manifest與statement雙記，不混用。
+- 護欄有效：每塊echo START加echo DONE，關鍵步單行分號鏈，一步一貼回，No command即補跑。
+- 計數真值只認機算：872漢字、13段、1137字元、3077 bytes、一檢e225a7bb...b5540全由腳本輸出，尾行與head -n -1重算雙驗。
+- 收官雙判準：git log見新commit加當件status空，推前diff --cached --stat看deletions，git add只帶當件加根README加SOP，舊檔未動。
+- Threads文案貼App不入終端，連結回來立刻回填根表與SOP，補Threads單獨一條提交記帳。
+---
 # SOP 置頂 · 2026-12-30 04:04 CST · news1230-20261230 執行總結
 ## 本件閉合
 - 一檢 e225a7bb...b5540，872漢字，13段，1137字元，3077 bytes，CHECK PASS，PDF 2頁165400 bytes，豆腐0，Download雙蓋 sha512 cf2de5da...6878 一致
