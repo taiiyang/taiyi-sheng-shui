@@ -1,0 +1,8 @@
+Statement / 聲明
+以原版 txt 為準。The original txt prevails.
+Body bytes: 165357
+一檢 Check-1 sha512: 99bd2bcd7926497603d41b5014dfe4472f7dd6f1075dc8ae6f3e59c0399a4de0d3ac4e48087f3c9ddafb1f50323ea948cb34de58f9da839abe47153e59681a1b
+僅一檢。Check-1 only.
+來源 Source: /sdcard/Download/ustw49k.txt local
+Gist: https://gist.github.com/taiiyang/a153f92771446f1eb224ef20fc412d72
+Release: https://github.com/taiiyang/taiyi-sheng-shui/releases/tag/ustw49k-20261230

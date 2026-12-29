@@ -3,6 +3,7 @@ taiiyang archive
 ## 置頂·冬月廿二日表格
 | 代號 | 題名 | 漢字 | 段 | 一檢 | 農曆 | 公曆 | 地點 | 目錄 | Gist | Release |
 |---|---|---|---|---|---|---|---|---|---|---|
+| ustw49k-20261230 | 美國背叛刺激台灣，保護重新談出 | 49000 | 140 | 99bd2bcd | 丙午 冬月廿二日 | 2026-12-30 | — | [目錄](ustw49k-20261230/) | [Gist](https://gist.github.com/taiiyang/a153f92771446f1eb224ef20fc412d72) | [Release](https://github.com/taiiyang/taiyi-sheng-shui/releases/tag/ustw49k-20261230) [Threads](pending) |
 
 ## 冬月廿一日表格
 | 代號 | 題名 | 漢字 | 段 | 一檢 | 農曆 | 公曆 | 地點 | 目錄 | Gist | Release |

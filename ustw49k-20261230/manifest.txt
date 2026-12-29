@@ -1,0 +1,13 @@
+file: ustw49k-20261230.txt
+title: 美國背叛刺激台灣，保護重新談出
+date: 2026-12-30
+hanzi: 49000
+segments: 140
+body_chars: 55307
+chars: 55436
+body_bytes: 165357
+bytes: 165486
+lines: 283
+sha512: 99bd2bcd7926497603d41b5014dfe4472f7dd6f1075dc8ae6f3e59c0399a4de0d3ac4e48087f3c9ddafb1f50323ea948cb34de58f9da839abe47153e59681a1b
+source: /sdcard/Download/ustw49k.txt local
+check: tail line only, sha512 of body without tail line
