@@ -3,5 +3,5 @@ Statement
 Body bytes: 3077
 一檢: e225a7bb116751516309e23891b2e7f01dc78eb4796837b41aa1cefdc0cf10086453821827d242038e8b5d7d49eb83347e44e7ea9010da591a9b815b143b5540
 來源: https://gist.github.com/taiiyang/170b59e2804b36cbd139ed737bfb3981
-Gist: pending
-Release: pending
+Gist: https://gist.github.com/taiiyang/f2558bad9879f35e0b125e72eedb3f63
+Release: https://github.com/taiiyang/taiyi-sheng-shui/releases/tag/news1230-20261230

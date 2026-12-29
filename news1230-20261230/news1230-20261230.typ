@@ -54,6 +54,6 @@ Body bytes: 3077
 
 來源: https://gist.github.com/taiiyang /170b59e2804b36cb​d139ed737bfb398 1
 
-Gist: pending
+Gist: https://gist.github.com/taiiyang /f2558bad9879f35e​0b125e72eedb3f6 3
 
-Release: pending
+Release: https://github.com/taiiyang/taiy i-sheng-shui/releases/tag/news12 30-20261230

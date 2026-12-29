@@ -1,3 +1,12 @@
+# SOP 置頂 · 2026-12-30 04:04 CST · news1230-20261230 執行總結
+## 本件閉合
+- 一檢 e225a7bb...b5540，872漢字，13段，1137字元，3077 bytes，CHECK PASS，PDF 2頁165400 bytes，豆腐0，Download雙蓋 sha512 cf2de5da...6878 一致
+- 來源Gist 170b59e2（單件），正式Gist f2558bad（public，四件，DIFF_EMPTY），Release news1230-20261230 資產PDF加txt，根表冬月廿二首行加件內README已回填，Threads待發
+- 提交：內容 0586ac1，閉合本條
+## 本次正誤
+- 正：先讀SOP新增段至與本地重合，echo START護欄，make_pdf12加雙font-path，git add只帶當件加根README，逐件diff。
+- 誤：回填後typ與PDF仍帶pending。改：重編PDF，publish --check，Release --clobber，Download雙蓋全鏈更新，Gist三件edit同步重diff。
+---
 # SOP 置頂 · 2026-12-30 02:xx CST · kz-nl-debt-20261230 執行總結
 ## 本件閉合
 - 一檢 a167d32d...185b7，12003漢字，35段，13133 body字元，39374 bytes，CHECK PASS，PDF 12頁337554 bytes，豆腐0，入/sdcard/Download
