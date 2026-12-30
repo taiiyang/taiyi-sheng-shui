@@ -1,3 +1,11 @@
+# SOP 置頂 · 2026-12-31 CST · PDF拼版故障與排除
+## 故障與排除
+- 需求：原PDF 2頁各縮A5、逆時針轉90度、上下兩兩拼A4輸出1頁，另存僅手機Download本地用，不入庫不發佈，檔名i1231-20261231-A4pin.pdf，336048 bytes，方向用戶驗對。
+- 故障：Termux無fitz（PyMuPDF），ModuleNotFoundError，拼版未成，後續pdfinfo/ls報無檔。改：先查現有工具，pypdf可用即用pypdf，不裝新包。
+- 故障：which未裝，查工具命令本身報錯。改：用python3 import逐個試模組判可用。
+- 拼法：pypdf Transformation scale 0.70710678縮A5，rotate(90)逆時針，translate(595.276,0)歸位成595.276x420.945半頁；兩半頁merge到595.276x841.89 A4，上半第1頁下半第2頁。
+- 檔名：中文拼版檔名在終端編碼顯示異常，改英文A4pin避之；驗收認pdfinfo Pages 1、Page size A4，加用戶目視方向。
+
 # SOP 置頂 · 2026-12-31 CST · i1231-20261231執行總結與故障排除
 ## 執行總結
 - i1231-20261231：751漢字/13段，一檢5a961133，PDF 2頁，來源Gist 52154514、正式Gist 59fed3c6、Release i1231-20261231、Threads FUgIoqgA2，pending全0，入冬月廿三表首，Download雙蓋sha512 26a20674一致，Git 2aa4376入表、b4eabbc回填、1e57613閉合。
