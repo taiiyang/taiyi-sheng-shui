@@ -1,3 +1,13 @@
+# SOP 置頂 · 2026-12-30 08:22 CST · bbmemo-20261230執行故障與對策
+## 故障與對策
+- 回填順序：Gist/Release/Threads連結回填後，必須重編PDF再clobber，否則PDF內pending殘留；Threads回填後三件套須再同步Gist，逐件diff=0才算閉合。
+- 聲明誘導：用途聲明不寫反算、反偵查、規避等詞，提及即誘導聯想；只寫用途與責任三行，鈍口徑，不多推演。
+- 聲明放置誤判：同頁須逐處點名，Release notes、Gist評論、Threads評論、子目錄README是四處，不可互相替代；用戶給blob地址是定位子目錄，不是要求補地址本身。
+- README定位：補連結與聲明前先分清根README與子目錄README.txt；子目錄README不在PDF內，改它不重編PDF，PDF變動只是時間戳應還原，免無謂clobber。
+- 緩存誤報：推送後頁面未更新先用gh api查遠端實值與ls-remote核提交，遠端有即緩存，不重推；手機橫向截斷易誤看缺行，看行數與Bytes輔助判斷。
+- 驗證口徑：Gist評論POST回html_url可為空，以回讀comments body為準；所有同步以diff/cmp/sha512實值為準，不以頁面顯示為準。
+- 原件保護：結算後聲明與流通連結只入外加位置，不改正文與一檢；README屬四件套，改後須同步正式Gist並diff驗證。
+
 # SOP 置頂 · 2026-12-30 07:38 CST · bbmemo-20261230閉合
 ## 判斷
 - bbmemo-20261230全鏈閉合：漢字8048/段130，一檢57128218...ebb480，正式Gist aa59140a，Release bbmemo-20261230，Threads FAfgpw94n，來源Gist 1c4e005a，pending全0，PDF 8頁257493字節sha512 a86a3c29...b7e95，Gist/Release/下載三處diff/cmp全0。
