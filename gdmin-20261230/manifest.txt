@@ -1,0 +1,9 @@
+name: gdmin-20261230
+title: 廣東最低限度可執行生活備忘錄
+body_bytes: 39529
+bytes: 39658
+sha512: 93362921206e612e41b7a4b4cbbc912d9af84f8a0aa0f3bf3aa6ef61265d52e91b372ad4944b39ec30cedb1dbecfb6509bed4fbedbeae1919ce564d28474d6b1
+verify: head -c 39529 gdmin-20261230.txt | sha512sum
+gist: pending
+release: pending
+threads: pending
