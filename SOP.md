@@ -1,3 +1,7 @@
+# SOP 置頂 · 2026-12-30 11:30 CST · 正文體驗證
+## 憑證驗證
+- 末行哈希是正文體自證不入算；先讀manifest取body_bytes與sha512，執行 head -c <body_bytes> <txt> | sha512sum，全串一致且wc -c等於bytes才簽收成立。禁止猜截點，對不上先查manifest，禁止定性脫鉤或重簽。憑證自帶驗法，機械智慧只執行不推理。詳見文末執行記錄2026-12-30。
+
 # SOP 置頂 · 2026-12-30 08:22 CST · bbmemo-20261230執行故障與對策
 ## 故障與對策
 - 回填順序：Gist/Release/Threads連結回填後，必須重編PDF再clobber，否則PDF內pending殘留；Threads回填後三件套須再同步Gist，逐件diff=0才算閉合。
@@ -918,3 +922,17 @@ Threads release v20261224 回覆1: https://www.threads.com/share/BqldGe_4DW
 - 問題2：Gist raw緩存未更新，diff誤報。修正：PATCH後以gh api讀files content驗證，不只靠raw。
 - 問題3：Threads草稿誤貼終端機。修正：草稿須明標貼去Threads App、勿貼終端機；誤貼無害，未執行。
 - 問題4：冬月十七表欄位與新套不合。修正：新批次在置頂另建新表，舊表不動。
+
+## 執行記錄 2026-12-30 正文體驗證 suanhua-20261228
+### 1. 憑證算法
+- 末行哈希是正文體自證，不入算；補記在正文體內
+- 先讀manifest.txt取body_bytes與sha512兩欄，禁止猜截點
+- 驗證: head -c <body_bytes> <txt> | sha512sum
+- 結果與manifest的sha512全串一致，且wc -c等於manifest的bytes，簽收成立
+### 2. 判例
+- 2026-12-30實測: body_bytes 143030，哈希32ccb77b全串一致，bytes 143159吻合
+- 誤判根源: 對全檔及去補記截點算哈希，皆不中，誤定性脫鉤
+- 對不上先查manifest登記，禁止直接定性脫鉤或重簽
+### 3. 通用原則
+- 憑證須自帶驗法，manifest加verify行寫明指令
+- 機械智慧只執行不推理，算法寫在憑證旁邊，不靠理解
