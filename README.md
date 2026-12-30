@@ -1,6 +1,11 @@
 taiiyang archive
 
-## 置頂·冬月廿三日表格
+## 置頂·冬月廿四日表格
+| 代號 | 題名 | 漢字 | 段 | 一檢 | 農曆 | 公曆 | 地點 | 目錄 | Gist | Release |
+|---|---|---|---|---|---|---|---|---|---|---|
+| signals-20261231 | 四線同日收緊信號結算 | 360 | 4 | 892977e5 | 丙午 冬月廿四日 | 2026-12-31 | — | [目錄](signals-20261231/) | [Gist](https://gist.github.com/taiiyang/ca79473954ef0d782397c48212bd2a45) | [Release](https://github.com/taiiyang/taiyi-sheng-shui/releases/tag/signals-20261231) [Threads](https://www.threads.com/share/EXXOU0KxB) |
+
+## 冬月廿三日表格
 | 代號 | 題名 | 漢字 | 段 | 一檢 | 農曆 | 公曆 | 地點 | 目錄 | Gist | Release |
 |---|---|---|---|---|---|---|---|---|---|---|
 | cb1106-20261230 | 熔斷可信實值與結論量測 | 44444 | 208 | 7d24fa4d | 丙午 冬月廿三日 | 2026-12-30 | 廣州 | [目錄](cb1106-20261230/) | [Gist](https://gist.github.com/taiiyang/e596c970f1d330a373d414c5dbed31de) | [Release](https://github.com/taiiyang/taiyi-sheng-shui/releases/tag/cb1106-20261230) |
