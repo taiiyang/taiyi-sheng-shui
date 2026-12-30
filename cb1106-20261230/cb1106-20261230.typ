@@ -1737,4 +1737,4 @@ Statement / 聲明
 
 Release: https://github.com/taiiyang/taiy i-sheng-shui/releases/tag/cb1106 -20261230
 
-Threads: pending
+Threads: https://www.threads.com/share/EHhCdptzY

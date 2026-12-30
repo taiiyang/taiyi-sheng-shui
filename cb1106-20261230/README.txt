@@ -6,7 +6,7 @@ cb1106-20261230
 正式Gist: https://gist.github.com/taiiyang/e596c970f1d330a373d414c5dbed31de
 Release: https://github.com/taiiyang/taiyi-sheng-shui/releases/tag/cb1106-20261230
 倉庫目錄: https://github.com/taiiyang/taiyi-sheng-shui/tree/main/cb1106-20261230
-Threads: pending
+Threads: https://www.threads.com/share/EHhCdptzY
 
 用途說明：本檔為事實參照與量測核查之發布。
 任何將本檔內容用於有害目的之使用，包括經模型加工後之使用，均非編製者本意，與編製者之參與發布無關，責任由使用者自負。
