@@ -1,3 +1,15 @@
+# SOP 置頂 · 2026-12-30 CST · gdmin-20261230問題與調整
+## 問題與調整
+- 模板走樣：PDF曾為Noto Serif CJK SC 10.5pt、邊距2cm、leading 0.75em，非SOP模板。改：只用make_pdf12.py重生typ（Noto Sans CJK TC 12pt、A4/2.5cm、leading 0.9/spacing 1.2、justify:false），不手改typ。
+- 兩步編譯：make_pdf12.py只生typ不編PDF，易誤認完成。改：再跑typst compile雙--font-path（/system/fonts與~/.local/share/fonts），pdffonts見NotoSansCJKTC emb yes、pdfinfo A4、pdftotext最長行不超邊、尾頁聲明與一檢齊，才算編成。
+- 長串折行：typ行長含零寬斷點（每16字）不算出邊，以pdftotext -layout實測最長行為準，本件69。
+- 回填漏欄：README已有Gist/Release/Threads真值，manifest三欄仍pending。改：回填後同步Gist並diff空驗證，再提交；pending全0才閉合。
+- 檢查盲區：publish.sh --check不查字體字號、manifest pending、根README入表。改：CHECK PASS之外另驗pdffonts、grep pending、根表有行，三項齊才算全鏈閉合。
+- 段數口徑：段=空行數+1，先拿已入表件校準再填，本件58+1=59，不猜。
+- 終端故障：長指令貼上易掉字（git掉gi）、Termux的/tmp不可寫。改：指令拆短行，暫存檔用家目錄，提交前git diff --cached核暫存。
+## 本件閉合
+- gdmin-20261230：11820漢字/59段，一檢93362921，PDF 12頁431103 bytes sha512 9a38d627，Git c444db4模板、8e998a5回填、62f05e2入表，Gist b3d3c4bd、Release gdmin-20261230、Threads IYvICWj_P，CHECK PASS，pending全0。
+
 # SOP 置頂 · 2026-12-30 11:30 CST · 正文體驗證
 ## 憑證驗證
 - 末行哈希是正文體自證不入算；先讀manifest取body_bytes與sha512，執行 head -c <body_bytes> <txt> | sha512sum，全串一致且wc -c等於bytes才簽收成立。禁止猜截點，對不上先查manifest，禁止定性脫鉤或重簽。憑證自帶驗法，機械智慧只執行不推理。詳見文末執行記錄2026-12-30。
