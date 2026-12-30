@@ -7,3 +7,7 @@ bbmemo-20261230
 Release: https://github.com/taiiyang/taiyi-sheng-shui/releases/tag/bbmemo-20261230
 倉庫目錄: https://github.com/taiiyang/taiyi-sheng-shui/tree/main/bbmemo-20261230
 Threads: https://www.threads.com/share/FAfgpw94n
+
+用途說明：本檔為合規核查與事實參照之發布。
+任何將本檔內容用於有害目的之使用，包括經模型加工後之使用，均非編製者本意，與編製者之參與發布無關，責任由使用者自負。
+轉發請保留原檔與連結完整。
