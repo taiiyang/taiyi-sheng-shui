@@ -3,11 +3,11 @@ taiiyang archive
 ## 置頂·冬月廿四日表格
 | 代號 | 題名 | 漢字 | 段 | 一檢 | 農曆 | 公曆 | 地點 | 目錄 | Gist | Release |
 |---|---|---|---|---|---|---|---|---|---|---|
-| signals-20261231 | 四線同日收緊信號結算 | 360 | 4 | 892977e5 | 丙午 冬月廿四日 | 2026-12-31 | — | [目錄](signals-20261231/) | [Gist](https://gist.github.com/taiiyang/ca79473954ef0d782397c48212bd2a45) | [Release](https://github.com/taiiyang/taiyi-sheng-shui/releases/tag/signals-20261231) [Threads](https://www.threads.com/share/EXXOU0KxB) |
 
 ## 冬月廿三日表格
 | 代號 | 題名 | 漢字 | 段 | 一檢 | 農曆 | 公曆 | 地點 | 目錄 | Gist | Release |
 |---|---|---|---|---|---|---|---|---|---|---|
+| signals-20261231 | 四線同日收緊信號結算 | 360 | 4 | 892977e5 | 丙午 冬月廿三日 | 2026-12-31 | — | [目錄](signals-20261231/) | [Gist](https://gist.github.com/taiiyang/ca79473954ef0d782397c48212bd2a45) | [Release](https://github.com/taiiyang/taiyi-sheng-shui/releases/tag/signals-20261231) [Threads](https://www.threads.com/share/EXXOU0KxB) |
 | cb1106-20261230 | 熔斷可信實值與結論量測 | 44444 | 208 | 7d24fa4d | 丙午 冬月廿三日 | 2026-12-30 | 廣州 | [目錄](cb1106-20261230/) | [Gist](https://gist.github.com/taiiyang/e596c970f1d330a373d414c5dbed31de) | [Release](https://github.com/taiiyang/taiyi-sheng-shui/releases/tag/cb1106-20261230) |
 | bbmemo-20261230 | 巴西加密交易所熱錢包事件合規備忘錄 | 8048 | 130 | 57128218 | 丙午 冬月廿三日 | 2026-12-30 | 廣州 | [目錄](bbmemo-20261230/) | [Gist](https://gist.github.com/taiiyang/aa59140af145b6ffd6da20f7fdc9f49b) | [Release](https://github.com/taiiyang/taiyi-sheng-shui/releases/tag/bbmemo-20261230) [Threads](https://www.threads.com/share/FAfgpw94n) |
 | gdmin-20261230 | 廣東最低限度可執行生活備忘錄 | 11820 | 59 | 93362921 | 丙午 冬月廿三日 | 2026-12-30 | 廣州海珠黃埔古村 | [目錄](gdmin-20261230/) | [Gist](https://gist.github.com/taiiyang/b3d3c4bdb6e2202c3dbdc0e5c71124f9) | [Release](https://github.com/taiiyang/taiyi-sheng-shui/releases/tag/gdmin-20261230) [Threads](https://www.threads.com/share/IYvICWj_P) |
