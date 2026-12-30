@@ -8,6 +8,6 @@ paras: 4
 sha512: 892977e58cc54054dfeba37d329c31822384f6932bdc51f6b98b958159b7e48857ef81556794404573be7464d80415007399efe800f144f7490919736cf04b6f
 verify: head -c 1338 signals-20261231.txt | sha512sum
 source_gist: https://gist.github.com/taiiyang/cad9581aa43c2eb67ff84cf6de7fd900
-gist: pending
-release: pending
+gist: https://gist.github.com/taiiyang/ca79473954ef0d782397c48212bd2a45
+release: https://github.com/taiiyang/taiyi-sheng-shui/releases/tag/signals-20261231
 threads: pending
