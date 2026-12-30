@@ -1733,8 +1733,8 @@ Statement / 聲明
 
 來源Gist: https://gist.github.com/taiiyang /2c53f4bb329d7356​06a25cbbcbb7fa6 5
 
-正式Gist: pending
+正式Gist: https://gist.github.com/taiiyang /e596c970f1d330a3​73d414c5dbed31d e
 
-Release: pending
+Release: https://github.com/taiiyang/taiy i-sheng-shui/releases/tag/cb1106 -20261230
 
 Threads: pending
