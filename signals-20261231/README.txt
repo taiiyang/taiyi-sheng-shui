@@ -5,6 +5,6 @@ verify: head -c 1338 signals-20261231.txt | sha512sum
 source_gist: https://gist.github.com/taiiyang/cad9581aa43c2eb67ff84cf6de7fd900
 Gist: https://gist.github.com/taiiyang/ca79473954ef0d782397c48212bd2a45
 Release: https://github.com/taiiyang/taiyi-sheng-shui/releases/tag/signals-20261231
-Threads: pending
+Threads: https://www.threads.com/share/EXXOU0KxB
 用途：記錄當日四條信號的結算，供讀者自行核對與參考。
 責任：內容為信息記錄，不構成投資或交易建議，判斷與後果由使用者自行承擔。
