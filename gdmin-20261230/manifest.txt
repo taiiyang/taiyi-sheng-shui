@@ -4,6 +4,6 @@ body_bytes: 39529
 bytes: 39658
 sha512: 93362921206e612e41b7a4b4cbbc912d9af84f8a0aa0f3bf3aa6ef61265d52e91b372ad4944b39ec30cedb1dbecfb6509bed4fbedbeae1919ce564d28474d6b1
 verify: head -c 39529 gdmin-20261230.txt | sha512sum
-gist: pending
-release: pending
-threads: pending
+gist: https://gist.github.com/taiiyang/b3d3c4bdb6e2202c3dbdc0e5c71124f9
+release: https://github.com/taiiyang/taiyi-sheng-shui/releases/tag/gdmin-20261230
+threads: https://www.threads.com/share/IYvICWj_P
