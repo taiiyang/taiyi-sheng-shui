@@ -50,8 +50,8 @@
 
 一檢：5a9611334b4a851d​c7cbdbd474c17aab​8696d99933c3f7b8​e20c1b12c0b33e32​8cdc3de7514a8120​85bb5217a5d5bbfe​206f8a66f53b69f8​daf372686dc4b63c
 
-Gist：pending
+Gist：https://gist.github.com/taiiyang/59fed3c6ad8453a7​5eb418631b683ea4
 
-Release：pending
+Release：https://github.com/taiiyang/taiyi-sheng-shui/releases/tag/i1231-20261231
 
 Threads：pending
