@@ -54,4 +54,4 @@ Gist：https://gist.github.com/taiiyang/59fed3c6ad8453a7​5eb418631b683ea4
 
 Release：https://github.com/taiiyang/taiyi-sheng-shui/releases/tag/i1231-20261231
 
-Threads：pending
+Threads：https://www.threads.com/share/FUgIoqgA2
