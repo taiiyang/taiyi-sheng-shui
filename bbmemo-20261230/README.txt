@@ -5,4 +5,5 @@ bbmemo-20261230
 來源Gist: https://gist.github.com/taiiyang/1c4e005a8a2ef0faaa35dfefb1f65444
 正式Gist: https://gist.github.com/taiiyang/aa59140af145b6ffd6da20f7fdc9f49b
 Release: https://github.com/taiiyang/taiyi-sheng-shui/releases/tag/bbmemo-20261230
+倉庫目錄: https://github.com/taiiyang/taiyi-sheng-shui/tree/main/bbmemo-20261230
 Threads: https://www.threads.com/share/FAfgpw94n
