@@ -1,0 +1,15 @@
+slug: cb1106-20261230
+title: 熔斷可信實值與結論量測
+date: 2026-12-30 CST
+hanzi: 44444
+body_chars: 52991
+chars: 53120
+body_bytes: 154889
+bytes: 155018
+lines: 1717
+paras: 208
+sha512: 7d24fa4de96bc21a35d559d79e381c9ca441afdf610411e1a0319b69baa566da595ba4a9fa37e2c222686730fb21ca1a474dbd0edc1999f391c4ec44a4eeac29
+source_gist: https://gist.github.com/taiiyang/2c53f4bb329d735606a25cbbcbb7fa65
+gist: pending
+release: pending
+threads: pending
