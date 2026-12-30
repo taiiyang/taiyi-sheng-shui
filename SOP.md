@@ -1,3 +1,15 @@
+# SOP 置頂 · 2026-12-31 CST · signals-20261231執行總結與故障排除
+## 執行總結
+- signals-20261231：360漢字/4段，一檢892977e5，PDF 1頁90960 bytes，Gist ca794739、Release signals-20261231、Threads EXXOU0KxB，pending全0，入手機Download完成，Git ad498c6回填、c8956d1入表。
+## 故障與排除
+- 根README漏登：全鏈閉合後才發現未入表。改：push前grep代號README.md必有行；publish CHECK PASS不查入表，另驗。
+- 入表日界：冬月廿四空表保留，signals按指定移入冬月廿三表首，農曆欄同步改廿三，不自行定表。
+- SOP落點誤判：ls SOP*漏看已追蹤SOP.md，又誤建.SOP.md、誤改.sop-online.md。改：先git ls-files SOP.md核正式檔，故障排除置頂追加SOP.md，不新建。
+- 遠端舊版：本地改完未push，遠端README仍舊。改：commit、push、ls-remote三步核hash一致才算上線。
+- 貼上黏連：長指令與回顯錯位多為終端換行。改：sed/grep/wc實核檔案，不憑版面；指令拆短。
+- manifest欄似同行：grep欄名核真換行；source_gist與正式gist分欄並存。
+- 入手機：cp至~/storage/downloads後ls -l核bytes，symlink斷則termux-setup-storage。
+
 # SOP 置頂 · 2026-12-30 CST · gdmin-20261230問題與調整
 ## 問題與調整
 - 模板走樣：PDF曾為Noto Serif CJK SC 10.5pt、邊距2cm、leading 0.75em，非SOP模板。改：只用make_pdf12.py重生typ（Noto Sans CJK TC 12pt、A4/2.5cm、leading 0.9/spacing 1.2、justify:false），不手改typ。
