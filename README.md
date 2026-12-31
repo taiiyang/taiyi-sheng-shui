@@ -7,6 +7,7 @@ taiiyang archive
 ## 冬月廿四日表格
 | 代號 | 題名 | 漢字 | 段 | 一檢 | 農曆 | 公曆 | 地點 | 目錄 | Gist | Release |
 |---|---|---|---|---|---|---|---|---|---|---|
+| info-20270101 | 資訊九條0101 | 857 | 11 | 14805c0a | 丙午 冬月廿五日 | 2027-01-01 | — | [目錄](info-20270101/) | [Gist](https://gist.github.com/taiiyang/d35a0838e0fc1610096213d24a6984e4) | [Release](https://github.com/taiiyang/taiyi-sheng-shui/releases/tag/info-20270101) [Threads](https://www.threads.com/share/FURUDtOPV) |
 | settle-20270101 | 結算單0101 | 231 | 3 | 4bea6fdc | 丙午 冬月廿五日 | 2027-01-01 | — | [目錄](settle-20270101/) | [Gist](https://gist.github.com/taiiyang/3e857da2dea84769d3b767f27b64819c) | [Release](https://github.com/taiiyang/taiyi-sheng-shui/releases/tag/settle-20270101) [Threads](https://www.threads.com/share/F-Ray7rx1) |
 | twus-20261231 | 六項保證的文本考古：否定式承諾如何成為台美關係的承重牆 | 49881 | 511 | 2ccaf939 | 丙午 冬月廿四日 | 2026-12-31 | — | [目錄](twus-20261231/) | [Gist](https://gist.github.com/taiiyang/c845547792d0a0889852c12cc037e4fd) | [Release](https://github.com/taiiyang/taiyi-sheng-shui/releases/tag/twus-20261231) [Threads](https://www.threads.com/share/GTavSJzkL) |
 | zz-memo-20261231 | 中植為鑑避險備忘錄 | 8011 | 26 | 8d66b2f6 | 丙午 冬月廿四日 | 2026-12-31 | — | [目錄](zz-memo-20261231/) | [Gist](https://gist.github.com/taiiyang/5b5e78792c3c0335390c0533847cf69e) | [Release](https://github.com/taiiyang/taiyi-sheng-shui/releases/tag/zz-memo-20261231) [Threads](https://www.threads.com/share/ILFCugq-g) |

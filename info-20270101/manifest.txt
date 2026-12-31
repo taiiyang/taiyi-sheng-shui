@@ -7,6 +7,6 @@ body_bytes: 3130
 bytes: 3259
 sha512: 14805c0a49b879b7db83c7248a0bf6a9d5dc7fd136a0222415df334ff892f7c5ce9a6b0c799289424b5a5edae8d339a205dd326a26e7c70daa33786f3c517d86
 source_gist: https://gist.github.com/taiiyang/9181b50456239cfc1ab0e75384c7b80f
-gist: pending
-release: pending
-threads: pending
+gist: https://gist.github.com/taiiyang/d35a0838e0fc1610096213d24a6984e4
+release: https://github.com/taiiyang/taiyi-sheng-shui/releases/tag/info-20270101
+threads: https://www.threads.com/share/FURUDtOPV

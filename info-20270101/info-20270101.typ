@@ -45,8 +45,8 @@
 
 一檢：14805c0a49b879b7​db83c7248a0bf6a9​d5dc7fd136a02224​15df334ff892f7c5​ce9a6b0c79928942​4b5a5edae8d339a2​05dd326a26e7c70d​aa33786f3c517d86
 
-Gist：pending
+Gist：https://gist.github.com/taiiyang/d35a0838e0fc1610​096213d24a6984e4
 
-Release：pending
+Release：https://github.com/taiiyang/taiyi-sheng-shui/releases/tag/info-20270101
 
-Threads：pending
+Threads：https://www.threads.com/share/FURUDtOPV
