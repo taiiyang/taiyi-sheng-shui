@@ -30,3 +30,4 @@
 
 ## 矽谷
 資安股CrowdStrike大漲；美光半年跌近四成；長鑫存儲脫黑名單；SK海力士買ASML設備；馬斯克否認蒸餾抄襲；甲骨文回租晶片予OpenAI；Google擴TPU租賃；鴻海矽谷設AI機櫃實驗室；Anthropic與Google先後遭駭
+14805c0a49b879b7db83c7248a0bf6a9d5dc7fd136a0222415df334ff892f7c5ce9a6b0c799289424b5a5edae8d339a205dd326a26e7c70daa33786f3c517d86
