@@ -4,6 +4,7 @@ taiiyang archive
 | 代號 | 題名 | 漢字 | 段 | 一檢 | 農曆 | 公曆 | 地點 | 目錄 | Gist | Release |
 |---|---|---|---|---|---|---|---|---|---|---|
 | zz-memo-20261231 | 中植為鑑避險備忘錄 | 8011 | 26 | 8d66b2f6 | 丙午 冬月廿四日 | 2026-12-31 | — | [目錄](zz-memo-20261231/) | [Gist](https://gist.github.com/taiiyang/5b5e78792c3c0335390c0533847cf69e) | [Release](https://github.com/taiiyang/taiyi-sheng-shui/releases/tag/zz-memo-20261231) [Threads](https://www.threads.com/share/ILFCugq-g) |
+| tw-memo-20261231 | 川普稱台灣太遠無能為力事件備忘錄 | 11927 | 21 | d48ba19e | 丙午 冬月廿四日 | 2026-12-31 | — | [目錄](tw-memo-20261231/) | [Gist](https://gist.github.com/taiiyang/22dfb05cf882c8d57a2e7687de11fe5b) | [Release](https://github.com/taiiyang/taiyi-sheng-shui/releases/tag/tw-memo-20261231) [Threads](https://www.threads.com/share/FP9-J7cCK) |
 
 ## 冬月廿三日表格
 | 代號 | 題名 | 漢字 | 段 | 一檢 | 農曆 | 公曆 | 地點 | 目錄 | Gist | Release |
