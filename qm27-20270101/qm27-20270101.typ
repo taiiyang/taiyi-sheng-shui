@@ -210,8 +210,8 @@ a4b5b450aa57c0df​be1744e0f7909016​c3bc7c779ec7cd5b​ff7e3856e6e6f061​6ab2
 
 一檢：a4b5b450aa57c0df​be1744e0f7909016​c3bc7c779ec7cd5b​ff7e3856e6e6f061​6ab2cbd64f916ff9​ed678b280d49d86f​9a262df57536e37e​3261a6b23448555a
 
-Gist：pending
+Gist：https://gist.github.com/taiiyang/48031d6b4a53938f​5b137347c7cd38c4
 
-Release：pending
+Release：https://github.com/taiiyang/taiyi-sheng-shui/releases/tag/qm27-20270101
 
 Threads：pending

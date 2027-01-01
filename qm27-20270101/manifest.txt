@@ -7,6 +7,6 @@ body_bytes: 41410
 bytes: 41539
 sha512: a4b5b450aa57c0dfbe1744e0f7909016c3bc7c779ec7cd5bff7e3856e6e6f0616ab2cbd64f916ff9ed678b280d49d86f9a262df57536e37e3261a6b23448555a
 source_gist: https://gist.github.com/taiiyang/09c5093b64ca0a9b71711f454921071f
-gist: pending
-release: pending
+gist: https://gist.github.com/taiiyang/48031d6b4a53938f5b137347c7cd38c4
+release: https://github.com/taiiyang/taiyi-sheng-shui/releases/tag/qm27-20270101
 threads: pending
