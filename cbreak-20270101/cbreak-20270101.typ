@@ -347,8 +347,8 @@
 
 一檢：68744eaf7df66ad1​ff8dcd5e8cb8518b​98cc3d62241f85ae​6e209da97f74d110​6a30a782c80a3838​d38f5755f8e3a44d​3c08917c35526682​582666fa5b72912b
 
-Gist：pending
+Gist：https://gist.github.com/taiiyang/b6a40d1a169563f8​1d3d960d76ace6fd
 
-Release：pending
+Release：https://github.com/taiiyang/taiyi-sheng-shui/releases/tag/cbreak-20270101
 
-Threads：pending
+Threads：https://www.threads.com/share/IAKxNIFgP

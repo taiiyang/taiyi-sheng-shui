@@ -1,6 +1,6 @@
 用途聲明：本文為論數位加密貨幣與熔斷，供存檔與核對。
 責任聲明：內容由作者負責，轉載請保留出處與一檢。
 一檢：68744eaf7df66ad1ff8dcd5e8cb8518b98cc3d62241f85ae6e209da97f74d1106a30a782c80a3838d38f5755f8e3a44d3c08917c35526682582666fa5b72912b
-Gist：pending
-Release：pending
-Threads：pending
+Gist：https://gist.github.com/taiiyang/b6a40d1a169563f81d3d960d76ace6fd
+Release：https://github.com/taiiyang/taiyi-sheng-shui/releases/tag/cbreak-20270101
+Threads：https://www.threads.com/share/IAKxNIFgP
