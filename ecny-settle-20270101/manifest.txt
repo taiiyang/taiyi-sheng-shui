@@ -1,0 +1,12 @@
+title: 數字人民幣國際可結算性備忘錄
+slug: ecny-settle-20270101
+date: 2027-01-01
+hanzi: 10510
+paras: 106
+body_bytes: 35461
+bytes: 35590
+sha512: 9d1029ed163d56f631bc0189121fcee6c1ca9a38b3de97b391f4626f6a71b638874d0d90ad4ac8dde11953bda73824116f71b03823148a6dbcaf3fe122806bfc
+source_gist: https://gist.github.com/taiiyang/8090acbbdb49133610fc8e7cd14607ac
+gist: pending
+release: pending
+threads: pending

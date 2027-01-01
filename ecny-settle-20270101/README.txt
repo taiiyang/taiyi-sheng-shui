@@ -1,0 +1,6 @@
+數字人民幣國際可結算性備忘錄 ecny-settle-20270101
+10510漢字/106段，35461 bytes，一檢 9d1029ed163d56f631bc0189121fcee6c1ca9a38b3de97b391f4626f6a71b638874d0d90ad4ac8dde11953bda73824116f71b03823148a6dbcaf3fe122806bfc
+來源Gist：https://gist.github.com/taiiyang/8090acbbdb49133610fc8e7cd14607ac
+Gist：pending
+Release：pending
+Threads：pending
