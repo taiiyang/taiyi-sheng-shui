@@ -7,6 +7,6 @@ body_bytes: 20964
 bytes: 21093
 sha512: c0fd047e3baca35130a0d495327e71560795f355f29ee3071cb8b4bb4c3e4d0994ecfd2b14682d589593a7e8c00dfd8d77adb59be51a44df1088cbf35f1c3082
 source_gist: https://gist.github.com/taiiyang/161fcb9bed6cb3569cf4ebce4015c995
-gist: pending
-release: pending
-threads: pending
+gist: https://gist.github.com/taiiyang/739236dd937f0eb8e57578ccff94fdcc
+release: https://github.com/taiiyang/taiyi-sheng-shui/releases/tag/meta-ai-cost-20270101
+threads: https://www.threads.com/share/GzQkPJ-DR

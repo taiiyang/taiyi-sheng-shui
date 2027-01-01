@@ -134,8 +134,8 @@ c0fd047e3baca351​30a0d495327e7156​0795f355f29ee307​1cb8b4bb4c3e4d09​94ec
 
 一檢：c0fd047e3baca351​30a0d495327e7156​0795f355f29ee307​1cb8b4bb4c3e4d09​94ecfd2b14682d58​9593a7e8c00dfd8d​77adb59be51a44df​1088cbf35f1c3082
 
-Gist：pending
+Gist：https://gist.github.com/taiiyang/739236dd937f0eb8e57578ccff94fdcc
 
-Release：pending
+Release：https://github.com/taiiyang/taiyi-sheng-shui/releases/tag/meta-ai-cost-20270101
 
-Threads：pending
+Threads：https://www.threads.com/share/GzQkPJ-DR
