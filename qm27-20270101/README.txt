@@ -3,4 +3,4 @@
 來源Gist：https://gist.github.com/taiiyang/09c5093b64ca0a9b71711f454921071f
 Gist：https://gist.github.com/taiiyang/48031d6b4a53938f5b137347c7cd38c4
 Release：https://github.com/taiiyang/taiyi-sheng-shui/releases/tag/qm27-20270101
-Threads：pending
+Threads：https://www.threads.com/share/Dly0p3TE5
