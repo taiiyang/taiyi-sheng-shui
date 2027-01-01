@@ -3,6 +3,7 @@ taiiyang archive
 ## 置頂·冬月廿五日表格
 | 代號 | 題名 | 漢字 | 段 | 一檢 | 農曆 | 公曆 | 地點 | 目錄 | Gist | Release |
 |---|---|---|---|---|---|---|---|---|---|---|
+| duomen-memo-20270101 | 奪門二字備忘錄 | 9094 | 55 | 080d3ddc | 丙午冬月廿五日 | 2027-01-01 | — | [目錄](duomen-memo-20270101/) | [Gist](https://gist.github.com/taiiyang/3ffade63d9a5d9d2f0a08c5131570dea) | [Release](https://github.com/taiiyang/taiyi-sheng-shui/releases/tag/duomen-memo-20270101) [Threads](https://www.threads.com/share/GWY8Dpt-W) |
 
 ## 冬月廿四日表格
 | 代號 | 題名 | 漢字 | 段 | 一檢 | 農曆 | 公曆 | 地點 | 目錄 | Gist | Release |

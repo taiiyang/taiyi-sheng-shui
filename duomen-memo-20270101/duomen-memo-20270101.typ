@@ -123,8 +123,8 @@
 
 一檢：080d3ddc5323a34a​d39d214f794bcd6c​f227a07bf2a4bd7a​a07ad7cf5b37411a​3f89e122805cf1ce​b9f1fb7ec8461999​38e7891472fe0b5f​27550f26ee65d6fe
 
-Gist：pending
+Gist：https://gist.github.com/taiiyang/3ffade63d9a5d9d2​f0a08c5131570dea
 
 Release：https://github.com/taiiyang/taiyi-sheng-shui/releases/tag/duomen-memo-20270101
 
-Threads：pending
+Threads：https://www.threads.com/share/GWY8Dpt-W
