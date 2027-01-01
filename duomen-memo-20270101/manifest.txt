@@ -1,0 +1,12 @@
+title: 奪門二字備忘錄
+slug: duomen-memo-20270101
+date: 2027-01-01
+hanzi: 9094
+paras: 55
+body_bytes: 31035
+bytes: 31164
+sha512: 080d3ddc5323a34ad39d214f794bcd6cf227a07bf2a4bd7aa07ad7cf5b37411a3f89e122805cf1ceb9f1fb7ec846199938e7891472fe0b5f27550f26ee65d6fe
+source_gist: https://gist.github.com/taiiyang/54ded2acf8fe2b172eb1e2317052e153
+gist: pending
+release: https://github.com/taiiyang/taiyi-sheng-shui/releases/tag/duomen-memo-20270101
+threads: pending
