@@ -5,6 +5,7 @@ taiiyang archive
 |---|---|---|---|---|---|---|---|---|---|---|
 | ecny-settle-20270101 | 數字人民幣國際可結算性備忘錄 | 10510 | 106 | 9d1029ed | 丙午冬月廿五日 | 2027-01-01 | — | [目錄](ecny-settle-20270101/) | [Gist](https://gist.github.com/taiiyang/98133fc5186168827d4308157d38083f) | [Release](https://github.com/taiiyang/taiyi-sheng-shui/releases/tag/ecny-settle-20270101) [Threads](https://www.threads.com/share/GUsX9mXXA) |
 | duomen-memo-20270101 | 奪門二字備忘錄 | 9094 | 55 | 080d3ddc | 丙午冬月廿五日 | 2027-01-01 | — | [目錄](duomen-memo-20270101/) | [Gist](https://gist.github.com/taiiyang/3ffade63d9a5d9d2f0a08c5131570dea) | [Release](https://github.com/taiiyang/taiyi-sheng-shui/releases/tag/duomen-memo-20270101) [Threads](https://www.threads.com/share/GWY8Dpt-W) |
+| qm27-20270101 | 二零二七中國經濟與政局可結算占策備忘錄 | 12048 | 99 | a4b5b450 | 丙午冬月廿五日 | 2027-01-01 | — | [目錄](qm27-20270101/) | [Gist](https://gist.github.com/taiiyang/48031d6b4a53938f5b137347c7cd38c4) | [Release](https://github.com/taiiyang/taiyi-sheng-shui/releases/tag/qm27-20270101) [Threads](https://www.threads.com/share/Dly0p3TE5) |
 
 ## 冬月廿四日表格
 | 代號 | 題名 | 漢字 | 段 | 一檢 | 農曆 | 公曆 | 地點 | 目錄 | Gist | Release |
