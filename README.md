@@ -3,6 +3,7 @@ taiiyang archive
 ## 置頂·冬月廿六日表格
 | 代號 | 題名 | 漢字 | 段 | 一檢 | 農曆 | 公曆 | 地點 | 目錄 | Gist | Release |
 |---|---|---|---|---|---|---|---|---|---|---|
+| equal-talk-20270102 | 對等尊嚴的可執行區間 | 12000 | 16 | 2a09fda5 | 丙午冬月廿六日 | 2027-01-02 | — | [目錄](equal-talk-20270102/) | [Gist](https://gist.github.com/taiiyang/dee0d9fcda730afdd6c92180f667deaa) | [Release](https://github.com/taiiyang/taiyi-sheng-shui/releases/tag/equal-talk-20270102) [Threads](pending) |
 | taicca-memo-20270102 | 文策院實料功底備忘錄 | 8013 | 24 | 37c1dba7 | 丙午冬月廿六日 | 2027-01-02 | — | [目錄](taicca-memo-20270102/) | [Gist](https://gist.github.com/taiiyang/c32bcfe0c8491da5b34f3f9183cbef1c) | [Release](https://github.com/taiiyang/taiyi-sheng-shui/releases/tag/taicca-memo-20270102) [Threads](https://www.threads.com/share/IHKTEAFG_) |
 
 ## 冬月廿五日表格
