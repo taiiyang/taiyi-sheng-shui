@@ -3,4 +3,4 @@
 來源Gist：https://gist.github.com/taiiyang/8b8d99f31cdf701c0ecbe68d58376c4d
 Gist：https://gist.github.com/taiiyang/c32bcfe0c8491da5b34f3f9183cbef1c
 Release：https://github.com/taiiyang/taiyi-sheng-shui/releases/tag/taicca-memo-20270102
-Threads：pending
+Threads：https://www.threads.com/share/IHKTEAFG_
