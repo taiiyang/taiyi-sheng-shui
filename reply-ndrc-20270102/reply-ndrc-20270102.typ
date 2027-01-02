@@ -679,8 +679,8 @@ ddbf1a11a4e51a37​582d84be7f2f4a1c​3d15df5331e218bc​e3ca85c9c3d278c3​d666
 
 一檢：ddbf1a11a4e51a37​582d84be7f2f4a1c​3d15df5331e218bc​e3ca85c9c3d278c3​d666341b166d8276​55fa34b168045263​59df807619ad70c7​35c7c4dcae0d6416
 
-Gist：pending
+Gist：https://gist.github.com/taiiyang/654964446854d6fe​07f90ca08cef9039
 
-Release：pending
+Release：https://github.com/taiiyang/taiyi-sheng-shui/releases/tag/reply-ndrc-20270102
 
-Threads：pending
+Threads：https://www.threads.com/share/GkHz\_EEkx
