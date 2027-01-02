@@ -100,8 +100,8 @@
 
 一檢：2a09fda52447bd0c​96e87768f07360fe​90cd03f01df531c2​6106ee9aabdebfbf​c76054f9c27743c2​db161d3907c3aaaa​5caca7e5462076d7​01022e7aa053deca
 
-Gist：pending
+Gist：https://gist.github.com/taiiyang/dee0d9fcda730afd​d6c92180f667deaa
 
-Release：pending
+Release：https://github.com/taiiyang/taiyi-sheng-shui/releases/tag/equal-talk-20270102
 
-Threads：pending
+Threads：https://www.threads.com/share/EAE9AC9pT
