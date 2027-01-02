@@ -1,3 +1,9 @@
+# SOP 置頂 · 2027-01-02 CST · reply-ndrc-20270102執行總結與故障排除
+## 執行總結
+- reply-ndrc-20270102：49051漢字，PDF 49頁659579 bytes，Gist 65496444、Release reply-ndrc-20270102、Threads GkHz_EEkx，三錨回填pending全0，Gist四檔api比對EMPTY，Download雙蓋sha512 pdf 186f6fb4/txt 1dceae79一致，Git 19a4665初發、3115a23回填。
+## 故障與排除
+- 貼上吞後段再現：clobber後edit/view三條未入終端。改：單行分號串連加echo DONE收尾，認回顯缺段即補，不假設已成。
+- 回填次序：先本地三檔加根表pending清零、重編PDF、CHECK PASS，再clobber與notes、Gist PATCH比對、Download雙蓋，最後Git只帶當件加README提交，SOP復盤另提交。
 # SOP 置頂 · 2026-12-31 CST · PDF拼版故障與排除
 ## 故障與排除
 - 需求：原PDF 2頁各縮A5、逆時針轉90度、上下兩兩拼A4輸出1頁，另存僅手機Download本地用，不入庫不發佈，檔名i1231-20261231-A4pin.pdf，336048 bytes，方向用戶驗對。
